@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
-import { CheckCircle, ArrowRight, Users, Search, Zap, BarChart3, RefreshCw, Lock } from 'lucide-react';
+import { CheckCircle, ArrowRight, Users, Search, Zap, BarChart3, RefreshCw, Lock, Star } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'For Employers — Post BESS Jobs',
@@ -123,6 +123,48 @@ export default function EmployersPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Recruiting services callout */}
+      <section className="py-14 px-4 bg-slate-900 text-white">
+        <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center gap-8">
+          <div className="flex-1 space-y-4">
+            <div className="flex items-center gap-2 text-emerald-400 font-semibold text-sm">
+              <Star size={16} fill="currentColor" /> Premium Service
+            </div>
+            <h2 className="text-2xl font-bold">Need us to recruit for you?</h2>
+            <p className="text-slate-300 text-sm leading-relaxed">
+              Don&apos;t have time to sift through applicants? Our BESS recruiting team will source,
+              screen, and place candidates directly. We only work in battery storage — no generalist recruiters, no noise.
+            </p>
+            <ul className="space-y-2">
+              {[
+                'Contingency — 22%, only pay when you hire',
+                'Retained search for senior roles',
+                'Embedded recruiting for ongoing hiring needs',
+                '90-day guarantee on every placement',
+              ].map((item) => (
+                <li key={item} className="flex items-center gap-2 text-sm text-slate-300">
+                  <CheckCircle size={13} className="text-emerald-400 shrink-0" /> {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="shrink-0 text-center space-y-3">
+            <Link
+              href="/recruiting"
+              className="block bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-7 py-3.5 rounded-xl transition-colors"
+            >
+              Recruiting Services →
+            </Link>
+            <Link
+              href="/recruiting#contact"
+              className="block text-sm text-slate-400 hover:text-white transition-colors"
+            >
+              Start a search today
+            </Link>
           </div>
         </div>
       </section>

@@ -9,6 +9,7 @@ const footerLinks = {
   ],
   Employers: [
     { label: 'Post a Job', href: '/employers/post-job' },
+    { label: 'Recruiting Services', href: '/recruiting' },
     { label: 'Employer Dashboard', href: '/dashboard/employer' },
     { label: 'Pricing', href: '/pricing' },
     { label: 'Why BESSjobs?', href: '/employers' },

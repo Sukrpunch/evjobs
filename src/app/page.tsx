@@ -263,6 +263,69 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── RECRUITING SERVICES ── */}
+      <section className="py-16 px-4 bg-slate-900 text-white">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            <div className="space-y-5">
+              <div className="inline-flex items-center gap-2 bg-emerald-900/60 border border-emerald-700 text-emerald-300 text-sm font-medium px-4 py-1.5 rounded-full">
+                ⚡ Expert Recruiting Services
+              </div>
+              <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight">
+                Need More Than a Job Board?
+              </h2>
+              <p className="text-slate-300 text-lg leading-relaxed">
+                Our BESS recruiting team actively sources, screens, and places candidates
+                for your open roles. We know this industry inside and out — and we only
+                work in BESS.
+              </p>
+              <ul className="space-y-3">
+                {[
+                  'Contingency search — 22% of base salary, only pay on placement',
+                  'Retained search for senior & hard-to-fill roles',
+                  'Embedded recruiting for high-volume hiring teams',
+                  '90-day replacement guarantee on every placement',
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 text-sm text-slate-300">
+                    <CheckCircle size={15} className="text-emerald-400 mt-0.5 shrink-0" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap gap-3 pt-2">
+                <Link
+                  href="/recruiting"
+                  className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3.5 rounded-xl transition-colors"
+                >
+                  Learn About Recruiting <ArrowRight size={16} />
+                </Link>
+                <Link
+                  href="/recruiting#contact"
+                  className="inline-flex items-center gap-2 border-2 border-white/30 hover:border-white text-white font-semibold px-6 py-3.5 rounded-xl transition-colors"
+                >
+                  Start a Search
+                </Link>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {[
+                { title: 'On Demand', sub: 'Contingency', price: '22% of base salary', note: 'No hire, no fee' },
+                { title: 'Priority Search', sub: 'Retained', price: '$5,000 + 18%', note: 'Exclusive, dedicated search' },
+                { title: 'Embedded', sub: 'Monthly Retainer', price: 'From $7,500/mo', note: 'Your outsourced BESS team' },
+                { title: '90-Day', sub: 'Guarantee', price: 'Every Placement', note: "We stand behind our work" },
+              ].map((card) => (
+                <div key={card.title} className="bg-slate-800 border border-slate-700 rounded-xl p-5 space-y-1.5">
+                  <div className="text-xs font-bold text-emerald-400 uppercase tracking-wider">{card.sub}</div>
+                  <div className="font-bold text-white">{card.title}</div>
+                  <div className="text-emerald-300 font-semibold text-sm">{card.price}</div>
+                  <div className="text-slate-500 text-xs">{card.note}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── BOTTOM CTA ── */}
       <section className="bg-emerald-600 py-16 px-4 text-white text-center">
         <div className="max-w-2xl mx-auto space-y-5">
