@@ -14,7 +14,7 @@ const footerLinks = {
     { label: 'Why BESSjobs?', href: '/employers' },
   ],
   Company: [
-    { label: 'About', href: '/about' },
+    { label: 'About Us', href: '/about' },
     { label: 'Contact', href: '/contact' },
     { label: 'Privacy Policy', href: '/privacy' },
     { label: 'Terms of Service', href: '/terms' },

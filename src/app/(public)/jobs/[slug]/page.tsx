@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { MapPin, Briefcase, Clock, DollarSign, Building2, ArrowLeft, Globe, Share2, Flag } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { JobStructuredData } from '@/components/jobs/JobStructuredData';
 import type { Job } from '@/types';
 
 async function getJob(slug: string): Promise<Job | null> {
@@ -51,6 +52,7 @@ export default async function JobDetailPage({ params }: { params: Promise<{ slug
 
   return (
     <div className="min-h-screen bg-slate-50 py-8 px-4">
+      <JobStructuredData job={job} />
       <div className="max-w-5xl mx-auto">
         <Link href="/jobs" className="inline-flex items-center gap-2 text-sm text-slate-500 hover:text-slate-800 transition-colors mb-6">
           <ArrowLeft size={16} /> Back to Jobs
