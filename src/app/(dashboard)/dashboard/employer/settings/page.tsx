@@ -1,28 +1,6 @@
-'use server';
-
 import { createClient } from '@/lib/supabase/server';
 import { redirect } from 'next/navigation';
-import { revalidatePath } from 'next/cache';
-
-async function saveSettings(formData: FormData) {
-  'use server';
-  const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-  if (!user) return;
-
-  const company_name = formData.get('company_name') as string;
-  const website = formData.get('website') as string;
-  const location = formData.get('location') as string;
-  const description = formData.get('description') as string;
-
-  await supabase
-    .from('employers')
-    .update({ company_name, website: website || null, location: location || null, description: description || null })
-    .eq('user_id', user.id);
-
-  revalidatePath('/dashboard/employer');
-  redirect('/dashboard/employer/settings?saved=1');
-}
+import { saveSettings } from './actions';
 
 export default async function SettingsPage({
   searchParams,
@@ -77,20 +55,16 @@ export default async function SettingsPage({
         </div>
         <div className="space-y-1.5">
           <label className="text-sm font-medium text-slate-700">Company Description</label>
-          <textarea
-            name="description"
-            rows={5}
-            defaultValue={employer?.description ?? ''}
+          <textarea name="description" rows={5} defaultValue={employer?.description ?? ''}
             className={`${INPUT} resize-y`}
-            placeholder="Tell candidates who you are and what you do in the BESS space..."
-          />
+            placeholder="Tell candidates who you are and what you do in the BESS space..." />
         </div>
-        <button type="submit" className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition-colors">
+        <button type="submit"
+          className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition-colors">
           Save Settings
         </button>
       </form>
 
-      {/* Account section */}
       <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-3">
         <h2 className="font-semibold text-slate-800">Account</h2>
         <p className="text-sm text-slate-500">Signed in as <strong>{user.email}</strong></p>
