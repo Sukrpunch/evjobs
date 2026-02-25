@@ -1,0 +1,93 @@
+'use server';
+
+import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
+import { createClient } from '@/lib/supabase/server';
+
+// ── Sign Up ────────────────────────────────────────────────────────
+export async function signUp(formData: FormData) {
+  const supabase = await createClient();
+
+  const email = formData.get('email') as string;
+  const password = formData.get('password') as string;
+  const role = (formData.get('role') as string) || 'employer'; // 'employer' | 'candidate'
+  const name = formData.get('name') as string;
+
+  const { error } = await supabase.auth.signUp({
+    email,
+    password,
+    options: {
+      data: { role, name },
+      emailRedirectTo: `${process.env.NEXT_PUBLIC_APP_URL}/auth/callback`,
+    },
+  });
+
+  if (error) {
+    return { error: error.message };
+  }
+
+  // After signup, create employer or candidate record
+  const { data: { user } } = await supabase.auth.getUser();
+
+  if (user && role === 'employer') {
+    const companyName = (formData.get('company_name') as string) || name;
+    const slug = companyName
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+
+    await supabase.from('employers').insert({
+      user_id: user.id,
+      company_name: companyName,
+      company_slug: `${slug}-${user.id.slice(0, 6)}`, // ensure uniqueness
+    });
+  }
+
+  revalidatePath('/', 'layout');
+  redirect('/dashboard/employer?welcome=1');
+}
+
+// ── Sign In ────────────────────────────────────────────────────────
+export async function signIn(formData: FormData) {
+  const supabase = await createClient();
+
+  const email = formData.get('email') as string;
+  const password = formData.get('password') as string;
+
+  const { error } = await supabase.auth.signInWithPassword({ email, password });
+
+  if (error) {
+    return { error: error.message };
+  }
+
+  const redirectTo = (formData.get('redirect') as string) || '/dashboard/employer';
+  revalidatePath('/', 'layout');
+  redirect(redirectTo);
+}
+
+// ── Sign Out ───────────────────────────────────────────────────────
+export async function signOut() {
+  const supabase = await createClient();
+  await supabase.auth.signOut();
+  revalidatePath('/', 'layout');
+  redirect('/');
+}
+
+// ── Magic Link (passwordless) ──────────────────────────────────────
+export async function sendMagicLink(formData: FormData) {
+  const supabase = await createClient();
+  const email = formData.get('email') as string;
+
+  const { error } = await supabase.auth.signInWithOtp({
+    email,
+    options: {
+      emailRedirectTo: `${process.env.NEXT_PUBLIC_APP_URL}/auth/callback`,
+    },
+  });
+
+  if (error) {
+    return { error: error.message };
+  }
+
+  return { success: true };
+}
