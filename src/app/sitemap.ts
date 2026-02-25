@@ -1,5 +1,7 @@
 import { MetadataRoute } from 'next';
 import { createClient } from '@/lib/supabase/server';
+import { ALL_ROLE_SLUGS } from '@/data/rolePages';
+import { ALL_MARKET_SLUGS } from '@/data/marketPages';
 
 const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com';
 
@@ -43,5 +45,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...jobPages, ...employerPages];
+  const rolePages: MetadataRoute.Sitemap = ALL_ROLE_SLUGS.map((slug) => ({
+    url: `${BASE_URL}/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.85,
+  }));
+
+  const marketPages: MetadataRoute.Sitemap = ALL_MARKET_SLUGS.map((slug) => ({
+    url: `${BASE_URL}/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...rolePages, ...marketPages, ...jobPages, ...employerPages];
 }
