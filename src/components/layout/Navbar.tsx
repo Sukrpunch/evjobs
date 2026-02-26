@@ -9,6 +9,7 @@ const navLinks = [
   { label: 'For Employers', href: '/employers' },
   { label: 'Recruiting', href: '/recruiting' },
   { label: 'Pricing', href: '/pricing' },
+  { label: '⚡ Charged', href: '/newsletter' },
 ];
 
 export function Navbar() {

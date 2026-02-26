@@ -11,6 +11,7 @@ import {
   MapPin,
   Clock,
 } from 'lucide-react';
+import { NewsletterSignup } from '@/components/newsletter/NewsletterSignup';
 
 // ── Static placeholder data (replace with Supabase queries later) ──
 const STATS = [
@@ -322,6 +323,30 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── NEWSLETTER CTA ── */}
+      <section className="bg-slate-950 py-16 px-4">
+        <div className="max-w-2xl mx-auto text-center space-y-6">
+          <div className="flex items-center justify-center gap-3">
+            <div className="w-10 h-10 bg-emerald-500 rounded-xl flex items-center justify-center shadow-lg shadow-emerald-500/20">
+              <Zap size={20} className="text-white" fill="white" />
+            </div>
+            <div className="text-left">
+              <p className="text-xl font-black text-white leading-none">Charged</p>
+              <p className="text-xs text-emerald-400 font-medium tracking-widest uppercase">presented by BESSjobs.com</p>
+            </div>
+          </div>
+          <div className="space-y-2">
+            <h2 className="text-2xl font-bold text-white">Stay ahead of the BESS industry</h2>
+            <p className="text-slate-400">
+              Jobs, market moves, project news, and insights — delivered to your inbox every week. Free.
+            </p>
+          </div>
+          <div className="max-w-md mx-auto">
+            <NewsletterSignup />
           </div>
         </div>
       </section>
