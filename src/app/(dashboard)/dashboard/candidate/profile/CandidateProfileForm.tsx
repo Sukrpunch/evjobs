@@ -1,0 +1,142 @@
+'use client';
+
+import { CheckCircle2 } from 'lucide-react';
+import { updateCandidateProfile } from './actions';
+import type { Candidate } from '@/types';
+
+interface Props {
+  candidate: Candidate | null;
+  saved: boolean;
+}
+
+export function CandidateProfileForm({ candidate, saved }: Props) {
+  return (
+    <form action={updateCandidateProfile} className="space-y-6">
+
+      {saved && (
+        <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl px-4 py-3 text-sm font-medium">
+          <CheckCircle2 size={16} />
+          Profile saved successfully.
+        </div>
+      )}
+
+      {/* Basic info */}
+      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-5">
+        <h2 className="font-semibold text-slate-900">Basic Information</h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">Full Name *</label>
+            <input
+              name="full_name"
+              required
+              defaultValue={candidate?.full_name ?? ''}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              placeholder="Jane Smith"
+            />
+          </div>
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">Location</label>
+            <input
+              name="location"
+              defaultValue={candidate?.location ?? ''}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              placeholder="Austin, TX"
+            />
+          </div>
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">Years of Experience</label>
+            <input
+              name="experience_years"
+              type="number"
+              min={0}
+              max={50}
+              defaultValue={candidate?.experience_years ?? ''}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              placeholder="5"
+            />
+          </div>
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">LinkedIn URL</label>
+            <input
+              name="linkedin_url"
+              type="url"
+              defaultValue={candidate?.linkedin_url ?? ''}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              placeholder="https://linkedin.com/in/yourprofile"
+            />
+          </div>
+        </div>
+
+        <div className="space-y-1.5">
+          <label className="block text-sm font-medium text-slate-700">Bio / Summary</label>
+          <textarea
+            name="bio"
+            rows={4}
+            defaultValue={candidate?.bio ?? ''}
+            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 resize-none"
+            placeholder="Brief overview of your background, BESS specialties, and what you're looking for..."
+          />
+        </div>
+      </div>
+
+      {/* Skills */}
+      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+        <h2 className="font-semibold text-slate-900">Skills</h2>
+        <div className="space-y-1.5">
+          <label className="block text-sm font-medium text-slate-700">BESS Skills</label>
+          <input
+            name="skills"
+            defaultValue={candidate?.skills?.join(', ') ?? ''}
+            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            placeholder="BESS commissioning, BMS, SCADA, PCS, thermal management, NEC 706..."
+          />
+          <p className="text-xs text-slate-400">Separate with commas</p>
+        </div>
+      </div>
+
+      {/* Preferences */}
+      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+        <h2 className="font-semibold text-slate-900">Contact & Visibility</h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">Open to being contacted?</label>
+            <select
+              name="open_to_contact"
+              defaultValue={candidate?.open_to_contact !== false ? 'true' : 'false'}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            >
+              <option value="true">Yes — employers can contact me</option>
+              <option value="false">No — not currently looking</option>
+            </select>
+          </div>
+          <div className="space-y-1.5">
+            <label className="block text-sm font-medium text-slate-700">Profile visibility</label>
+            <select
+              name="profile_visible"
+              defaultValue={candidate?.profile_visible !== false ? 'true' : 'false'}
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+            >
+              <option value="true">Visible — show in employer search</option>
+              <option value="false">Hidden — private profile</option>
+            </select>
+          </div>
+        </div>
+
+        <div className="bg-slate-50 rounded-lg p-3 text-xs text-slate-500">
+          Your contact details (email, phone) are always hidden from employers until they pay to unlock your profile.
+        </div>
+      </div>
+
+      <div className="flex justify-end">
+        <button
+          type="submit"
+          className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm"
+        >
+          Save Profile
+        </button>
+      </div>
+    </form>
+  );
+}

@@ -39,12 +39,22 @@ export async function signUp(formData: FormData) {
     await supabase.from('employers').insert({
       user_id: user.id,
       company_name: companyName,
-      company_slug: `${slug}-${user.id.slice(0, 6)}`, // ensure uniqueness
+      company_slug: `${slug}-${user.id.slice(0, 6)}`,
+    });
+  }
+
+  if (user && role === 'candidate') {
+    await supabase.from('candidates').insert({
+      user_id: user.id,
+      full_name: name,
+      email: user.email ?? email,
+      profile_visible: false,
     });
   }
 
   revalidatePath('/', 'layout');
-  redirect('/dashboard/employer?welcome=1');
+  const dest = role === 'candidate' ? '/dashboard/candidate?welcome=1' : '/dashboard/employer?welcome=1';
+  redirect(dest);
 }
 
 // ── Sign In ────────────────────────────────────────────────────────
@@ -60,7 +70,11 @@ export async function signIn(formData: FormData) {
     return { error: error.message };
   }
 
-  const redirectTo = (formData.get('redirect') as string) || '/dashboard/employer';
+  // Role-aware redirect
+  const { data: { user: signedInUser } } = await supabase.auth.getUser();
+  const role = (signedInUser?.user_metadata?.role as string) ?? 'employer';
+  const defaultRedirect = role === 'candidate' ? '/dashboard/candidate' : '/dashboard/employer';
+  const redirectTo = (formData.get('redirect') as string) || defaultRedirect;
   revalidatePath('/', 'layout');
   redirect(redirectTo);
 }

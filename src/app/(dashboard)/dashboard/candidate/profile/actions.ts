@@ -1,0 +1,41 @@
+'use server';
+
+import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
+import { createClient } from '@/lib/supabase/server';
+
+export async function updateCandidateProfile(formData: FormData) {
+  const supabase = await createClient();
+  const { data: { user } } = await supabase.auth.getUser();
+  if (!user) redirect('/login');
+
+  const skills = (formData.get('skills') as string)
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  const yearsRaw = formData.get('experience_years') as string;
+  const experienceYears = yearsRaw ? parseInt(yearsRaw, 10) : null;
+
+  const { error } = await supabase
+    .from('candidates')
+    .update({
+      full_name: formData.get('full_name') as string,
+      location: formData.get('location') as string,
+      experience_years: experienceYears,
+      skills,
+      bio: formData.get('bio') as string,
+      linkedin_url: formData.get('linkedin_url') as string,
+      open_to_contact: formData.get('open_to_contact') === 'true',
+      profile_visible: formData.get('profile_visible') === 'true',
+    })
+    .eq('user_id', user.id);
+
+  if (error) {
+    console.error('Failed to update candidate profile:', error);
+    redirect('/dashboard/candidate/profile?error=1');
+  }
+
+  revalidatePath('/dashboard/candidate/profile');
+  redirect('/dashboard/candidate/profile?saved=1');
+}

@@ -47,8 +47,9 @@ export async function proxy(request: NextRequest) {
 
   // Redirect authenticated users away from auth pages
   if (user && AUTH_ROUTES.some((r) => pathname.startsWith(r))) {
+    const role = (user.user_metadata?.role as string) ?? 'employer';
     const dashboardUrl = request.nextUrl.clone();
-    dashboardUrl.pathname = '/dashboard/employer';
+    dashboardUrl.pathname = role === 'candidate' ? '/dashboard/candidate' : '/dashboard/employer';
     return NextResponse.redirect(dashboardUrl);
   }
 
