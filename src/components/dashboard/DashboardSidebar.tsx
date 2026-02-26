@@ -7,6 +7,7 @@ import {
   Briefcase,
   PlusCircle,
   Users,
+  UserSearch,
   Settings,
   LogOut,
   Zap,
@@ -25,6 +26,7 @@ const NAV_ITEMS = [
   { label: 'My Jobs', href: '/dashboard/employer/jobs', icon: Briefcase },
   { label: 'Post a Job', href: '/dashboard/employer/post', icon: PlusCircle },
   { label: 'Applicants', href: '/dashboard/employer/applicants', icon: Users },
+  { label: 'Candidates', href: '/dashboard/employer/candidates', icon: UserSearch },
   { label: 'Settings', href: '/dashboard/employer/settings', icon: Settings },
 ];
 
