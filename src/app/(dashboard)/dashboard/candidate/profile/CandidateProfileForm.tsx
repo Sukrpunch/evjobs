@@ -2,6 +2,7 @@
 
 import { CheckCircle2 } from 'lucide-react';
 import { updateCandidateProfile } from './actions';
+import { ResumeUpload } from '@/components/candidate/ResumeUpload';
 import type { Candidate } from '@/types';
 
 interface Props {
@@ -93,6 +94,17 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
           />
           <p className="text-xs text-slate-400">Separate with commas</p>
         </div>
+      </div>
+
+      {/* Resume upload */}
+      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+        <div>
+          <h2 className="font-semibold text-slate-900">Resume</h2>
+          <p className="text-sm text-slate-500 mt-0.5">
+            Upload your resume so employers can review your full background after unlocking your profile.
+          </p>
+        </div>
+        <ResumeUpload currentResumeUrl={candidate?.resume_url} />
       </div>
 
       {/* Preferences */}
