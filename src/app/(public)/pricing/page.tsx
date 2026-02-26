@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { CheckCircle, Zap } from 'lucide-react';
 import Link from 'next/link';
+import { CheckoutButton } from '@/components/stripe/CheckoutButton';
 
 export const metadata: Metadata = {
   title: 'Pricing',
@@ -10,8 +11,19 @@ export const metadata: Metadata = {
 
 const LAUNCH_END_DATE = process.env.NEXT_PUBLIC_FREE_LAUNCH_END_DATE ?? 'TBD';
 
-const PLANS = [
+const PLANS: {
+  key: 'single' | 'bundle' | 'unlimited';
+  name: string;
+  price: number;
+  period: string;
+  description: string;
+  features: string[];
+  cta: string;
+  highlight: boolean;
+  badge?: string;
+}[] = [
   {
+    key: 'single',
     name: 'Single Post',
     price: 299,
     period: 'per listing',
@@ -24,10 +36,10 @@ const PLANS = [
       'Employer dashboard access',
     ],
     cta: 'Post a Job',
-    href: '/employers/post-job',
     highlight: false,
   },
   {
+    key: 'bundle',
     name: 'Bundle',
     price: 799,
     period: '5 listings',
@@ -41,11 +53,11 @@ const PLANS = [
       'Save $696 vs single posts',
     ],
     cta: 'Get the Bundle',
-    href: '/employers/post-job',
     highlight: true,
     badge: 'Most Popular',
   },
   {
+    key: 'unlimited',
     name: 'Unlimited',
     price: 499,
     period: 'per month',
@@ -59,7 +71,6 @@ const PLANS = [
       'Priority support',
     ],
     cta: 'Start Unlimited',
-    href: '/employers/post-job',
     highlight: false,
   },
 ];
@@ -81,6 +92,7 @@ const RESUME_DB = {
 };
 
 export default function PricingPage() {
+  const freeLaunch = process.env.FREE_LAUNCH_MODE === 'true';
   return (
     <div className="min-h-screen bg-slate-50">
 
@@ -149,16 +161,12 @@ export default function PricingPage() {
                 ))}
               </ul>
 
-              <Link
-                href={plan.href}
-                className={`block w-full text-center font-semibold py-3 rounded-xl transition-colors ${
-                  plan.highlight
-                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                    : 'border-2 border-emerald-600 text-emerald-700 hover:bg-emerald-50'
-                }`}
-              >
-                {plan.cta} — Free Now
-              </Link>
+              <CheckoutButton
+                plan={plan.key}
+                label={freeLaunch ? `${plan.cta} — Free Now` : plan.cta}
+                variant={plan.highlight ? 'primary' : 'outline'}
+                freeLaunch={freeLaunch}
+              />
             </div>
           ))}
         </div>
@@ -190,12 +198,12 @@ export default function PricingPage() {
                   FREE until {LAUNCH_END_DATE}
                 </div>
               </div>
-              <Link
-                href="/employers/post-job"
-                className="block bg-white text-slate-900 font-bold px-6 py-3 rounded-xl hover:bg-slate-100 transition-colors"
-              >
-                Access Resume DB — Free
-              </Link>
+              <CheckoutButton
+                plan="resume_db"
+                label={freeLaunch ? 'Access Resume DB — Free' : 'Access Resume Database'}
+                variant="white"
+                freeLaunch={freeLaunch}
+              />
             </div>
           </div>
         </div>
