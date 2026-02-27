@@ -9,7 +9,13 @@ export const metadata: Metadata = {
     'BESSjobs.com pricing. Free during our launch period — post unlimited jobs at no cost.',
 };
 
-const LAUNCH_END_DATE = process.env.NEXT_PUBLIC_FREE_LAUNCH_END_DATE ?? 'TBD';
+const LAUNCH_END_DATE = process.env.NEXT_PUBLIC_FREE_LAUNCH_END_DATE ?? 'July 4, 2026';
+
+// Early-bird: 50% off June 4 – July 4, 2026
+const now = new Date();
+const EARLY_BIRD_START = new Date('2026-06-04T00:00:00');
+const LAUNCH_DATE = new Date('2026-07-04T00:00:00');
+const isEarlyBird = now >= EARLY_BIRD_START && now < LAUNCH_DATE;
 
 const PLANS: {
   key: 'single' | 'bundle' | 'unlimited';
@@ -93,24 +99,34 @@ const RESUME_DB = {
 
 export default function PricingPage() {
   const freeLaunch = process.env.FREE_LAUNCH_MODE === 'true';
+  const earlyBird = isEarlyBird;
   return (
     <div className="min-h-screen bg-slate-50">
 
       {/* Hero */}
       <section className="bg-white border-b border-slate-200 py-14 px-4 text-center">
         <div className="max-w-3xl mx-auto space-y-4">
-          {/* Free launch badge */}
-          <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-300 text-emerald-700 text-sm font-semibold px-5 py-2 rounded-full">
-            <Zap size={15} fill="currentColor" />
-            FREE during our launch period — pricing takes effect {LAUNCH_END_DATE}
-          </div>
+          {/* Launch badge */}
+          {earlyBird ? (
+            <div className="inline-flex items-center gap-2 bg-amber-50 border border-amber-300 text-amber-700 text-sm font-semibold px-5 py-2 rounded-full">
+              <Zap size={15} fill="currentColor" />
+              ⚡ Early-Bird Special — 50% off all plans through July 4, 2026
+            </div>
+          ) : (
+            <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-300 text-emerald-700 text-sm font-semibold px-5 py-2 rounded-full">
+              <Zap size={15} fill="currentColor" />
+              FREE during our launch period — pricing takes effect {LAUNCH_END_DATE}
+            </div>
+          )}
 
           <h1 className="text-4xl font-extrabold text-slate-900 leading-tight">
             Simple, Transparent Pricing
           </h1>
           <p className="text-slate-500 text-lg">
-            Post jobs for free until <strong>{LAUNCH_END_DATE}</strong>. Lock in
-            your account now — no credit card required during the free period.
+            {earlyBird
+              ? <>Lock in <strong>50% off</strong> through July 4, 2026. Full pricing takes effect on Independence Day.</>
+              : <>Post jobs for free until <strong>{LAUNCH_END_DATE}</strong>. Lock in your account now — no credit card required during the free period.</>
+            }
           </p>
         </div>
       </section>
@@ -138,7 +154,7 @@ export default function PricingPage() {
                 <p className="text-sm text-slate-500 mt-1">{plan.description}</p>
               </div>
 
-              {/* Struck-through price */}
+              {/* Price display */}
               <div className="space-y-1">
                 <div className="flex items-baseline gap-2">
                   <span className="text-4xl font-extrabold text-slate-400 line-through decoration-red-400 decoration-2">
@@ -146,10 +162,25 @@ export default function PricingPage() {
                   </span>
                   <span className="text-sm text-slate-400 line-through">{plan.period}</span>
                 </div>
-                <div className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-sm font-semibold px-3 py-1 rounded-full">
-                  <Zap size={12} fill="currentColor" />
-                  FREE until {LAUNCH_END_DATE}
-                </div>
+                {earlyBird ? (
+                  <div className="space-y-1">
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-3xl font-extrabold text-amber-600">
+                        ${Math.round(plan.price * 0.5).toLocaleString()}
+                      </span>
+                      <span className="text-sm text-slate-500">{plan.period}</span>
+                    </div>
+                    <div className="inline-flex items-center gap-1.5 bg-amber-100 text-amber-800 text-sm font-semibold px-3 py-1 rounded-full">
+                      <Zap size={12} fill="currentColor" />
+                      50% off — through July 4
+                    </div>
+                  </div>
+                ) : freeLaunch ? (
+                  <div className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-sm font-semibold px-3 py-1 rounded-full">
+                    <Zap size={12} fill="currentColor" />
+                    FREE until {LAUNCH_END_DATE}
+                  </div>
+                ) : null}
               </div>
 
               <ul className="space-y-2.5">
@@ -193,10 +224,20 @@ export default function PricingPage() {
                 <div className="text-4xl font-extrabold text-slate-400 line-through decoration-red-400 decoration-2">
                   ${RESUME_DB.price}/mo
                 </div>
-                <div className="inline-flex items-center gap-1.5 bg-emerald-600 text-white text-sm font-semibold px-3 py-1 rounded-full mt-2">
-                  <Zap size={12} fill="currentColor" />
-                  FREE until {LAUNCH_END_DATE}
-                </div>
+                {earlyBird ? (
+                  <div className="mt-1 space-y-1">
+                    <div className="text-3xl font-extrabold text-amber-400">${Math.round(RESUME_DB.price * 0.5)}/mo</div>
+                    <div className="inline-flex items-center gap-1.5 bg-amber-500 text-white text-sm font-semibold px-3 py-1 rounded-full">
+                      <Zap size={12} fill="currentColor" />
+                      50% off — through July 4
+                    </div>
+                  </div>
+                ) : (
+                  <div className="inline-flex items-center gap-1.5 bg-emerald-600 text-white text-sm font-semibold px-3 py-1 rounded-full mt-2">
+                    <Zap size={12} fill="currentColor" />
+                    FREE until {LAUNCH_END_DATE}
+                  </div>
+                )}
               </div>
               <CheckoutButton
                 plan="resume_db"

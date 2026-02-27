@@ -57,7 +57,7 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-flex items-center gap-2 bg-emerald-900/50 border border-emerald-700 text-emerald-300 text-sm font-medium px-4 py-1.5 rounded-full">
             <Zap size={14} fill="currentColor" />
-            The #1 Job Board for the BESS Industry
+            Founded by BESS Industry Veterans · The #1 Job Board for Energy Storage
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">

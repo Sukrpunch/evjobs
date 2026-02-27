@@ -17,21 +17,30 @@ export default function AboutPage() {
           <div className="inline-flex items-center gap-2 bg-emerald-900/50 border border-emerald-700 text-emerald-300 text-sm font-medium px-4 py-1.5 rounded-full">
             <Zap size={14} fill="currentColor" /> Our Story
           </div>
+          <div className="inline-flex items-center gap-2 bg-emerald-900/50 border border-emerald-700 text-emerald-300 text-sm font-medium px-4 py-1.5 rounded-full">
+            <Zap size={14} fill="currentColor" /> Founded by BESS Industry Veterans
+          </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight">
             Built for BESS.<br />
             <span className="text-emerald-400">By people who get it.</span>
           </h1>
           <p className="text-slate-300 text-lg max-w-xl mx-auto">
-            BESSjobs.com exists because the energy storage industry deserved better than generic job boards.
+            BESSjobs.com was built by BESS industry veterans who know firsthand what great talent looks like — and how hard it is to find.
           </p>
         </div>
       </section>
 
-      {/* Mission */}
+      {/* Founder story */}
       <section className="py-16 px-4 bg-slate-50">
         <div className="max-w-3xl mx-auto space-y-6">
-          <h2 className="text-3xl font-bold text-slate-900">The Problem We&apos;re Solving</h2>
+          <h2 className="text-3xl font-bold text-slate-900">Why We Built This</h2>
           <div className="prose text-slate-600 space-y-4 text-lg leading-relaxed">
+            <p>
+              BESSjobs.com was founded by veterans of the battery energy storage industry —
+              people who have led cross-functional teams, managed complex BESS programs, and
+              lived the talent challenge from the inside. We know what it takes to build a
+              high-performing BESS team, because we&apos;ve built them.
+            </p>
             <p>
               The BESS industry is growing at an extraordinary pace. Gigawatts of battery storage
               are being deployed every quarter — and behind every project is a team of specialized
