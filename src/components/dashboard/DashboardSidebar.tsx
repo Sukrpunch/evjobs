@@ -8,6 +8,7 @@ import {
   PlusCircle,
   Users,
   UserSearch,
+  TrendingUp,
   Settings,
   LogOut,
   Zap,
@@ -23,6 +24,7 @@ interface Props {
 
 const NAV_ITEMS = [
   { label: 'Dashboard', href: '/dashboard/employer', icon: LayoutDashboard },
+  { label: 'Analytics', href: '/dashboard/employer/analytics', icon: TrendingUp },
   { label: 'My Jobs', href: '/dashboard/employer/jobs', icon: Briefcase },
   { label: 'Post a Job', href: '/dashboard/employer/post', icon: PlusCircle },
   { label: 'Applicants', href: '/dashboard/employer/applicants', icon: Users },
