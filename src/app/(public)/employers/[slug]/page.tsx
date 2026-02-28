@@ -9,6 +9,8 @@ import { createClient } from '@/lib/supabase/server';
 import { JobCard } from '@/components/jobs/JobCard';
 import type { Employer, Job } from '@/types';
 import companiesData from '@/data/companies.json';
+import { CompanyViewTracker } from '@/components/company/CompanyViewTracker';
+import { FollowCompanyButton } from '@/components/company/FollowCompanyButton';
 
 // ── Types ──────────────────────────────────────────────────────────────────
 
@@ -154,6 +156,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
 
   return (
     <div className="min-h-screen bg-slate-50">
+      <CompanyViewTracker slug={slug} />
 
       {/* Unclaimed banner */}
       {!isClaimed && profile && (
@@ -235,6 +238,11 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
                 <p className="mt-4 text-slate-600 text-sm leading-relaxed max-w-2xl">{displayDescription}</p>
               )}
             </div>
+          </div>
+
+          {/* Follow button */}
+          <div className="mt-5 max-w-xs">
+            <FollowCompanyButton companySlug={slug} companyName={displayName} />
           </div>
 
           {/* Metadata tags */}
