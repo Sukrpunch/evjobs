@@ -16,14 +16,14 @@ export async function saveSettings(formData: FormData) {
 
   await supabase
     .from('employers')
-    .update({
+    .upsert({
+      user_id: user.id,
       company_name,
       website: website || null,
       location: location || null,
       description: description || null,
-    })
-    .eq('user_id', user.id);
+    }, { onConflict: 'user_id' });
 
   revalidatePath('/dashboard/employer');
-  redirect('/dashboard/employer/settings?saved=1');
+  redirect('/dashboard/employer?saved=1');
 }

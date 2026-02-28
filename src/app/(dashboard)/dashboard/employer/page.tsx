@@ -6,13 +6,14 @@ import { Briefcase, Users, Eye, PlusCircle, ArrowRight, Zap } from 'lucide-react
 export default async function EmployerDashboardPage({
   searchParams,
 }: {
-  searchParams: Promise<{ welcome?: string }>;
+  searchParams: Promise<{ welcome?: string; saved?: string }>;
 }) {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect('/login');
 
   const params = await searchParams;
+  const saved = params.saved === '1';
 
   // Fetch employer
   const { data: employer } = await supabase
@@ -57,6 +58,13 @@ export default async function EmployerDashboardPage({
 
   return (
     <div className="space-y-8">
+
+      {/* Settings saved banner */}
+      {saved && (
+        <div className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800">
+          ✓ Company settings saved successfully.
+        </div>
+      )}
 
       {/* Welcome banner */}
       {params.welcome && (
