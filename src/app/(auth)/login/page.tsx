@@ -6,6 +6,10 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { signIn } from '@/lib/auth/actions';
 
+async function handleSignIn(formData: FormData): Promise<void> {
+  await signIn(formData);
+}
+
 function LoginForm() {
   const searchParams = useSearchParams();
   const error = searchParams.get('error');
@@ -49,7 +53,7 @@ function LoginForm() {
         )}
 
         {/* Form */}
-        <form action={signIn} className="space-y-4">
+        <form action={handleSignIn} className="space-y-4">
           <input type="hidden" name="type" value={type} />
 
           <div className="space-y-1.5">
