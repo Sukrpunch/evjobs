@@ -7,6 +7,7 @@ import { Menu, X, Zap } from 'lucide-react';
 const navLinks = [
   { label: 'Find Jobs', href: '/jobs' },
   { label: 'For Employers', href: '/employers' },
+  { label: 'Claim Your Profile', href: '/claim' },
   { label: 'Recruiting', href: '/recruiting' },
   { label: 'Pricing', href: '/pricing' },
   { label: '⚡ Charged', href: '/newsletter' },

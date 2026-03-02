@@ -4,7 +4,7 @@ import { useSearchParams } from 'next/navigation';
 import { Suspense } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { signIn } from './actions';
+import { signIn } from '@/lib/auth/actions';
 
 function LoginForm() {
   const searchParams = useSearchParams();
