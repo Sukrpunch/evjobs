@@ -9,19 +9,46 @@
     "employees": "1000-2000",
     "employeeTier": "enterprise",
     "description": "Fluence Energy is a global leader in energy storage technology and services, backed by Siemens and AES. The company delivers intelligent, integrated battery energy storage systems for utilities, grid operators, and independent power producers worldwide. Their Fluence IQ platform provides AI-powered optimization software for managing storage assets at scale.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "project-development", "software-controls", "operations-maintenance", "sales-business-development", "finance-investment", "commissioning"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "software-controls",
+      "operations-maintenance",
+      "sales-business-development",
+      "finance-investment",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/fluence-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/fluenceenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["grid-scale", "software", "global-operator", "publicly-traded"]
+    "tags": [
+      "grid-scale",
+      "software",
+      "global-operator",
+      "publicly-traded"
+    ]
   },
   {
     "slug": "powin-energy",
@@ -33,19 +60,43 @@
     "employees": "200-500",
     "employeeTier": "mid",
     "description": "Powin Energy is a leading US battery energy storage system integrator offering fully integrated, turnkey utility-scale BESS solutions for utilities, independent power producers, and project developers. Their StackOS software platform provides seamless energy storage management from dispatch to optimization. Powin has deployed gigawatt-hours of systems with an industry-leading 98.1% fleetwide availability.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "MISO", "PJM", "SPP", "ISO-NE"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "project-development", "software-controls", "operations-maintenance", "commissioning", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "PJM",
+      "SPP",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "software-controls",
+      "operations-maintenance",
+      "commissioning",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/powin-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/powin.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["utility-scale", "turnkey", "vertically-integrated"]
+    "tags": [
+      "utility-scale",
+      "turnkey",
+      "vertically-integrated"
+    ]
   },
   {
     "slug": "tesla-energy",
@@ -56,20 +107,49 @@
     "founded": 2003,
     "employees": "5000+",
     "employeeTier": "enterprise",
-    "description": "Tesla Energy is the commercial and utility-scale division of Tesla Inc., delivering the Megapack battery energy storage system—one of the world's most widely deployed large-format BESS products. Tesla also offers Powerwall for residential storage and Powerpack for commercial applications. The company manufactures Megapack at its Gigafactory in Lathrop, California.",
-    "sectors": ["utility-scale", "commercial-industrial", "residential", "front-of-meter", "behind-the-meter"],
+    "description": "Tesla Energy is the commercial and utility-scale division of Tesla Inc., delivering the Megapack battery energy storage system\u2014one of the world's most widely deployed large-format BESS products. Tesla also offers Powerwall for residential storage and Powerpack for commercial applications. The company manufactures Megapack at its Gigafactory in Lathrop, California.",
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "residential",
+      "front-of-meter",
+      "behind-the-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development", "commissioning", "software-controls", "project-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development",
+      "commissioning",
+      "software-controls",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/tesla-motors",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/tesla.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["megapack", "vertically-integrated", "publicly-traded", "manufacturing"]
+    "tags": [
+      "megapack",
+      "vertically-integrated",
+      "publicly-traded",
+      "manufacturing"
+    ]
   },
   {
     "slug": "byd-energy-storage",
@@ -81,43 +161,87 @@
     "employees": "500+",
     "employeeTier": "enterprise",
     "description": "BYD Energy Storage is the US operations arm of BYD Co., one of the world's largest battery manufacturers and electric vehicle companies. The company supplies lithium iron phosphate (LFP) battery energy storage systems for utility-scale, commercial, and industrial applications across North America. BYD's Battery-Box and MC Cube product lines serve a range of market segments from residential to grid-scale.",
-    "sectors": ["utility-scale", "commercial-industrial", "front-of-meter", "behind-the-meter"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "front-of-meter",
+      "behind-the-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance", "commissioning"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/byd",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/byd.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["lfp", "global-manufacturer", "utility-scale"]
+    "tags": [
+      "lfp",
+      "global-manufacturer",
+      "utility-scale"
+    ]
   },
   {
     "slug": "wartsila-energy",
-    "name": "Wärtsilä Energy",
+    "name": "W\u00e4rtsil\u00e4 Energy",
     "website": "https://www.wartsila.com/energy",
     "headquarters": "Houston, TX",
     "state": "TX",
     "founded": 1834,
     "employees": "5000+",
     "employeeTier": "enterprise",
-    "description": "Wärtsilä Energy is the power systems division of Finnish conglomerate Wärtsilä, providing flexible power generation and energy storage solutions for utilities and independent power producers globally. Their GEMS Energy Management System integrates battery storage with gas engines and renewables to optimize grid stability. Wärtsilä has deployed hundreds of MW of energy storage across the Americas.",
-    "sectors": ["utility-scale", "microgrid", "front-of-meter"],
+    "description": "W\u00e4rtsil\u00e4 Energy is the power systems division of Finnish conglomerate W\u00e4rtsil\u00e4, providing flexible power generation and energy storage solutions for utilities and independent power producers globally. Their GEMS Energy Management System integrates battery storage with gas engines and renewables to optimize grid stability. W\u00e4rtsil\u00e4 has deployed hundreds of MW of energy storage across the Americas.",
+    "sectors": [
+      "utility-scale",
+      "microgrid",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "MISO", "PJM", "SPP"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance", "software-controls", "commissioning"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "PJM",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "software-controls",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/wartsila",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/wartsila.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["global-operator", "hybrid-systems", "gas-plus-storage"]
+    "tags": [
+      "global-operator",
+      "hybrid-systems",
+      "gas-plus-storage"
+    ]
   },
   {
     "slug": "catl-us",
@@ -129,19 +253,38 @@
     "employees": "1000+",
     "employeeTier": "enterprise",
     "description": "Contemporary Amperex Technology Co. Limited (CATL) is the world's largest battery manufacturer, with a growing US commercial presence selling LFP and NMC battery cells and energy storage systems to domestic integrators and developers. CATL's EnerOne and EnerC utility-scale BESS products are deployed in major US grid projects. The company is expanding US partnerships amid shifting domestic manufacturing requirements.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/catl-contemporary-amperex-technology",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/catl.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["global-manufacturer", "lfp", "cell-supplier"]
+    "tags": [
+      "global-manufacturer",
+      "lfp",
+      "cell-supplier"
+    ]
   },
   {
     "slug": "stem-inc",
@@ -152,20 +295,46 @@
     "founded": 2009,
     "employees": "400-500",
     "employeeTier": "large",
-    "description": "Stem Inc. is a global leader in AI-driven clean energy solutions, providing battery energy storage systems paired with their Athena® AI software platform for commercial, industrial, and utility customers. The company manages one of the world's largest operating portfolios of distributed energy storage assets. Stem serves asset owners, operators, and developers seeking to maximize the economic and environmental value of energy portfolios.",
-    "sectors": ["commercial-industrial", "utility-scale", "virtual-power-plant", "behind-the-meter"],
+    "description": "Stem Inc. is a global leader in AI-driven clean energy solutions, providing battery energy storage systems paired with their Athena\u00ae AI software platform for commercial, industrial, and utility customers. The company manages one of the world's largest operating portfolios of distributed energy storage assets. Stem serves asset owners, operators, and developers seeking to maximize the economic and environmental value of energy portfolios.",
+    "sectors": [
+      "commercial-industrial",
+      "utility-scale",
+      "virtual-power-plant",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "engineering", "sales-business-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/stem-inc",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/stem.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["ai-optimization", "software", "publicly-traded", "distributed-storage"]
+    "tags": [
+      "ai-optimization",
+      "software",
+      "publicly-traded",
+      "distributed-storage"
+    ]
   },
   {
     "slug": "saft-america",
@@ -177,19 +346,39 @@
     "employees": "1000+",
     "employeeTier": "enterprise",
     "description": "Saft, a subsidiary of TotalEnergies, designs and manufactures advanced battery systems for industrial, defense, and stationary energy storage applications in the United States. Their Intensium Max+ and Saft Evolion lithium-ion products serve utility-scale and microgrid BESS markets. Saft maintains US manufacturing and significant operations serving critical infrastructure, telecom, and grid-scale energy storage clients.",
-    "sectors": ["utility-scale", "microgrid", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "microgrid",
+      "commercial-industrial"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development", "commissioning"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/saft",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/saftbatteries.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["industrial-batteries", "defense", "totalenergies"]
+    "tags": [
+      "industrial-batteries",
+      "defense",
+      "totalenergies"
+    ]
   },
   {
     "slug": "flexgen",
@@ -201,19 +390,43 @@
     "employees": "200-500",
     "employeeTier": "mid",
     "description": "FlexGen is an energy storage technology company specializing in grid-scale BESS integration and its HybridOS energy management software platform. The company provides turnkey energy storage solutions and EMS software that automates dispatch of storage, renewables, and generation assets for utilities and IPPs. FlexGen has completed over 100 BESS projects and consistently delivers sites online faster than industry average.",
-    "sectors": ["utility-scale", "microgrid", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "microgrid",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "ERCOT", "CAISO", "MISO", "SPP", "NYISO"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "software-controls", "commissioning", "sales-business-development", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "ERCOT",
+      "CAISO",
+      "MISO",
+      "SPP",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "software-controls",
+      "commissioning",
+      "sales-business-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/flexgen",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/flexgen.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["ems-software", "hybrid-systems", "turnkey"]
+    "tags": [
+      "ems-software",
+      "hybrid-systems",
+      "turnkey"
+    ]
   },
   {
     "slug": "eos-energy-enterprises",
@@ -224,20 +437,41 @@
     "founded": 2008,
     "employees": "200-400",
     "employeeTier": "mid",
-    "description": "Eos Energy Enterprises is a US manufacturer of zinc-based battery energy storage systems designed for long-duration storage applications. Their Znyth™ aqueous zinc battery technology is non-flammable and optimized for 4–16+ hour storage durations at utility and commercial scales. Eos is one of the few domestic manufacturers of non-lithium BESS, positioned to benefit from US energy independence initiatives.",
-    "sectors": ["utility-scale", "commercial-industrial", "front-of-meter"],
+    "description": "Eos Energy Enterprises is a US manufacturer of zinc-based battery energy storage systems designed for long-duration storage applications. Their Znyth\u2122 aqueous zinc battery technology is non-flammable and optimized for 4\u201316+ hour storage durations at utility and commercial scales. Eos is one of the few domestic manufacturers of non-lithium BESS, positioned to benefit from US energy independence initiatives.",
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "MISO", "ERCOT"],
-    "technologies": ["flow-battery"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development", "commissioning", "finance-investment"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "ERCOT"
+    ],
+    "technologies": [
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development",
+      "commissioning",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/eos-energy-storage",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/eose.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["zinc-battery", "long-duration", "publicly-traded", "domestic-manufacturing"]
+    "tags": [
+      "zinc-battery",
+      "long-duration",
+      "publicly-traded",
+      "domestic-manufacturing"
+    ]
   },
   {
     "slug": "electrovaya",
@@ -248,20 +482,36 @@
     "founded": 1996,
     "employees": "100-200",
     "employeeTier": "small",
-    "description": "Electrovaya is a lithium-ion battery technology company with US operations focused on high-safety, long-life battery systems for industrial and energy storage applications. The company's SuperPolymer® lithium-ion technology is deployed in material handling, stationary storage, and specialty applications. Electrovaya serves commercial and industrial customers seeking safer alternatives to conventional lithium-ion chemistry.",
-    "sectors": ["commercial-industrial", "behind-the-meter"],
+    "description": "Electrovaya is a lithium-ion battery technology company with US operations focused on high-safety, long-life battery systems for industrial and energy storage applications. The company's SuperPolymer\u00ae lithium-ion technology is deployed in material handling, stationary storage, and specialty applications. Electrovaya serves commercial and industrial customers seeking safer alternatives to conventional lithium-ion chemistry.",
+    "sectors": [
+      "commercial-industrial",
+      "behind-the-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "NYISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/electrovaya",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/electrovaya.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["industrial", "specialty-chemistry", "publicly-traded"]
+    "tags": [
+      "industrial",
+      "specialty-chemistry",
+      "publicly-traded"
+    ]
   },
   {
     "slug": "form-energy",
@@ -273,19 +523,39 @@
     "employees": "400-600",
     "employeeTier": "large",
     "description": "Form Energy is developing and manufacturing iron-air batteries capable of storing electricity for 100 hours at a fraction of the cost of lithium-ion, enabling true multi-day energy storage for the grid. The company's first commercial manufacturing facility is located in Weirton, West Virginia, employing over 300 workers. Form Energy is backed by leading investors including Breakthrough Energy Ventures, ArcelorMittal, and GE Vernova.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "MISO", "CAISO"],
-    "technologies": ["flow-battery"],
-    "hiringRoles": ["engineering", "operations-maintenance", "commissioning", "project-development", "finance-investment"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "CAISO"
+    ],
+    "technologies": [
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "commissioning",
+      "project-development",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/form-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/formenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["long-duration", "iron-air", "domestic-manufacturing", "deep-tech"]
+    "tags": [
+      "long-duration",
+      "iron-air",
+      "domestic-manufacturing",
+      "deep-tech"
+    ]
   },
   {
     "slug": "ambri",
@@ -297,19 +567,36 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Ambri is developing liquid metal battery technology for long-duration grid energy storage, originating from MIT research. Their calcium-antimony chemistry targets utility-scale applications where long discharge durations and long calendar life are critical. Ambri is backed by Bill Gates' Breakthrough Energy Ventures and has partnered with major utilities for pilot deployments.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "CAISO"],
-    "technologies": ["flow-battery"],
-    "hiringRoles": ["engineering", "operations-maintenance", "project-development"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO"
+    ],
+    "technologies": [
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/ambri-inc",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/ambri.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["long-duration", "liquid-metal", "deep-tech", "mit-spinout"]
+    "tags": [
+      "long-duration",
+      "liquid-metal",
+      "deep-tech",
+      "mit-spinout"
+    ]
   },
   {
     "slug": "invinity-energy-systems",
@@ -321,19 +608,37 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "Invinity Energy Systems manufactures vanadium flow batteries for commercial, industrial, and utility-scale energy storage applications, with US operations based in Portland. Their VS3 and Mistral product lines offer long-duration storage with unlimited cycle life and no capacity degradation. Invinity targets behind-the-meter C&I customers and grid-tied developers seeking long-life, non-degrading storage solutions.",
-    "sectors": ["commercial-industrial", "utility-scale", "behind-the-meter"],
+    "sectors": [
+      "commercial-industrial",
+      "utility-scale",
+      "behind-the-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM"],
-    "technologies": ["flow-battery"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM"
+    ],
+    "technologies": [
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/invinity-energy-systems",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/invinity.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["vanadium-flow", "long-duration", "c-and-i"]
+    "tags": [
+      "vanadium-flow",
+      "long-duration",
+      "c-and-i"
+    ]
   },
   {
     "slug": "arevon-energy",
@@ -345,19 +650,38 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Arevon Energy is a leading American developer, owner, and operator of utility-scale solar, energy storage, and solar-plus-storage projects across the United States. Spun out of Capital Dynamics in 2021, Arevon brings deep expertise in project origination, financing, construction management, and long-term asset management. The company has a multi-gigawatt pipeline of storage and renewable projects.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/arevon",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/arevonenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["solar-plus-storage", "standalone-bess", "asset-management"]
+    "tags": [
+      "solar-plus-storage",
+      "standalone-bess",
+      "asset-management"
+    ]
   },
   {
     "slug": "aypa-power",
@@ -369,19 +693,38 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Aypa Power is a Blackstone-backed independent power producer specializing in the development, ownership, and operation of utility-scale battery energy storage and hybrid renewable energy projects. The company targets high-value energy markets with large-scale standalone BESS and wind/solar hybrid configurations. Aypa has a significant pipeline of projects across ERCOT, CAISO, and other major US markets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT", "CAISO", "PJM", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "ERCOT",
+      "CAISO",
+      "PJM",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/aypa",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/aypa.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["blackstone-portfolio", "standalone-bess", "hybrid-renewables"]
+    "tags": [
+      "blackstone-portfolio",
+      "standalone-bess",
+      "hybrid-renewables"
+    ]
   },
   {
     "slug": "esvolta",
@@ -393,19 +736,37 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "esVolta is an independent power producer focused exclusively on developing, owning, and operating utility-scale battery energy storage systems in North America. The company specializes in standalone BESS projects serving ISO/RTO markets for capacity, ancillary services, and energy arbitrage. esVolta has deployed hundreds of megawatts of battery storage capacity with projects concentrated in CAISO and other western markets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/esvolta",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/esvolta.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["standalone-bess", "west-coast", "storage-only-ipp"]
+    "tags": [
+      "standalone-bess",
+      "west-coast",
+      "storage-only-ipp"
+    ]
   },
   {
     "slug": "jupiter-power",
@@ -417,19 +778,36 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Jupiter Power is a leading developer, owner, and operator of utility-scale battery energy storage projects in Texas and other US deregulated energy markets. The company focuses exclusively on standalone BESS, leveraging deep market expertise in ERCOT to deliver high-value storage solutions for grid reliability and energy arbitrage. Jupiter Power has deployed over 1 GW of battery storage capacity across ERCOT.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "ERCOT",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/jupiter-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/jupiterpower.io",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["ercot-specialist", "standalone-bess", "texas"]
+    "tags": [
+      "ercot-specialist",
+      "standalone-bess",
+      "texas"
+    ]
   },
   {
     "slug": "plus-power",
@@ -441,19 +819,38 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "Plus Power is a leading US developer and owner of utility-scale battery energy storage projects, with a focus on standalone BESS serving multiple ISO markets. The company has built a multi-gigawatt pipeline across CAISO, ERCOT, MISO, and PJM, and has closed some of the largest standalone BESS financings in the US. Plus Power is known for its speed from development to financial close.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "MISO", "PJM"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/plus-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/pluspower.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["standalone-bess", "multi-market", "fast-developer"]
+    "tags": [
+      "standalone-bess",
+      "multi-market",
+      "fast-developer"
+    ]
   },
   {
     "slug": "primergy-solar",
@@ -465,19 +862,36 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "Primergy Solar is a leading developer of utility-scale solar and solar-plus-storage projects in the western United States, backed by Quinbrook Infrastructure Partners. Their flagship Gemini Solar + Storage project in Nevada is one of the largest solar-plus-storage facilities in the world. The company develops, finances, builds, owns, and operates large-scale renewable energy assets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/primergy-solar",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/primergyrenewables.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["solar-plus-storage", "west-coast", "large-scale"]
+    "tags": [
+      "solar-plus-storage",
+      "west-coast",
+      "large-scale"
+    ]
   },
   {
     "slug": "hecate-energy",
@@ -489,19 +903,37 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Hecate Energy is a Chicago-based developer of utility-scale solar and battery energy storage projects, with a strong focus on the MISO and PJM markets in the Midwest and Southeast. The company has a multi-gigawatt pipeline of storage and solar-plus-storage projects and develops projects from site origination through construction and operations. Hecate Energy is backed by leading clean energy infrastructure investors.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["MISO", "PJM", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "MISO",
+      "PJM",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/hecate-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/hecateenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["midwest-developer", "solar-plus-storage", "miso-specialist"]
+    "tags": [
+      "midwest-developer",
+      "solar-plus-storage",
+      "miso-specialist"
+    ]
   },
   {
     "slug": "broad-reach-power",
@@ -513,19 +945,35 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Broad Reach Power is one of the largest standalone battery energy storage developers and operators in ERCOT, having deployed multiple large-scale projects in Texas. The company develops, owns, and operates utility-scale BESS projects that provide grid services including frequency regulation, capacity, and energy arbitrage. Broad Reach Power was acquired by ENGIE in 2022, expanding its global backing.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "ERCOT"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/broad-reach-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/broadreachpower.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["ercot-specialist", "standalone-bess", "engie-backed"]
+    "tags": [
+      "ercot-specialist",
+      "standalone-bess",
+      "engie-backed"
+    ]
   },
   {
     "slug": "eolian",
@@ -537,19 +985,38 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Eolian is a New York-based independent power producer focused on developing, acquiring, and operating large-scale battery energy storage and wind projects across the United States. The company has a multi-gigawatt battery storage pipeline and has completed financings for projects in major ISO markets. Eolian's team combines deep expertise in project development, structured finance, and energy market operations.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["NYISO", "ISO-NE", "PJM", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "NYISO",
+      "ISO-NE",
+      "PJM",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/eolian-lp",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/eolian.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["northeast-developer", "standalone-bess", "wind-storage"]
+    "tags": [
+      "northeast-developer",
+      "standalone-bess",
+      "wind-storage"
+    ]
   },
   {
     "slug": "key-capture-energy",
@@ -561,19 +1028,37 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Key Capture Energy identifies, develops, constructs, and operates large-scale battery energy storage systems to foster greater deployment of renewable energy and improve grid reliability. The company has successfully developed and operates hundreds of MW of BESS capacity in ERCOT and NYISO markets. Key Capture Energy was acquired by SK E&S, bringing additional capital for accelerated US market expansion.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT", "NYISO", "PJM"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "ERCOT",
+      "NYISO",
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/key-capture-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/keycaptureenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["standalone-bess", "sk-es-backed", "multi-market"]
+    "tags": [
+      "standalone-bess",
+      "sk-es-backed",
+      "multi-market"
+    ]
   },
   {
     "slug": "energy-vault",
@@ -584,20 +1069,40 @@
     "founded": 2017,
     "employees": "200-400",
     "employeeTier": "mid",
-    "description": "Energy Vault is developing gravity-based and battery energy storage systems designed to deliver cost-competitive, long-duration storage at grid scale. Their EVx™ gravity energy storage system uses purpose-built composite blocks to store and release energy, while their BESS products serve utility and commercial customers. Energy Vault is a publicly traded company deploying projects in the US and internationally.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "description": "Energy Vault is developing gravity-based and battery energy storage systems designed to deliver cost-competitive, long-duration storage at grid scale. Their EVx\u2122 gravity energy storage system uses purpose-built composite blocks to store and release energy, while their BESS products serve utility and commercial customers. Energy Vault is a publicly traded company deploying projects in the US and internationally.",
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM"],
-    "technologies": ["lithium-ion", "compressed-air"],
-    "hiringRoles": ["engineering", "project-development", "sales-business-development", "commissioning", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "compressed-air"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "sales-business-development",
+      "commissioning",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/energy-vault-inc",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/energyvault.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["gravity-storage", "long-duration", "publicly-traded"]
+    "tags": [
+      "gravity-storage",
+      "long-duration",
+      "publicly-traded"
+    ]
   },
   {
     "slug": "nextera-energy-resources",
@@ -609,19 +1114,42 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "NextEra Energy Resources is the world's largest generator of renewable energy from wind and solar, and one of the most active developers of battery energy storage in the United States. The company has a massive BESS pipeline exceeding 30 GW and regularly leads in new storage capacity additions across all major US markets. NextEra offers energy storage paired with solar and wind, as well as standalone BESS.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/nextera-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/nexteraenergyresources.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["largest-renewables-developer", "publicly-traded", "multi-market"]
+    "tags": [
+      "largest-renewables-developer",
+      "publicly-traded",
+      "multi-market"
+    ]
   },
   {
     "slug": "aes-clean-energy",
@@ -633,19 +1161,42 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "AES Clean Energy is the US renewable energy and storage division of AES Corporation, one of the world's leading power companies. AES has deployed gigawatts of battery energy storage across the US through its Fluence joint venture and direct project development, and continues to expand its storage pipeline through utility PPAs and merchant projects. AES Clean Energy develops, builds, owns, and operates large-scale renewable and storage assets.",
-    "sectors": ["utility-scale", "front-of-meter", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter",
+      "commercial-industrial"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/aes-corporation",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/aescorporation.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["global-utility", "publicly-traded", "fluence-parent"]
+    "tags": [
+      "global-utility",
+      "publicly-traded",
+      "fluence-parent"
+    ]
   },
   {
     "slug": "dominion-energy",
@@ -657,19 +1208,35 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Dominion Energy is a major US electric and natural gas utility serving approximately 7 million customers, with a growing portfolio of utility-scale battery energy storage systems across its Virginia and Southeast service territory. The company has committed billions of dollars to clean energy transition including large BESS deployments to support offshore wind integration and grid reliability. Dominion is one of the largest regulated utilities actively procuring and deploying grid-scale storage.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "utility",
-    "isoMarkets": ["PJM"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/dominion-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/dominionenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["regulated-utility", "publicly-traded", "offshore-wind-integration"]
+    "tags": [
+      "regulated-utility",
+      "publicly-traded",
+      "offshore-wind-integration"
+    ]
   },
   {
     "slug": "duke-energy",
@@ -681,19 +1248,36 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Duke Energy is one of the largest US electric utility holding companies, serving approximately 8 million customers across the Southeast and Midwest. The company is investing heavily in grid modernization and battery energy storage to support its coal plant retirements and growing renewable generation fleet. Duke Energy actively develops and procures utility-scale BESS through both regulated IRP processes and competitive solicitations.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "utility",
-    "isoMarkets": ["PJM", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "PJM",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/duke-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/duke-energy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["regulated-utility", "publicly-traded", "southeast"]
+    "tags": [
+      "regulated-utility",
+      "publicly-traded",
+      "southeast"
+    ]
   },
   {
     "slug": "pacific-gas-electric",
@@ -705,19 +1289,36 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Pacific Gas and Electric (PG&E) is California's largest investor-owned electric and gas utility, serving 16 million customers, and has been a major procurer of battery energy storage to support California's aggressive renewable energy mandates. PG&E has procured thousands of MWh of utility-scale BESS through long-term contracts and owns significant behind-the-meter and front-of-meter storage assets. The utility is a leader in grid modernization and demand response programs involving storage.",
-    "sectors": ["utility-scale", "front-of-meter", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter",
+      "commercial-industrial"
+    ],
     "companyType": "utility",
-    "isoMarkets": ["CAISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/pge",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/pge.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["regulated-utility", "publicly-traded", "california-leader"]
+    "tags": [
+      "regulated-utility",
+      "publicly-traded",
+      "california-leader"
+    ]
   },
   {
     "slug": "southern-company",
@@ -729,19 +1330,35 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Southern Company is a leading US energy company providing electric and gas service to customers across the Southeast, including Georgia, Alabama, Mississippi, and Florida. The company is actively developing battery energy storage alongside renewables to support clean energy transition goals and grid reliability requirements. Southern Company's subsidiaries Georgia Power and Alabama Power are among the most active utility procurers of utility-scale BESS in the region.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "utility",
-    "isoMarkets": ["MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/southern-company",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/southerncompany.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["regulated-utility", "publicly-traded", "southeast"]
+    "tags": [
+      "regulated-utility",
+      "publicly-traded",
+      "southeast"
+    ]
   },
   {
     "slug": "burns-mcdonnell",
@@ -753,19 +1370,40 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Burns & McDonnell is a full-service engineering, architecture, construction, operations, and government solutions firm with a major practice in battery energy storage EPC services. The company provides turnkey EPC delivery for utility-scale BESS projects including engineering, environmental, procurement, and direct-hire construction across the US. Burns & McDonnell's storage team has extensive experience with interconnection studies, permitting, and bankable project execution.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["PJM", "MISO", "ERCOT", "SPP", "CAISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "ERCOT",
+      "SPP",
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/burns-mcdonnell",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/burnsmcd.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "engineering", "employee-owned", "multi-market"]
+    "tags": [
+      "epc",
+      "engineering",
+      "employee-owned",
+      "multi-market"
+    ]
   },
   {
     "slug": "mortenson-energy",
@@ -777,19 +1415,40 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Mortenson Energy is one of the leading EPC contractors for renewable energy and battery energy storage projects in the United States, with a proven track record of completing large-scale BESS installations across multiple ISO markets. The company provides full-service design-build and EPC services for utility-scale storage projects, leveraging deep construction expertise and established supply chain relationships. Mortenson is an employee-owned company with an exceptional safety record.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["MISO", "ERCOT", "CAISO", "PJM", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "MISO",
+      "ERCOT",
+      "CAISO",
+      "PJM",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/mortenson",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/mortenson.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "employee-owned", "construction", "renewable-energy"]
+    "tags": [
+      "epc",
+      "employee-owned",
+      "construction",
+      "renewable-energy"
+    ]
   },
   {
     "slug": "primoris-services",
@@ -801,19 +1460,39 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Primoris Services Corporation is a leading specialty contractor providing construction, fabrication, and EPC services for the utility-scale solar, wind, and battery energy storage sectors. The company's Energy segment delivers turnkey BESS construction, electrical substation work, and solar EPC services to developers, utilities, and IPPs across the US. Primoris is publicly traded and has grown rapidly through clean energy project wins.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["ERCOT", "CAISO", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "ERCOT",
+      "CAISO",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/primoris-services-corporation",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/primoriscorp.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "specialty-contractor", "publicly-traded"]
+    "tags": [
+      "epc",
+      "specialty-contractor",
+      "publicly-traded"
+    ]
   },
   {
     "slug": "iea-energy-services",
@@ -825,19 +1504,39 @@
     "employees": "2000-5000",
     "employeeTier": "enterprise",
     "description": "IEA Energy Services (now part of MYR Group) is a leading EPC contractor for wind, solar, and battery energy storage projects across the United States. The company provides full-service construction, balance-of-plant, and substation services for utility-scale renewable and storage projects. IEA has built some of the largest BESS installations in the US, with a track record spanning multiple ISO markets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["MISO", "ERCOT", "PJM", "CAISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "MISO",
+      "ERCOT",
+      "PJM",
+      "CAISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/iea-energy-services",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/ieaenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "wind-solar-storage", "myr-group"]
+    "tags": [
+      "epc",
+      "wind-solar-storage",
+      "myr-group"
+    ]
   },
   {
     "slug": "quanta-services",
@@ -849,19 +1548,42 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Quanta Services is one of the largest specialty contractors in the US, providing infrastructure services for the electric power, pipeline, industrial, and communications industries including a rapidly growing battery energy storage construction practice. Through its Renewable Energy segment, Quanta delivers EPC and construction services for utility-scale BESS, solar, and wind projects. Quanta's scale, workforce, and geographic reach make it a preferred contractor for major BESS developers and utilities.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["ERCOT", "CAISO", "PJM", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "ERCOT",
+      "CAISO",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/quanta-services",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/quantaservices.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "specialty-contractor", "publicly-traded", "grid-infrastructure"]
+    "tags": [
+      "epc",
+      "specialty-contractor",
+      "publicly-traded",
+      "grid-infrastructure"
+    ]
   },
   {
     "slug": "black-veatch",
@@ -873,19 +1595,44 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Black & Veatch is a global engineering, procurement, and construction company with one of the largest energy storage practices in the US, spanning consulting, engineering, and EPC delivery for utility-scale BESS. The company provides integrated services from feasibility studies and interconnection support through full EPC and commissioning for major storage projects. Black & Veatch also publishes widely cited research on energy storage market trends.",
-    "sectors": ["utility-scale", "microgrid", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "microgrid",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "MISO", "ISO-NE", "SPP"],
-    "technologies": ["lithium-ion", "flow-battery"],
-    "hiringRoles": ["engineering", "commissioning", "project-development", "operations-maintenance", "consulting"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "ISO-NE",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "commissioning",
+      "project-development",
+      "operations-maintenance",
+      "consulting"
+    ],
     "linkedinUrl": "https://linkedin.com/company/black-veatch",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/bv.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["epc", "consulting", "engineering", "employee-owned"]
+    "tags": [
+      "epc",
+      "consulting",
+      "engineering",
+      "employee-owned"
+    ]
   },
   {
     "slug": "sargent-lundy",
@@ -897,19 +1644,37 @@
     "employees": "2000-5000",
     "employeeTier": "enterprise",
     "description": "Sargent & Lundy is an employee-owned engineering firm specializing in power generation infrastructure, with a growing practice in battery energy storage system engineering, owner's engineering, and technical due diligence. The company provides BESS feasibility studies, preliminary and detailed engineering, and independent engineering services for project finance transactions. Sargent & Lundy's deep power sector expertise makes it a trusted partner for complex grid-scale storage projects.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["PJM", "MISO", "ERCOT", "CAISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "ERCOT",
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/sargent-lundy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/sargentlundy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["engineering", "owners-engineer", "employee-owned", "power-sector"]
+    "tags": [
+      "engineering",
+      "owners-engineer",
+      "employee-owned",
+      "power-sector"
+    ]
   },
   {
     "slug": "wood-group",
@@ -921,19 +1686,41 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Wood Group is a global consulting and engineering company with a significant US energy storage practice providing technical advisory, owner's engineering, and asset management services for utility-scale BESS projects. The company supports developers, lenders, and utilities with feasibility assessments, technology reviews, bankability reports, and construction monitoring for battery storage deployments. Wood Group serves clients across all major US ISO markets.",
-    "sectors": ["utility-scale", "front-of-meter", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter",
+      "commercial-industrial"
+    ],
     "companyType": "consulting",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion", "flow-battery"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/woodplc",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/woodplc.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["consulting", "owners-engineer", "technical-advisory", "global"]
+    "tags": [
+      "consulting",
+      "owners-engineer",
+      "technical-advisory",
+      "global"
+    ]
   },
   {
     "slug": "autogrid",
@@ -945,19 +1732,39 @@
     "employees": "100-300",
     "employeeTier": "mid",
     "description": "AutoGrid is a leading energy software company providing AI-powered flexibility management and distributed energy resource (DER) optimization platforms used by utilities and energy companies to manage BESS, demand response, and virtual power plants. Their Energy Internet Platform enables operators to optimize thousands of distributed assets including behind-the-meter batteries for grid services. AutoGrid serves utilities across the US and internationally.",
-    "sectors": ["virtual-power-plant", "commercial-industrial", "behind-the-meter"],
+    "sectors": [
+      "virtual-power-plant",
+      "commercial-industrial",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["CAISO", "PJM", "ERCOT", "MISO"],
-    "technologies": ["software-controls"],
-    "hiringRoles": ["software-controls", "sales-business-development", "engineering"],
+    "isoMarkets": [
+      "CAISO",
+      "PJM",
+      "ERCOT",
+      "MISO"
+    ],
+    "technologies": [
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "sales-business-development",
+      "engineering"
+    ],
     "linkedinUrl": "https://linkedin.com/company/auto-grid-systems",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/auto-grid.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["ai-optimization", "der-management", "virtual-power-plant", "software"]
+    "tags": [
+      "ai-optimization",
+      "der-management",
+      "virtual-power-plant",
+      "software"
+    ]
   },
   {
     "slug": "powerflex",
@@ -969,19 +1776,39 @@
     "employees": "100-300",
     "employeeTier": "mid",
     "description": "PowerFlex, a subsidiary of EDF Renewables, provides smart energy management systems integrating EV charging, solar, and battery energy storage for commercial and industrial facilities. Their PowerFlex Energy Operating System (EOS) optimizes behind-the-meter BESS alongside onsite solar and EV charging to minimize demand charges and maximize clean energy usage. PowerFlex serves Fortune 500 companies, hospitals, universities, and corporate campuses across the US.",
-    "sectors": ["commercial-industrial", "behind-the-meter"],
+    "sectors": [
+      "commercial-industrial",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["CAISO", "PJM", "ERCOT"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "engineering", "sales-business-development", "commissioning"],
+    "isoMarkets": [
+      "CAISO",
+      "PJM",
+      "ERCOT"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "engineering",
+      "sales-business-development",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/powerflex",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/powerflex.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["c-and-i", "ev-charging", "solar-plus-storage", "edf-backed"]
+    "tags": [
+      "c-and-i",
+      "ev-charging",
+      "solar-plus-storage",
+      "edf-backed"
+    ]
   },
   {
     "slug": "schneider-electric-energy",
@@ -993,19 +1820,43 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Schneider Electric, through its acquisition of Enbala in 2020, provides advanced distributed energy resource management software (DERMS) and energy storage optimization platforms for utilities, aggregators, and commercial customers. Their EcoStruxure platform integrates BESS control with building automation, microgrids, and grid services programs. Schneider Electric is one of the largest energy management and automation companies in the world with deep US operations.",
-    "sectors": ["virtual-power-plant", "commercial-industrial", "microgrid", "behind-the-meter"],
+    "sectors": [
+      "virtual-power-plant",
+      "commercial-industrial",
+      "microgrid",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["CAISO", "PJM", "ERCOT", "MISO", "ISO-NE", "NYISO"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "engineering", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "PJM",
+      "ERCOT",
+      "MISO",
+      "ISO-NE",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "engineering",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/schneider-electric",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/se.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["derms", "software", "global-leader", "energy-management"]
+    "tags": [
+      "derms",
+      "software",
+      "global-leader",
+      "energy-management"
+    ]
   },
   {
     "slug": "enel-x-north-america",
@@ -1017,19 +1868,44 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "Enel X North America is the advanced energy services division of Enel Group in the US and Canada, providing demand response, virtual power plant services, and behind-the-meter battery energy storage solutions for commercial and industrial customers. The company manages one of the largest aggregated BESS and demand response portfolios in North America, optimizing assets across multiple ISO markets. Enel X also offers EV charging infrastructure and energy advisory services.",
-    "sectors": ["commercial-industrial", "virtual-power-plant", "behind-the-meter"],
+    "sectors": [
+      "commercial-industrial",
+      "virtual-power-plant",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "sales-business-development", "engineering", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "sales-business-development",
+      "engineering",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/enel-x",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/enelx.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["demand-response", "virtual-power-plant", "c-and-i", "enel-group"]
+    "tags": [
+      "demand-response",
+      "virtual-power-plant",
+      "c-and-i",
+      "enel-group"
+    ]
   },
   {
     "slug": "ameresco",
@@ -1041,19 +1917,44 @@
     "employees": "1000-2000",
     "employeeTier": "enterprise",
     "description": "Ameresco is a leading independent energy services company and renewable energy developer, providing energy efficiency, clean energy, and battery energy storage solutions for federal, state, local government, and commercial customers. The company develops, owns, and operates behind-the-meter and utility-scale BESS projects, frequently bundled with solar PV and efficiency upgrades. Ameresco serves customers through energy performance contracts and third-party ownership models.",
-    "sectors": ["commercial-industrial", "microgrid", "behind-the-meter"],
+    "sectors": [
+      "commercial-industrial",
+      "microgrid",
+      "behind-the-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["PJM", "ISO-NE", "NYISO", "CAISO", "MISO"],
-    "technologies": ["lithium-ion", "solar", "software-controls"],
-    "hiringRoles": ["project-development", "engineering", "sales-business-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "PJM",
+      "ISO-NE",
+      "NYISO",
+      "CAISO",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "solar",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/ameresco",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/ameresco.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["energy-services", "federal-government", "publicly-traded", "behind-the-meter"]
+    "tags": [
+      "energy-services",
+      "federal-government",
+      "publicly-traded",
+      "behind-the-meter"
+    ]
   },
   {
     "slug": "ninedot-energy",
@@ -1065,19 +1966,38 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "NineDot Energy is a leading developer of community-scale, behind-the-meter battery energy storage projects in New York City and the surrounding region. The company specializes in siting, permitting, and deploying urban BESS projects that relieve transmission constraints and defer costly infrastructure upgrades. NineDot Energy has one of the most active BESS development pipelines in NYISO, with dozens of projects in various stages of development.",
-    "sectors": ["utility-scale", "commercial-industrial", "behind-the-meter", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "behind-the-meter",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["NYISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/ninedot-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/ninedotenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["urban-bess", "nyc-specialist", "community-scale", "nyiso"]
+    "tags": [
+      "urban-bess",
+      "nyc-specialist",
+      "community-scale",
+      "nyiso"
+    ]
   },
   {
     "slug": "convergent-energy-power",
@@ -1089,19 +2009,42 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Convergent Energy + Power is a leading North American developer and owner of battery energy storage systems for utilities, grid operators, and industrial customers. The company manages all aspects of energy storage development including finance, engineering, construction, commissioning, and ongoing optimization under long-term agreements. Convergent has over $500M invested and committed in energy storage assets across the US and Canada.",
-    "sectors": ["utility-scale", "commercial-industrial", "front-of-meter", "behind-the-meter"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "front-of-meter",
+      "behind-the-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["NYISO", "ISO-NE", "PJM", "MISO", "ERCOT"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance", "sales-business-development"],
+    "isoMarkets": [
+      "NYISO",
+      "ISO-NE",
+      "PJM",
+      "MISO",
+      "ERCOT"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/convergent-energy-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/convergentep.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["asset-management", "multi-market", "lender-friendly"]
+    "tags": [
+      "asset-management",
+      "multi-market",
+      "lender-friendly"
+    ]
   },
   {
     "slug": "ls-power",
@@ -1113,19 +2056,40 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "LS Power is a leading development, investment, and operating company focused on the North American power and energy infrastructure sector, with one of the largest battery energy storage pipelines in the US. The company has deployed hundreds of MW of utility-scale BESS and has GW-scale projects under development across multiple ISOs. LS Power's storage projects participate in capacity and energy markets, providing critical grid stability services.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "MISO", "ISO-NE", "NYISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "ISO-NE",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/ls-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/lspower.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["infrastructure-investor", "grid-scale", "transmission-developer"]
+    "tags": [
+      "infrastructure-investor",
+      "grid-scale",
+      "transmission-developer"
+    ]
   },
   {
     "slug": "invenergy",
@@ -1137,19 +2101,43 @@
     "employees": "2000+",
     "employeeTier": "enterprise",
     "description": "Invenergy is one of the largest privately-held developers and operators of sustainable energy solutions in North America, with a major battery energy storage business across the US. The company develops, builds, owns, and operates utility-scale BESS projects standalone and co-located with wind and solar. Invenergy has deployed hundreds of MW of battery storage and maintains a GW-scale development pipeline across all major US energy markets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["PJM", "MISO", "ERCOT", "CAISO", "SPP", "ISO-NE", "NYISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance", "sales-business-development"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "ERCOT",
+      "CAISO",
+      "SPP",
+      "ISO-NE",
+      "NYISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/invenergy-llc",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/invenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["large-developer", "privately-held", "multi-market", "wind-solar-storage"]
+    "tags": [
+      "large-developer",
+      "privately-held",
+      "multi-market",
+      "wind-solar-storage"
+    ]
   },
   {
     "slug": "pattern-energy",
@@ -1161,19 +2149,39 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "Pattern Energy is a leading private renewable energy company developing, building, financing, and operating wind, solar, and battery energy storage projects across North America. Backed by Canada Pension Plan Investment Board (CPP Investments), Pattern Energy has a large utility-scale BESS pipeline integrated with its renewable portfolio. The company operates across all major US ISO markets and has strong expertise in western and ERCOT markets.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/pattern-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/patternenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["wind-solar-storage", "cpp-backed", "multi-market"]
+    "tags": [
+      "wind-solar-storage",
+      "cpp-backed",
+      "multi-market"
+    ]
   },
   {
     "slug": "generate-capital",
@@ -1185,19 +2193,39 @@
     "employees": "100-300",
     "employeeTier": "mid",
     "description": "Generate Capital is a sustainable infrastructure investment and operating platform providing financing for battery energy storage, renewable energy, and other clean infrastructure projects across the US. The company deploys capital through project financing, ownership, and long-term operating agreements, managing over $5 billion in assets. Generate Capital is a leading funder of behind-the-meter and utility-scale BESS projects for C&I, municipal, and utility customers.",
-    "sectors": ["commercial-industrial", "utility-scale", "microgrid"],
+    "sectors": [
+      "commercial-industrial",
+      "utility-scale",
+      "microgrid"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["CAISO", "PJM", "ERCOT", "ISO-NE", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "PJM",
+      "ERCOT",
+      "ISO-NE",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/generate-capital",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/generatecapital.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["project-finance", "infrastructure-investor", "clean-energy-funding"]
+    "tags": [
+      "project-finance",
+      "infrastructure-investor",
+      "clean-energy-funding"
+    ]
   },
   {
     "slug": "greenbacker-capital",
@@ -1209,19 +2237,38 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Greenbacker Capital Management is a multi-strategy sustainable infrastructure investment manager and independent power producer, deploying capital into renewable energy and battery energy storage assets across North America. The company manages public and private funds investing in operating and development-stage solar, wind, and storage projects. Greenbacker combines investment management with direct ownership and operation of clean energy assets.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["PJM", "CAISO", "ERCOT", "ISO-NE", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "project-development", "operations-maintenance"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "ERCOT",
+      "ISO-NE",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "project-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/greenbacker-capital-management",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/greenbackercapital.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["infrastructure-investor", "asset-management", "renewable-energy-fund"]
+    "tags": [
+      "infrastructure-investor",
+      "asset-management",
+      "renewable-energy-fund"
+    ]
   },
   {
     "slug": "nuveen-infrastructure",
@@ -1233,19 +2280,37 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Nuveen Infrastructure, the infrastructure investment arm of Nuveen (a TIAA company), invests in energy transition assets including battery energy storage, renewable energy, and grid infrastructure across the United States. The platform manages multi-billion dollar funds focused on clean energy infrastructure and provides long-term capital to BESS developers and operating portfolios. Nuveen is one of the most active institutional investors in the US energy storage sector.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "project-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/nuveen",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/nuveen.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["institutional-investor", "tiaa-company", "infrastructure-fund"]
+    "tags": [
+      "institutional-investor",
+      "tiaa-company",
+      "infrastructure-fund"
+    ]
   },
   {
     "slug": "albemarle-corporation",
@@ -1257,19 +2322,34 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Albemarle Corporation is the world's largest producer of lithium compounds used in battery energy storage systems and electric vehicles, with major operations in the United States including processing facilities in the Carolinas and Silver Peak, Nevada. The company's Energy Storage segment supplies lithium hydroxide and carbonate to battery manufacturers globally, making it a critical component of the BESS supply chain. Albemarle is expanding US lithium production capacity to meet surging domestic storage demand.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "supply-chain",
     "isoMarkets": [],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development", "finance-investment"],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/albemarle-corporation",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/albemarle.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["lithium-producer", "supply-chain", "publicly-traded", "critical-minerals"]
+    "tags": [
+      "lithium-producer",
+      "supply-chain",
+      "publicly-traded",
+      "critical-minerals"
+    ]
   },
   {
     "slug": "arcadium-lithium",
@@ -1281,19 +2361,33 @@
     "employees": "1000-2000",
     "employeeTier": "enterprise",
     "description": "Arcadium Lithium (formed from the merger of Livent and Allkem) is a global lithium chemicals company producing high-purity lithium hydroxide and carbonate for battery energy storage system manufacturers and EV battery supply chains. The company has US operations and supplies domestic battery producers serving the rapidly growing BESS market. Arcadium Lithium was acquired by Rio Tinto in 2024, strengthening its position in the global critical minerals supply chain.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "supply-chain",
     "isoMarkets": [],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development"],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/livent",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/arcadiumlithium.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["lithium-producer", "supply-chain", "critical-minerals", "rio-tinto"]
+    "tags": [
+      "lithium-producer",
+      "supply-chain",
+      "critical-minerals",
+      "rio-tinto"
+    ]
   },
   {
     "slug": "wood-mackenzie",
@@ -1305,19 +2399,42 @@
     "employees": "1000-2000",
     "employeeTier": "enterprise",
     "description": "Wood Mackenzie is a leading global research and consulting firm providing data, analytics, and strategic insight for the battery energy storage, renewable energy, and power markets. Their BESS market intelligence covers technology benchmarking, price forecasting, market sizing, and regulatory analysis across all US ISO markets. Wood Mackenzie's Power & Renewables team is regularly cited by investors, developers, and policymakers on storage market trends.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "consulting",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion", "flow-battery"],
-    "hiringRoles": ["consulting", "finance-investment", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "consulting",
+      "finance-investment",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/wood-mackenzie",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/woodmac.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["market-research", "consulting", "data-analytics", "verisk-company"]
+    "tags": [
+      "market-research",
+      "consulting",
+      "data-analytics",
+      "verisk-company"
+    ]
   },
   {
     "slug": "bloombergnef",
@@ -1329,19 +2446,43 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "BloombergNEF (BNEF) is a leading provider of primary research and strategic analysis on energy transition, including comprehensive battery energy storage market forecasting, technology pricing, and policy analysis across all US markets. BNEF's annual Energy Storage Outlook and BESS price surveys are among the most widely used industry benchmarks by developers, investors, and policymakers. The organization employs hundreds of analysts covering BESS, solar, wind, and clean transportation globally.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "consulting",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE", "NYISO", "SPP"],
-    "technologies": ["lithium-ion", "flow-battery", "hydrogen"],
-    "hiringRoles": ["consulting", "finance-investment", "sales-business-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE",
+      "NYISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery",
+      "hydrogen"
+    ],
+    "hiringRoles": [
+      "consulting",
+      "finance-investment",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/bloombergnef",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/bnef.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["market-research", "consulting", "price-forecasting", "bloomberg"]
+    "tags": [
+      "market-research",
+      "consulting",
+      "price-forecasting",
+      "bloomberg"
+    ]
   },
   {
     "slug": "dnv-energy",
@@ -1353,19 +2494,40 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "DNV is a global independent expert in assurance and risk management, with a major US energy storage practice providing technical due diligence, performance modeling, bankability assessments, and certification services for BESS projects. The company (formerly including KEMA) serves as independent engineer on hundreds of BESS transactions for lenders, investors, and project developers. DNV is a trusted third-party assessor for battery technology performance, safety, and financial modeling.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "consulting",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion", "flow-battery"],
-    "hiringRoles": ["engineering", "consulting", "project-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "consulting",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/dnv",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/dnv.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["independent-engineer", "technical-advisory", "certification", "due-diligence"]
+    "tags": [
+      "independent-engineer",
+      "technical-advisory",
+      "certification",
+      "due-diligence"
+    ]
   },
   {
     "slug": "strata-clean-energy",
@@ -1377,19 +2539,37 @@
     "employees": "200-400",
     "employeeTier": "mid",
     "description": "Strata Clean Energy is a leading US developer, owner, and operator of utility-scale solar and battery energy storage projects, with a primary focus on Southeast and Mid-Atlantic markets. The company provides comprehensive development services from site control and permitting through EPC contracting and long-term operations. Strata has built and operates hundreds of MW of solar-plus-storage capacity with a growing standalone BESS pipeline.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["PJM", "MISO", "CAISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/strata-solar",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/stratacleanenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["solar-plus-storage", "southeast-developer", "utility-scale"]
+    "tags": [
+      "solar-plus-storage",
+      "southeast-developer",
+      "utility-scale"
+    ]
   },
   {
     "slug": "edf-renewables-na",
@@ -1401,19 +2581,40 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "EDF Renewables North America is a major renewable energy developer, constructor, and operator of wind, solar, and battery energy storage projects across the US, Canada, and Mexico. The company has a large BESS pipeline co-located with renewable energy and standalone projects across CAISO, ERCOT, and other markets. EDF Renewables North America is a subsidiary of EDF Group and brings deep financial backing and technical resources.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/edf-renewables-north-america",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/edf-re.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["utility-scale", "edf-group", "wind-solar-storage", "global-developer"]
+    "tags": [
+      "utility-scale",
+      "edf-group",
+      "wind-solar-storage",
+      "global-developer"
+    ]
   },
   {
     "slug": "clearway-energy",
@@ -1425,19 +2626,41 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "Clearway Energy Group is a leading renewable energy developer and owner with one of the largest portfolios of utility-scale wind, solar, and battery energy storage projects in the United States. The company has a multi-GW pipeline of BESS co-located with solar and standalone battery projects, backed by Global Infrastructure Partners and TotalEnergies. Clearway develops and operates assets through its publicly traded Clearway Energy Inc. vehicle.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP", "ISO-NE"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/clearway-energy-group",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/clearwayenergygroup.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["large-ipp", "publicly-traded", "totalenergies-backed", "multi-market"]
+    "tags": [
+      "large-ipp",
+      "publicly-traded",
+      "totalenergies-backed",
+      "multi-market"
+    ]
   },
   {
     "slug": "rwe-clean-energy",
@@ -1449,19 +2672,40 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "RWE Clean Energy is the US renewables and energy storage business of RWE AG, one of Europe's leading energy companies, developing and operating utility-scale wind, solar, and battery energy storage projects across the United States. The company has a GW-scale BESS development pipeline and has closed several landmark standalone BESS financings. RWE Clean Energy is backed by RWE's balance sheet and targets major US ISO markets for storage capacity.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT", "CAISO", "MISO", "PJM", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["project-development", "engineering", "finance-investment", "operations-maintenance"],
+    "isoMarkets": [
+      "ERCOT",
+      "CAISO",
+      "MISO",
+      "PJM",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "engineering",
+      "finance-investment",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/rwe-clean-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/rwe.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["rwe-group", "utility-scale", "global-developer", "standalone-bess"]
+    "tags": [
+      "rwe-group",
+      "utility-scale",
+      "global-developer",
+      "standalone-bess"
+    ]
   },
   {
     "slug": "kore-power",
@@ -1473,19 +2717,39 @@
     "employees": "100-300",
     "employeeTier": "mid",
     "description": "KORE Power is a US-based battery cell and energy storage system manufacturer developing domestic lithium-ion battery production for utility-scale BESS applications. The company is constructing its KOREPlex manufacturing facility in Arizona, targeting annual production of GWh-scale lithium-ion battery cells. KORE Power's vertically integrated approach positions it as one of the few American companies manufacturing battery cells specifically for the grid-scale storage market.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "MISO", "PJM"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "operations-maintenance", "sales-business-development", "commissioning"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "MISO",
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "operations-maintenance",
+      "sales-business-development",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/kore-power",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/korepower.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["domestic-manufacturing", "cell-manufacturer", "utility-scale", "idaho"]
+    "tags": [
+      "domestic-manufacturing",
+      "cell-manufacturer",
+      "utility-scale",
+      "idaho"
+    ]
   },
   {
     "slug": "sonnen",
@@ -1497,19 +2761,41 @@
     "employees": "200-400",
     "employeeTier": "mid",
     "description": "Sonnen is a leading residential and commercial battery energy storage manufacturer with US headquarters in Georgia, producing the sonnenBatterie and sonnenCore systems in its Peachtree City factory. The company also operates one of the most advanced virtual power plant networks in the US, aggregating residential batteries for grid services. Sonnen is a subsidiary of Shell and is expanding its US market presence with domestically manufactured storage products.",
-    "sectors": ["residential", "commercial-industrial", "virtual-power-plant", "behind-the-meter"],
+    "sectors": [
+      "residential",
+      "commercial-industrial",
+      "virtual-power-plant",
+      "behind-the-meter"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["CAISO", "ERCOT", "ISO-NE"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance", "software-controls"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "software-controls"
+    ],
     "linkedinUrl": "https://linkedin.com/company/sonnen-gmbh",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/sonnenusa.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 10,
     "featured": false,
-    "tags": ["residential", "virtual-power-plant", "shell-backed", "domestic-manufacturing"]
+    "tags": [
+      "residential",
+      "virtual-power-plant",
+      "shell-backed",
+      "domestic-manufacturing"
+    ]
   },
   {
     "slug": "swell-energy",
@@ -1521,19 +2807,38 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "Swell Energy is a residential and small commercial energy storage developer that designs, installs, and aggregates behind-the-meter battery systems into virtual power plants for utilities and grid operators. The company has deployed thousands of residential battery systems across California, Hawaii, and other markets, aggregating them into managed VPP programs for demand flexibility and grid services. Swell Energy is a subsidiary of ENGIE and was a pioneer in US residential VPP programs.",
-    "sectors": ["residential", "virtual-power-plant", "behind-the-meter"],
+    "sectors": [
+      "residential",
+      "virtual-power-plant",
+      "behind-the-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["CAISO"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["project-development", "sales-business-development", "software-controls", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "project-development",
+      "sales-business-development",
+      "software-controls",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/swell-energy",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/swellenergy.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["residential-vpp", "engie-backed", "california-specialist", "aggregation"]
+    "tags": [
+      "residential-vpp",
+      "engie-backed",
+      "california-specialist",
+      "aggregation"
+    ]
   },
   {
     "slug": "renewable-energy-systems",
@@ -1545,19 +2850,40 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "RES Americas is the North American arm of Renewable Energy Systems Group, providing development, EPC construction, operations, and asset management services for utility-scale battery energy storage, wind, and solar projects. The company has built and operates some of the largest BESS projects in the US, serving utilities, IPPs, and corporate offtakers. RES combines development, construction, and O&M capabilities in a fully integrated clean energy services platform.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "epc-contractor",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "commissioning", "operations-maintenance"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "commissioning",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/res-americas",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/res-group.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["epc", "development", "o-and-m", "global-contractor"]
+    "tags": [
+      "epc",
+      "development",
+      "o-and-m",
+      "global-contractor"
+    ]
   },
   {
     "slug": "sol-systems",
@@ -1569,19 +2895,37 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Sol Systems is a national renewable energy finance and development firm active in structured project finance for solar-plus-storage and battery energy storage projects across the US. The company structures tax equity, debt, and other financing vehicles for BESS transactions and manages large-scale renewable energy portfolios. Sol Systems has financed hundreds of MW of energy storage and solar assets and serves institutional investors, developers, and corporate off-takers.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["PJM", "CAISO", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "project-development", "sales-business-development"],
+    "isoMarkets": [
+      "PJM",
+      "CAISO",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "project-development",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/sol-systems",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/solsystems.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["project-finance", "tax-equity", "solar-plus-storage"]
+    "tags": [
+      "project-finance",
+      "tax-equity",
+      "solar-plus-storage"
+    ]
   },
   {
     "slug": "enchanted-rock",
@@ -1593,19 +2937,39 @@
     "employees": "100-200",
     "employeeTier": "small",
     "description": "Enchanted Rock is a leading developer and operator of natural gas-based microgrids and advanced energy storage solutions for commercial, industrial, and utility customers across Texas and the broader US market. The company designs, builds, finances, and operates behind-the-meter microgrid systems integrating battery storage, distributed generation, and smart controls for critical facilities. Enchanted Rock focuses on resilience-as-a-service for hospitals, manufacturers, and commercial campuses.",
-    "sectors": ["microgrid", "commercial-industrial", "behind-the-meter"],
+    "sectors": [
+      "microgrid",
+      "commercial-industrial",
+      "behind-the-meter"
+    ],
     "companyType": "developer-ipp",
-    "isoMarkets": ["ERCOT", "PJM"],
-    "technologies": ["lithium-ion", "thermal"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "sales-business-development"],
+    "isoMarkets": [
+      "ERCOT",
+      "PJM"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "thermal"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/enchanted-rock",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/enchantedrock.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["microgrid", "resilience", "texas", "c-and-i"]
+    "tags": [
+      "microgrid",
+      "resilience",
+      "texas",
+      "c-and-i"
+    ]
   },
   {
     "slug": "shoals-technologies",
@@ -1617,19 +2981,33 @@
     "employees": "500-1000",
     "employeeTier": "large",
     "description": "Shoals Technologies Group is a leading US manufacturer of electrical balance-of-system (EBOS) products for utility-scale solar, battery energy storage, and EV charging infrastructure. Their combiner boxes, wiring harnesses, and monitoring products are deployed in hundreds of BESS projects across the United States. Shoals is a publicly traded company and a critical supply chain partner for BESS developers and EPC contractors.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "supply-chain",
     "isoMarkets": [],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance"],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance"
+    ],
     "linkedinUrl": "https://linkedin.com/company/shoals-technologies-group",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/shoalstechnologies.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 20,
     "featured": false,
-    "tags": ["ebos", "supply-chain", "publicly-traded", "domestic-manufacturing"]
+    "tags": [
+      "ebos",
+      "supply-chain",
+      "publicly-traded",
+      "domestic-manufacturing"
+    ]
   },
   {
     "slug": "s-and-c-electric",
@@ -1641,19 +3019,41 @@
     "employees": "2000-5000",
     "employeeTier": "enterprise",
     "description": "S&C Electric Company is a global provider of electric grid solutions including advanced switching, protection, and battery energy storage integration systems for utilities and microgrids. Their PureWave Battery Energy Storage System and grid automation products are deployed across utility distribution networks and microgrid applications in the US. S&C specializes in the integration of storage with grid protection and switching equipment for resilient power delivery.",
-    "sectors": ["utility-scale", "microgrid", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "microgrid",
+      "commercial-industrial"
+    ],
     "companyType": "oem-integrator",
-    "isoMarkets": ["PJM", "MISO", "CAISO", "ERCOT"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["engineering", "sales-business-development", "operations-maintenance", "commissioning"],
+    "isoMarkets": [
+      "PJM",
+      "MISO",
+      "CAISO",
+      "ERCOT"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "sales-business-development",
+      "operations-maintenance",
+      "commissioning"
+    ],
     "linkedinUrl": "https://linkedin.com/company/s-c-electric-company",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/sandc.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["grid-protection", "microgrid", "employee-owned", "utility-equipment"]
+    "tags": [
+      "grid-protection",
+      "microgrid",
+      "employee-owned",
+      "utility-equipment"
+    ]
   },
   {
     "slug": "c2-global-technologies",
@@ -1665,19 +3065,40 @@
     "employees": "5000+",
     "employeeTier": "enterprise",
     "description": "Calpine Corporation is the largest generator of electricity from natural gas in the United States and is actively developing utility-scale battery energy storage to complement its power generation portfolio. The company is deploying BESS at existing generation sites and in key ISO markets to provide capacity, ancillary services, and energy arbitrage. Calpine's scale and established market relationships position it as a major new entrant in US grid-scale battery storage.",
-    "sectors": ["utility-scale", "front-of-meter"],
+    "sectors": [
+      "utility-scale",
+      "front-of-meter"
+    ],
     "companyType": "utility",
-    "isoMarkets": ["ERCOT", "CAISO", "PJM", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["engineering", "project-development", "operations-maintenance", "finance-investment"],
+    "isoMarkets": [
+      "ERCOT",
+      "CAISO",
+      "PJM",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "operations-maintenance",
+      "finance-investment"
+    ],
     "linkedinUrl": "https://linkedin.com/company/calpine-corporation",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/calpine.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["gas-plus-storage", "power-generator", "ercot-caiso", "large-utility"]
+    "tags": [
+      "gas-plus-storage",
+      "power-generator",
+      "ercot-caiso",
+      "large-utility"
+    ]
   },
   {
     "slug": "clean-energy-capital",
@@ -1689,19 +3110,37 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Clean Energy Capital is a specialized investment bank and financial advisory firm focused on tax equity, project debt, and M&A transactions for renewable energy and battery energy storage projects in the United States. The company has structured tax equity investments for hundreds of BESS and solar-plus-storage transactions totaling billions of dollars. Clean Energy Capital advises developers, sponsors, and investors on the full range of clean energy project finance structures.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["MISO", "PJM", "CAISO", "ERCOT"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "sales-business-development"],
+    "isoMarkets": [
+      "MISO",
+      "PJM",
+      "CAISO",
+      "ERCOT"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "sales-business-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/clean-energy-capital",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/cleanenergycapital.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["project-finance", "tax-equity", "investment-banking", "clean-energy"]
+    "tags": [
+      "project-finance",
+      "tax-equity",
+      "investment-banking",
+      "clean-energy"
+    ]
   },
   {
     "slug": "power-engineers",
@@ -1713,19 +3152,41 @@
     "employees": "2000-5000",
     "employeeTier": "enterprise",
     "description": "POWER Engineers is a multidisciplinary engineering and environmental consulting firm with a major energy storage practice providing owner's engineering, feasibility studies, and EPC support for utility-scale BESS projects. The company works with utilities, developers, and IPPs across the US on BESS project development, interconnection, and procurement. POWER Engineers is employee-owned and has deep expertise in power systems, substations, and renewable energy integration.",
-    "sectors": ["utility-scale", "commercial-industrial", "microgrid"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial",
+      "microgrid"
+    ],
     "companyType": "consulting",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "SPP"],
-    "technologies": ["lithium-ion", "flow-battery"],
-    "hiringRoles": ["engineering", "project-development", "consulting"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "SPP"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "flow-battery"
+    ],
+    "hiringRoles": [
+      "engineering",
+      "project-development",
+      "consulting"
+    ],
     "linkedinUrl": "https://linkedin.com/company/power-engineers",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/powereng.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["engineering", "owners-engineer", "employee-owned", "multi-discipline"]
+    "tags": [
+      "engineering",
+      "owners-engineer",
+      "employee-owned",
+      "multi-discipline"
+    ]
   },
   {
     "slug": "ares-management-infrastructure",
@@ -1737,19 +3198,37 @@
     "employees": "2000-5000",
     "employeeTier": "enterprise",
     "description": "Ares Management's Infrastructure strategy invests in energy transition assets including utility-scale battery energy storage, renewable energy generation, and digital infrastructure across North America. The firm provides equity capital to BESS developers and platforms seeking long-term institutional backing for project portfolios. Ares has deployed billions in clean energy infrastructure and is one of the largest alternative asset managers active in the US storage market.",
-    "sectors": ["utility-scale", "commercial-industrial"],
+    "sectors": [
+      "utility-scale",
+      "commercial-industrial"
+    ],
     "companyType": "financing-investment",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO"],
-    "technologies": ["lithium-ion"],
-    "hiringRoles": ["finance-investment", "project-development"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO"
+    ],
+    "technologies": [
+      "lithium-ion"
+    ],
+    "hiringRoles": [
+      "finance-investment",
+      "project-development"
+    ],
     "linkedinUrl": "https://linkedin.com/company/ares-management",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/aresmgmt.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 30,
     "featured": false,
-    "tags": ["private-equity", "infrastructure-fund", "institutional-capital", "publicly-traded"]
+    "tags": [
+      "private-equity",
+      "infrastructure-fund",
+      "institutional-capital",
+      "publicly-traded"
+    ]
   },
   {
     "slug": "energy-toolbase",
@@ -1761,19 +3240,40 @@
     "employees": "50-100",
     "employeeTier": "small",
     "description": "Energy Toolbase is a leading software platform for modeling, proposing, and controlling commercial and industrial battery energy storage projects, used by hundreds of C&I storage developers and installers across the US. Their ETB Developer tool enables project economic modeling and proposal generation, while the Acumen EMS provides real-time BESS dispatch optimization to minimize demand charges and maximize grid revenue. Energy Toolbase is a key software tool for the C&I BESS market.",
-    "sectors": ["commercial-industrial", "behind-the-meter"],
+    "sectors": [
+      "commercial-industrial",
+      "behind-the-meter"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["CAISO", "ERCOT", "PJM", "MISO", "ISO-NE"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "sales-business-development", "engineering"],
+    "isoMarkets": [
+      "CAISO",
+      "ERCOT",
+      "PJM",
+      "MISO",
+      "ISO-NE"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "sales-business-development",
+      "engineering"
+    ],
     "linkedinUrl": "https://linkedin.com/company/energy-toolbase",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/energytoolbase.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 2,
     "featured": false,
-    "tags": ["ems-software", "c-and-i", "proposal-tool", "bess-modeling"]
+    "tags": [
+      "ems-software",
+      "c-and-i",
+      "proposal-tool",
+      "bess-modeling"
+    ]
   },
   {
     "slug": "gridpoint",
@@ -1785,18 +3285,38 @@
     "employees": "50-150",
     "employeeTier": "small",
     "description": "GridPoint is an energy intelligence software company providing behind-the-meter energy management and battery storage optimization for commercial and industrial customers. Their platform connects and optimizes distributed energy assets including BESS, HVAC, and lighting to reduce energy costs and enable demand response participation. GridPoint serves multi-site enterprises, utilities, and energy service companies seeking scalable C&I energy management solutions.",
-    "sectors": ["commercial-industrial", "behind-the-meter", "virtual-power-plant"],
+    "sectors": [
+      "commercial-industrial",
+      "behind-the-meter",
+      "virtual-power-plant"
+    ],
     "companyType": "software-controls",
-    "isoMarkets": ["PJM", "ERCOT", "CAISO"],
-    "technologies": ["lithium-ion", "software-controls"],
-    "hiringRoles": ["software-controls", "sales-business-development", "engineering"],
+    "isoMarkets": [
+      "PJM",
+      "ERCOT",
+      "CAISO"
+    ],
+    "technologies": [
+      "lithium-ion",
+      "software-controls"
+    ],
+    "hiringRoles": [
+      "software-controls",
+      "sales-business-development",
+      "engineering"
+    ],
     "linkedinUrl": "https://linkedin.com/company/gridpoint",
-    "logo": "",
+    "logo": "https://logo.clearbit.com/gridpoint.com",
     "claimedAt": null,
     "claimedBy": null,
     "freePostingsRemaining": 3,
     "postingThreshold": 5,
     "featured": false,
-    "tags": ["ems-software", "c-and-i", "demand-response", "behind-the-meter"]
+    "tags": [
+      "ems-software",
+      "c-and-i",
+      "demand-response",
+      "behind-the-meter"
+    ]
   }
 ]
