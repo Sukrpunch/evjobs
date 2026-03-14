@@ -10,7 +10,11 @@ export async function saveSettings(formData: FormData) {
   if (!user) return;
 
   const company_name = formData.get('company_name') as string;
-  const website = formData.get('website') as string;
+  const rawWebsite = (formData.get('website') as string)?.trim() || '';
+  let website: string | null = null;
+  if (rawWebsite) {
+    website = /^https?:\/\//i.test(rawWebsite) ? rawWebsite : `https://${rawWebsite}`;
+  }
   const location = formData.get('location') as string;
   const description = formData.get('description') as string;
 
@@ -19,7 +23,7 @@ export async function saveSettings(formData: FormData) {
     .upsert({
       user_id: user.id,
       company_name,
-      website: website || null,
+      website: website,
       location: location || null,
       description: description || null,
     }, { onConflict: 'user_id' });

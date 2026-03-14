@@ -68,7 +68,6 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
   };
 
   const handleDrop = (e: React.DragEvent) => {
-    e.preventDefault();
     setDragOver(false);
     const file = e.dataTransfer.files?.[0];
     if (file) handleFile(file);
@@ -108,18 +107,20 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
       )}
 
       {/* Drop zone */}
-      <div
-        onClick={() => inputRef.current?.click()}
-        onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
-        onDragLeave={() => setDragOver(false)}
-        onDrop={handleDrop}
-        className={`border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors ${
+      <label
+        htmlFor="resume-file-input"
+        onDragOver={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(true); }}
+        onDragEnter={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(true); }}
+        onDragLeave={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(false); }}
+        onDrop={(e) => { e.preventDefault(); e.stopPropagation(); handleDrop(e as unknown as React.DragEvent); }}
+        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors ${
           dragOver
             ? 'border-emerald-400 bg-emerald-50'
             : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
         }`}
       >
         <input
+          id="resume-file-input"
           ref={inputRef}
           type="file"
           accept=".pdf,.doc,.docx"
@@ -143,7 +144,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             </div>
           </div>
         )}
-      </div>
+      </label>
 
       {error && (
         <p className="text-red-600 text-xs flex items-center gap-1.5">

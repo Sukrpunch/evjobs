@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
 import { updateCandidateProfile } from './actions';
 import { ResumeUpload } from '@/components/candidate/ResumeUpload';
@@ -11,8 +12,11 @@ interface Props {
 }
 
 export function CandidateProfileForm({ candidate, saved }: Props) {
+  const [resumeUrl, setResumeUrl] = useState<string>(candidate?.resume_url ?? '');
+
   return (
     <form action={updateCandidateProfile} className="space-y-6">
+      <input type="hidden" name="resume_url" value={resumeUrl} />
 
       {saved && (
         <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl px-4 py-3 text-sm font-medium">
@@ -104,7 +108,10 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             Upload your resume so employers can review your full background after unlocking your profile.
           </p>
         </div>
-        <ResumeUpload currentResumeUrl={candidate?.resume_url} />
+        <ResumeUpload
+          currentResumeUrl={candidate?.resume_url}
+          onUploadComplete={(url) => setResumeUrl(url)}
+        />
       </div>
 
       {/* Preferences */}

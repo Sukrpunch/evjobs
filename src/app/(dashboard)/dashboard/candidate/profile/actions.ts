@@ -17,18 +17,27 @@ export async function updateCandidateProfile(formData: FormData) {
   const yearsRaw = formData.get('experience_years') as string;
   const experienceYears = yearsRaw ? parseInt(yearsRaw, 10) : null;
 
+  const resume_url = (formData.get('resume_url') as string) || null;
+
+  const updateData: Record<string, unknown> = {
+    full_name: formData.get('full_name') as string,
+    location: formData.get('location') as string,
+    experience_years: experienceYears,
+    skills,
+    bio: formData.get('bio') as string,
+    linkedin_url: formData.get('linkedin_url') as string,
+    open_to_contact: formData.get('open_to_contact') === 'true',
+    profile_visible: formData.get('profile_visible') === 'true',
+  };
+
+  // Only update resume_url if a new one was provided
+  if (resume_url) {
+    updateData.resume_url = resume_url;
+  }
+
   const { error } = await supabase
     .from('candidates')
-    .update({
-      full_name: formData.get('full_name') as string,
-      location: formData.get('location') as string,
-      experience_years: experienceYears,
-      skills,
-      bio: formData.get('bio') as string,
-      linkedin_url: formData.get('linkedin_url') as string,
-      open_to_contact: formData.get('open_to_contact') === 'true',
-      profile_visible: formData.get('profile_visible') === 'true',
-    })
+    .update(updateData)
     .eq('user_id', user.id);
 
   if (error) {

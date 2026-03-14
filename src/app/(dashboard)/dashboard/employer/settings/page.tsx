@@ -47,7 +47,7 @@ export default async function SettingsPage({
         </div>
         <div className="space-y-1.5">
           <label className="text-sm font-medium text-slate-700">Website</label>
-          <input type="url" name="website" defaultValue={employer?.website ?? ''} className={INPUT} placeholder="https://yourcompany.com" />
+          <input type="text" name="website" defaultValue={employer?.website ?? ''} className={INPUT} placeholder="https://yourcompany.com" />
         </div>
         <div className="space-y-1.5">
           <label className="text-sm font-medium text-slate-700">Headquarters Location</label>
