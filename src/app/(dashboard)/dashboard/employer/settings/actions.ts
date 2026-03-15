@@ -19,20 +19,16 @@ export async function saveSettings(formData: FormData) {
   const description = formData.get('description') as string;
 
   const service = createServiceClient();
-  // Include company_slug for INSERT path (NOT NULL constraint)
-  const slugBase = company_name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const company_slug = `${slugBase}-${user.id.slice(0, 6)}`;
-
+  // UPDATE only — record is guaranteed to exist (created lazily in dashboard layout)
   const { error } = await service
     .from('employers')
-    .upsert({
-      user_id: user.id,
+    .update({
       company_name,
-      company_slug,
       website: website,
       location: location || null,
       description: description || null,
-    }, { onConflict: 'user_id' });
+    })
+    .eq('user_id', user.id);
 
   if (error) {
     console.error('saveSettings upsert error:', error);

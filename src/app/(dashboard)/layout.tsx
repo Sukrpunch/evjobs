@@ -42,7 +42,7 @@ export default async function DashboardLayout({
     .eq('user_id', user.id)
     .single();
 
-  // Resilient fallback: create employer record if missing (handles signup race conditions)
+  // Resilient fallback: create employer record if missing, then redirect to bust Next.js fetch cache
   if (!employer) {
     const service = createServiceClient();
     const companyName =
@@ -60,6 +60,11 @@ export default async function DashboardLayout({
       )
       .select()
       .single();
+    if (created) {
+      // Redirect forces a fresh HTTP request, busting Next.js fetch dedup cache
+      // so child page components see the newly created employer record
+      redirect('/dashboard/employer/settings?setup=1');
+    }
     employer = created;
   }
 

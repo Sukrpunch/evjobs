@@ -1,6 +1,7 @@
 import { createClient } from '@/lib/supabase/server';
 import { redirect } from 'next/navigation';
 import { CandidateProfileForm } from './CandidateProfileForm';
+import { DragDropGuard } from '@/components/candidate/DragDropGuard';
 
 export default async function CandidateProfilePage({
   searchParams,
@@ -20,6 +21,7 @@ export default async function CandidateProfilePage({
 
   return (
     <div className="space-y-6">
+      <DragDropGuard />
       <div>
         <h1 className="text-2xl font-bold text-slate-900">My Profile</h1>
         <p className="text-slate-500 mt-1">

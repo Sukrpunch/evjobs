@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, createServiceClient } from '@/lib/supabase/server';
 
 const MAX_SIZE_BYTES = 5 * 1024 * 1024; // 5MB
 const ALLOWED_TYPES = [
@@ -46,7 +46,10 @@ export async function POST(req: NextRequest) {
   const arrayBuffer = await file.arrayBuffer();
   const buffer = new Uint8Array(arrayBuffer);
 
-  const { error: uploadError } = await supabase.storage
+  // Use service client for storage — private bucket requires service role
+  const service = createServiceClient();
+
+  const { error: uploadError } = await service.storage
     .from('resumes')
     .upload(filePath, buffer, {
       contentType: file.type,
@@ -61,12 +64,12 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  const { data: { publicUrl } } = supabase.storage
+  const { data: { publicUrl } } = service.storage
     .from('resumes')
     .getPublicUrl(filePath);
 
   // Update candidate record with resume URL
-  await supabase
+  await service
     .from('candidates')
     .update({ resume_url: publicUrl })
     .eq('user_id', user.id);
