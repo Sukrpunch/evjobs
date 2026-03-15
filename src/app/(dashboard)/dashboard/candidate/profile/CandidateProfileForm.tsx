@@ -65,7 +65,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             <label className="block text-sm font-medium text-slate-700">LinkedIn URL</label>
             <input
               name="linkedin_url"
-              type="url"
+              type="text"
               defaultValue={candidate?.linkedin_url ?? ''}
               className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
               placeholder="https://linkedin.com/in/yourprofile"

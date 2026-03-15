@@ -125,7 +125,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
           type="file"
           accept=".pdf,.doc,.docx"
           onChange={handleInputChange}
-          className="hidden"
+          className="sr-only"
         />
 
         {uploading ? (

@@ -262,7 +262,7 @@ export default function PostJobPage() {
             hint="Link to your ATS (Greenhouse, Lever, Workday, etc.)"
           >
             <input
-              type="url"
+              type="text"
               name="apply_url"
               className={INPUT}
               placeholder="https://jobs.yourcompany.com/apply/12345"

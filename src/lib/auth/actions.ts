@@ -13,7 +13,7 @@ export async function signUp(formData: FormData) {
   const role = (formData.get('role') as string) || 'employer'; // 'employer' | 'candidate'
   const name = formData.get('name') as string;
 
-  const { error } = await supabase.auth.signUp({
+  const { data: signUpData, error } = await supabase.auth.signUp({
     email,
     password,
     options: {
@@ -26,8 +26,9 @@ export async function signUp(formData: FormData) {
     return { error: error.message };
   }
 
-  // After signup, create employer or candidate record
-  const { data: { user } } = await supabase.auth.getUser();
+  // Use user directly from signUp response — getUser() may not reflect
+  // the new session within the same server action request cycle
+  const user = signUpData.user;
 
   if (user && role === 'employer') {
     const companyName = (formData.get('company_name') as string) || name;

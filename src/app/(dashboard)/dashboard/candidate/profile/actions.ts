@@ -19,13 +19,18 @@ export async function updateCandidateProfile(formData: FormData) {
 
   const resume_url = (formData.get('resume_url') as string) || null;
 
+  const rawLinkedin = (formData.get('linkedin_url') as string)?.trim() || '';
+  const linkedin_url = rawLinkedin
+    ? /^https?:\/\//i.test(rawLinkedin) ? rawLinkedin : `https://${rawLinkedin}`
+    : null;
+
   const updateData: Record<string, unknown> = {
     full_name: formData.get('full_name') as string,
     location: formData.get('location') as string,
     experience_years: experienceYears,
     skills,
     bio: formData.get('bio') as string,
-    linkedin_url: formData.get('linkedin_url') as string,
+    linkedin_url,
     open_to_contact: formData.get('open_to_contact') === 'true',
     profile_visible: formData.get('profile_visible') === 'true',
   };
@@ -37,8 +42,7 @@ export async function updateCandidateProfile(formData: FormData) {
 
   const { error } = await supabase
     .from('candidates')
-    .update(updateData)
-    .eq('user_id', user.id);
+    .upsert({ ...updateData, user_id: user.id }, { onConflict: 'user_id' });
 
   if (error) {
     console.error('Failed to update candidate profile:', error);

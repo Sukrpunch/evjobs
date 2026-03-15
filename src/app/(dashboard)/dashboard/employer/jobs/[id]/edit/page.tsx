@@ -189,7 +189,7 @@ export default function EditJobPage() {
           <h2 className="font-semibold text-slate-800 border-b border-slate-100 pb-3">How to Apply</h2>
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-slate-700">Application URL</label>
-            <input type="url" name="apply_url" defaultValue={job.apply_url ?? ''} className={INPUT} />
+            <input type="text" name="apply_url" defaultValue={job.apply_url ?? ''} className={INPUT} />
           </div>
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-slate-700">Application Email</label>
