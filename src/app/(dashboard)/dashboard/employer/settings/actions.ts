@@ -2,7 +2,7 @@
 
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, createServiceClient } from '@/lib/supabase/server';
 
 export async function saveSettings(formData: FormData) {
   const supabase = await createClient();
@@ -18,7 +18,8 @@ export async function saveSettings(formData: FormData) {
   const location = formData.get('location') as string;
   const description = formData.get('description') as string;
 
-  await supabase
+  const service = createServiceClient();
+  const { error } = await service
     .from('employers')
     .upsert({
       user_id: user.id,
@@ -27,6 +28,11 @@ export async function saveSettings(formData: FormData) {
       location: location || null,
       description: description || null,
     }, { onConflict: 'user_id' });
+
+  if (error) {
+    console.error('saveSettings upsert error:', error);
+    redirect('/dashboard/employer/settings?error=1');
+  }
 
   revalidatePath('/dashboard/employer');
   redirect('/dashboard/employer?saved=1');

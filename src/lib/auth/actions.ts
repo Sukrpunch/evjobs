@@ -2,7 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, createServiceClient } from '@/lib/supabase/server';
 
 // ── Sign Up ────────────────────────────────────────────────────────
 export async function signUp(formData: FormData) {
@@ -27,8 +27,10 @@ export async function signUp(formData: FormData) {
   }
 
   // Use user directly from signUp response — getUser() may not reflect
-  // the new session within the same server action request cycle
+  // the new session within the same server action request cycle.
+  // Use service client to bypass RLS for record creation.
   const user = signUpData.user;
+  const service = createServiceClient();
 
   if (user && role === 'employer') {
     const companyName = (formData.get('company_name') as string) || name;
@@ -37,7 +39,7 @@ export async function signUp(formData: FormData) {
       .replace(/[^a-z0-9]+/g, '-')
       .replace(/^-|-$/g, '');
 
-    await supabase.from('employers').insert({
+    await service.from('employers').insert({
       user_id: user.id,
       company_name: companyName,
       company_slug: `${slug}-${user.id.slice(0, 6)}`,
@@ -45,7 +47,7 @@ export async function signUp(formData: FormData) {
   }
 
   if (user && role === 'candidate') {
-    await supabase.from('candidates').insert({
+    await service.from('candidates').insert({
       user_id: user.id,
       full_name: name,
       email: user.email ?? email,

@@ -2,7 +2,7 @@
 
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, createServiceClient } from '@/lib/supabase/server';
 
 export async function updateCandidateProfile(formData: FormData) {
   const supabase = await createClient();
@@ -40,7 +40,8 @@ export async function updateCandidateProfile(formData: FormData) {
     updateData.resume_url = resume_url;
   }
 
-  const { error } = await supabase
+  const service = createServiceClient();
+  const { error } = await service
     .from('candidates')
     .upsert({ ...updateData, user_id: user.id }, { onConflict: 'user_id' });
 
