@@ -3,6 +3,8 @@ import { getResend, FROM, REPLY_TO } from './resend';
 import { JobPostedEmail } from './templates/JobPostedEmail';
 import { ListingExpiryEmail } from './templates/ListingExpiryEmail';
 import { JobAlertEmail } from './templates/JobAlertEmail';
+import { WelcomeEmployerEmail } from './templates/WelcomeEmployerEmail';
+import { WelcomeCandidateEmail } from './templates/WelcomeCandidateEmail';
 
 const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com';
 
@@ -86,6 +88,50 @@ export async function sendJobAlertEmail({
     replyTo: REPLY_TO,
     to,
     subject,
+    html,
+  });
+}
+
+// ── Welcome: Employer registration ───────────────────────────────
+export async function sendWelcomeEmployerEmail({
+  to,
+  companyName,
+}: {
+  to: string;
+  companyName: string;
+}) {
+  const resend = getResend();
+  const dashboardUrl = `${BASE_URL}/dashboard/employer`;
+  const postJobUrl = `${BASE_URL}/dashboard/employer/post`;
+  const html = await render(WelcomeEmployerEmail({ companyName, dashboardUrl, postJobUrl }));
+
+  return resend.emails.send({
+    from: FROM,
+    replyTo: REPLY_TO,
+    to,
+    subject: `Welcome to BESSjobs, ${companyName} ⚡`,
+    html,
+  });
+}
+
+// ── Welcome: Candidate registration ──────────────────────────────
+export async function sendWelcomeCandidateEmail({
+  to,
+  name,
+}: {
+  to: string;
+  name: string;
+}) {
+  const resend = getResend();
+  const profileUrl = `${BASE_URL}/dashboard/candidate/profile`;
+  const jobsUrl = `${BASE_URL}/jobs`;
+  const html = await render(WelcomeCandidateEmail({ name, profileUrl, jobsUrl }));
+
+  return resend.emails.send({
+    from: FROM,
+    replyTo: REPLY_TO,
+    to,
+    subject: `Welcome to BESSjobs ⚡ Your account is ready`,
     html,
   });
 }

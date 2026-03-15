@@ -3,6 +3,7 @@
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { createClient, createServiceClient } from '@/lib/supabase/server';
+import { sendWelcomeEmployerEmail, sendWelcomeCandidateEmail } from '@/lib/email/send';
 
 // ── Sign Up ────────────────────────────────────────────────────────
 export async function signUp(formData: FormData) {
@@ -44,6 +45,9 @@ export async function signUp(formData: FormData) {
       company_name: companyName,
       company_slug: `${slug}-${user.id.slice(0, 6)}`,
     });
+
+    // Welcome email — fire and forget (don't block redirect on email failure)
+    sendWelcomeEmployerEmail({ to: email, companyName }).catch(console.error);
   }
 
   if (user && role === 'candidate') {
@@ -53,6 +57,9 @@ export async function signUp(formData: FormData) {
       email: user.email ?? email,
       profile_visible: false,
     });
+
+    // Welcome email — fire and forget
+    sendWelcomeCandidateEmail({ to: email, name: name || email.split('@')[0] }).catch(console.error);
   }
 
   revalidatePath('/', 'layout');
