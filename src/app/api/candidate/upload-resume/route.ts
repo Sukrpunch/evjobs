@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
   const buffer = new Uint8Array(arrayBuffer);
 
   const { error: uploadError } = await supabase.storage
-    .from('candidates')
+    .from('resumes')
     .upload(filePath, buffer, {
       contentType: file.type,
       upsert: true,
@@ -62,7 +62,7 @@ export async function POST(req: NextRequest) {
   }
 
   const { data: { publicUrl } } = supabase.storage
-    .from('candidates')
+    .from('resumes')
     .getPublicUrl(filePath);
 
   // Update candidate record with resume URL
