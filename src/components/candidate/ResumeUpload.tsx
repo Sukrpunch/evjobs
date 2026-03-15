@@ -73,15 +73,11 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
     e.target.value = '';
   };
 
-  const handleDrop = (e: React.DragEvent<HTMLDivElement>) => {
+  const handleDrop = (e: React.DragEvent<HTMLElement>) => {
     e.preventDefault();
     setDragOver(false);
     const file = e.dataTransfer.files?.[0];
     if (file) handleFile(file);
-  };
-
-  const openPicker = () => {
-    if (!uploading) inputRef.current?.click();
   };
 
   return (
@@ -117,7 +113,12 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
         </div>
       )}
 
-      {/* Hidden file input — triggered programmatically to avoid Chrome double-trigger */}
+      {/*
+        File input is OUTSIDE the label — this is the cross-browser safe pattern:
+        - iOS Safari/Chrome requires a <label htmlFor> to reliably open the picker
+        - Chrome Windows double-triggers if the input is INSIDE the label
+        - Input outside label + htmlFor = single trigger on all platforms
+      */}
       <input
         ref={inputRef}
         id="resume-file-input"
@@ -125,23 +126,17 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
         accept=".pdf,.doc,.docx"
         onChange={handleInputChange}
         className="sr-only"
-        tabIndex={-1}
-        aria-hidden="true"
       />
 
-      {/* Drop zone — div with programmatic click, data-dropzone for DragDropGuard */}
-      <div
+      {/* Drop zone — label with htmlFor triggers input on click/tap */}
+      <label
+        htmlFor="resume-file-input"
         data-dropzone
-        role="button"
-        tabIndex={0}
-        aria-label="Upload resume — click to browse or drag and drop"
-        onClick={openPicker}
-        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') openPicker(); }}
         onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
         onDragEnter={(e) => { e.preventDefault(); setDragOver(true); }}
         onDragLeave={() => setDragOver(false)}
         onDrop={handleDrop}
-        className={`border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none ${
+        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none ${
           dragOver
             ? 'border-emerald-400 bg-emerald-50'
             : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
@@ -166,7 +161,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             </div>
           </div>
         )}
-      </div>
+      </label>
 
       {error && (
         <p className="text-red-600 text-xs flex items-center gap-1.5">
