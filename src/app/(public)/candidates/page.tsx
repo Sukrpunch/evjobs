@@ -178,7 +178,7 @@ export default function CandidatesPage() {
             <div className="space-y-1.5">
               <label className="text-sm font-medium text-slate-700">LinkedIn Profile URL</label>
               <input
-                type="url"
+                type="text"
                 className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
                 placeholder="https://linkedin.com/in/yourname"
               />
@@ -189,15 +189,15 @@ export default function CandidatesPage() {
                 Resume *{' '}
                 <span className="text-slate-400 font-normal">(PDF, DOC, or DOCX)</span>
               </label>
-              <div className="border-2 border-dashed border-slate-300 rounded-xl p-6 text-center hover:border-emerald-400 transition-colors cursor-pointer">
+              <label htmlFor="public-resume-input" className="block border-2 border-dashed border-slate-300 rounded-xl p-6 text-center hover:border-emerald-400 transition-colors cursor-pointer">
                 <Upload size={22} className="text-slate-400 mx-auto mb-2" />
                 <p className="text-sm text-slate-500">
                   Drag & drop or{' '}
                   <span className="text-emerald-700 font-medium">browse files</span>
                 </p>
                 <p className="text-xs text-slate-400 mt-1">Max 10MB</p>
-                <input type="file" accept=".pdf,.doc,.docx" className="hidden" />
-              </div>
+                <input type="file" accept=".pdf,.doc,.docx" className="sr-only" id="public-resume-input" />
+              </label>
             </div>
 
             <div className="space-y-1.5">
