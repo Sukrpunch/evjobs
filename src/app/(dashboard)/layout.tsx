@@ -2,6 +2,7 @@ import { redirect } from 'next/navigation';
 import { createClient, createServiceClient } from '@/lib/supabase/server';
 import { DashboardSidebar } from '@/components/dashboard/DashboardSidebar';
 import { CandidateSidebar } from '@/components/dashboard/CandidateSidebar';
+import { DashboardShell } from '@/components/dashboard/DashboardShell';
 
 export default async function DashboardLayout({
   children,
@@ -24,14 +25,12 @@ export default async function DashboardLayout({
       .single();
 
     return (
-      <div className="min-h-screen bg-slate-50 flex">
-        <CandidateSidebar user={user} candidateName={candidate?.full_name} />
-        <div className="flex-1 flex flex-col min-w-0">
-          <main className="flex-1 p-6 lg:p-8 max-w-5xl w-full mx-auto">
-            {children}
-          </main>
-        </div>
-      </div>
+      <DashboardShell
+        sidebar={<CandidateSidebar user={user} candidateName={candidate?.full_name} />}
+        maxWidth="max-w-5xl"
+      >
+        {children}
+      </DashboardShell>
     );
   }
 
@@ -69,13 +68,11 @@ export default async function DashboardLayout({
   }
 
   return (
-    <div className="min-h-screen bg-slate-50 flex">
-      <DashboardSidebar employer={employer} user={user} />
-      <div className="flex-1 flex flex-col min-w-0">
-        <main className="flex-1 p-6 lg:p-8 max-w-6xl w-full mx-auto">
-          {children}
-        </main>
-      </div>
-    </div>
+    <DashboardShell
+      sidebar={<DashboardSidebar employer={employer} user={user} />}
+      maxWidth="max-w-6xl"
+    >
+      {children}
+    </DashboardShell>
   );
 }
