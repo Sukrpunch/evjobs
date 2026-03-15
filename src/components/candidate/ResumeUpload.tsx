@@ -9,7 +9,11 @@ interface Props {
 }
 
 const MAX_SIZE_MB = 5;
-const ALLOWED_TYPES = ['application/pdf', 'application/msword', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'];
+const ALLOWED_TYPES = [
+  'application/pdf',
+  'application/msword',
+  'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+];
 const ALLOWED_LABELS = 'PDF or Word (.doc, .docx)';
 
 export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
@@ -65,12 +69,19 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) handleFile(file);
+    // Reset input so same file can be re-selected
+    e.target.value = '';
   };
 
-  const handleDrop = (e: React.DragEvent) => {
+  const handleDrop = (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
     setDragOver(false);
     const file = e.dataTransfer.files?.[0];
     if (file) handleFile(file);
+  };
+
+  const openPicker = () => {
+    if (!uploading) inputRef.current?.click();
   };
 
   return (
@@ -106,28 +117,36 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
         </div>
       )}
 
-      {/* Drop zone */}
-      <label
-        htmlFor="resume-file-input"
-        onDragOver={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(true); }}
-        onDragEnter={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(true); }}
-        onDragLeave={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(false); }}
-        onDrop={(e) => { e.preventDefault(); e.stopPropagation(); handleDrop(e as unknown as React.DragEvent); }}
-        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors ${
+      {/* Hidden file input — triggered programmatically to avoid Chrome double-trigger */}
+      <input
+        ref={inputRef}
+        id="resume-file-input"
+        type="file"
+        accept=".pdf,.doc,.docx"
+        onChange={handleInputChange}
+        className="sr-only"
+        tabIndex={-1}
+        aria-hidden="true"
+      />
+
+      {/* Drop zone — div with programmatic click, data-dropzone for DragDropGuard */}
+      <div
+        data-dropzone
+        role="button"
+        tabIndex={0}
+        aria-label="Upload resume — click to browse or drag and drop"
+        onClick={openPicker}
+        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') openPicker(); }}
+        onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
+        onDragEnter={(e) => { e.preventDefault(); setDragOver(true); }}
+        onDragLeave={() => setDragOver(false)}
+        onDrop={handleDrop}
+        className={`border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none ${
           dragOver
             ? 'border-emerald-400 bg-emerald-50'
             : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
         }`}
       >
-        <input
-          id="resume-file-input"
-          ref={inputRef}
-          type="file"
-          accept=".pdf,.doc,.docx"
-          onChange={handleInputChange}
-          className="sr-only"
-        />
-
         {uploading ? (
           <div className="flex flex-col items-center gap-2 text-slate-500">
             <Loader2 size={24} className="animate-spin text-emerald-600" />
@@ -138,13 +157,16 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             <Upload size={24} className="text-slate-400" />
             <div>
               <p className="text-sm font-medium text-slate-700">
-                Drop your resume here or <span className="text-emerald-600">browse</span>
+                Drop your resume here or{' '}
+                <span className="text-emerald-600">browse</span>
               </p>
-              <p className="text-xs text-slate-400 mt-0.5">{ALLOWED_LABELS} · Max {MAX_SIZE_MB}MB</p>
+              <p className="text-xs text-slate-400 mt-0.5">
+                {ALLOWED_LABELS} · Max {MAX_SIZE_MB}MB
+              </p>
             </div>
           </div>
         )}
-      </label>
+      </div>
 
       {error && (
         <p className="text-red-600 text-xs flex items-center gap-1.5">
