@@ -144,6 +144,19 @@ export default function RegisterPage() {
           </div>
 
           <div className="pt-1 space-y-3">
+            {/* Newsletter opt-in — pre-checked, user can uncheck */}
+            <label className="flex items-start gap-2.5 cursor-pointer group">
+              <input
+                type="checkbox"
+                name="newsletter_opt_in"
+                defaultChecked
+                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer"
+              />
+              <span className="text-xs text-slate-500 leading-relaxed group-hover:text-slate-700 transition-colors">
+                Subscribe to <span className="font-semibold text-slate-700">Charged</span> — the BESS industry newsletter. Hiring trends, project news, and workforce insights. Unsubscribe anytime.
+              </span>
+            </label>
+
             <button
               type="submit"
               disabled={isPending}

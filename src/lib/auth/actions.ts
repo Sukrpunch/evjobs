@@ -4,6 +4,7 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { createClient, createServiceClient } from '@/lib/supabase/server';
 import { sendWelcomeEmployerEmail, sendWelcomeCandidateEmail } from '@/lib/email/send';
+import { subscribeToNewsletter } from '@/lib/newsletter/beehiiv';
 
 // ── Sign Up ────────────────────────────────────────────────────────
 export async function signUp(formData: FormData) {
@@ -13,6 +14,7 @@ export async function signUp(formData: FormData) {
   const password = formData.get('password') as string;
   const role = (formData.get('role') as string) || 'employer'; // 'employer' | 'candidate'
   const name = formData.get('name') as string;
+  const newsletterOptIn = formData.get('newsletter_opt_in') === 'on';
 
   const { data: signUpData, error } = await supabase.auth.signUp({
     email,
@@ -48,6 +50,11 @@ export async function signUp(formData: FormData) {
 
     // Welcome email — fire and forget (don't block redirect on email failure)
     sendWelcomeEmployerEmail({ to: email, companyName }).catch(console.error);
+
+    // Newsletter opt-in — fire and forget
+    if (newsletterOptIn) {
+      subscribeToNewsletter({ email, name, role: 'employer' }).catch(console.error);
+    }
   }
 
   if (user && role === 'candidate') {
@@ -60,6 +67,11 @@ export async function signUp(formData: FormData) {
 
     // Welcome email — fire and forget
     sendWelcomeCandidateEmail({ to: email, name: name || email.split('@')[0] }).catch(console.error);
+
+    // Newsletter opt-in — fire and forget
+    if (newsletterOptIn) {
+      subscribeToNewsletter({ email, name, role: 'candidate' }).catch(console.error);
+    }
   }
 
   revalidatePath('/', 'layout');
