@@ -6,16 +6,20 @@ const ALLOWED_TYPES = [
   'application/pdf',
   'application/msword',
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  'application/x-pdf',
+  'application/octet-stream',
 ];
+const ALLOWED_EXTENSIONS = ['.pdf', '.doc', '.docx'];
+
+function isAllowedFile(file: File): boolean {
+  if (ALLOWED_TYPES.includes(file.type)) return true;
+  const name = file.name.toLowerCase();
+  return ALLOWED_EXTENSIONS.some((ext) => name.endsWith(ext));
+}
 
 export async function POST(req: NextRequest) {
-  const supabase = await createClient();
-  const { data: { user } } = await supabase.auth.getUser();
-
-  if (!user) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-  }
-
+  // Parse form data FIRST before any auth check
+  // (Reading req.formData() after an await can fail on some platforms)
   let formData: FormData;
   try {
     formData = await req.formData();
@@ -24,11 +28,11 @@ export async function POST(req: NextRequest) {
   }
 
   const file = formData.get('resume') as File | null;
-  if (!file) {
+  if (!file || file.size === 0) {
     return NextResponse.json({ error: 'No file provided' }, { status: 400 });
   }
 
-  if (!ALLOWED_TYPES.includes(file.type)) {
+  if (!isAllowedFile(file)) {
     return NextResponse.json({ error: 'Only PDF and Word documents are accepted' }, { status: 400 });
   }
 
@@ -36,9 +40,22 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'File must be under 5MB' }, { status: 400 });
   }
 
-  // Extension from mime type
-  const ext = file.type === 'application/pdf' ? 'pdf'
-    : file.type === 'application/msword' ? 'doc'
+  // Auth check — use cookie client
+  const supabase = await createClient();
+  const { data: { user }, error: authError } = await supabase.auth.getUser();
+
+  if (authError || !user) {
+    console.error('Auth error in upload-resume:', authError?.message ?? 'No user');
+    return NextResponse.json(
+      { error: 'Session expired — please refresh the page and try again.' },
+      { status: 401 }
+    );
+  }
+
+  // Extension from filename (more reliable than MIME on Windows)
+  const nameLower = file.name.toLowerCase();
+  const ext = nameLower.endsWith('.pdf') ? 'pdf'
+    : nameLower.endsWith('.doc') ? 'doc'
     : 'docx';
 
   const filePath = `resumes/${user.id}/resume.${ext}`;
@@ -46,13 +63,12 @@ export async function POST(req: NextRequest) {
   const arrayBuffer = await file.arrayBuffer();
   const buffer = new Uint8Array(arrayBuffer);
 
-  // Use service client for storage — private bucket requires service role
   const service = createServiceClient();
 
   const { error: uploadError } = await service.storage
     .from('resumes')
     .upload(filePath, buffer, {
-      contentType: file.type,
+      contentType: file.type || 'application/octet-stream',
       upsert: true,
     });
 
@@ -68,7 +84,7 @@ export async function POST(req: NextRequest) {
     .from('resumes')
     .getPublicUrl(filePath);
 
-  // Update candidate record with resume URL
+  // Update candidate record
   await service
     .from('candidates')
     .update({ resume_url: publicUrl })

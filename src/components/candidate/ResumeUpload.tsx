@@ -62,10 +62,17 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
         body: formData,
       });
 
-      const data = await res.json();
+      let data: { url?: string; error?: string } = {};
+      try {
+        data = await res.json();
+      } catch {
+        setError('Server error — please try again.');
+        setUploading(false);
+        return;
+      }
 
       if (!res.ok || data.error) {
-        setError(data.error ?? 'Upload failed. Please try again.');
+        setError(data.error ?? `Upload failed (${res.status}). Please refresh the page and try again.`);
         setUploading(false);
         return;
       }
