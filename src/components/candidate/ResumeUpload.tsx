@@ -78,7 +78,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
       }
 
       setSuccess(true);
-      onUploadComplete?.(data.url);
+      if (data.url) onUploadComplete?.(data.url);
     } catch {
       setError('Network error. Please try again.');
     } finally {
