@@ -1,5 +1,6 @@
 import { Metadata } from 'next';
-import { CheckCircle, Upload, Eye, Bell, Lock } from 'lucide-react';
+import { CheckCircle, Upload, Eye, Lock } from 'lucide-react';
+import { ResumeSubmitForm } from './ResumeSubmitForm';
 
 export const metadata: Metadata = {
   title: 'For Candidates — Upload Your Resume',
@@ -133,103 +134,7 @@ export default function CandidatesPage() {
             </p>
           </div>
 
-          {/* Form (client-side submission — to be wired to email/Supabase) */}
-          <form className="space-y-5 bg-slate-50 border border-slate-200 rounded-2xl p-7">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div className="space-y-1.5">
-                <label className="text-sm font-medium text-slate-700">First Name *</label>
-                <input
-                  type="text"
-                  required
-                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                  placeholder="Jane"
-                />
-              </div>
-              <div className="space-y-1.5">
-                <label className="text-sm font-medium text-slate-700">Last Name *</label>
-                <input
-                  type="text"
-                  required
-                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                  placeholder="Smith"
-                />
-              </div>
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-sm font-medium text-slate-700">Email Address *</label>
-              <input
-                type="email"
-                required
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                placeholder="jane@example.com"
-              />
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-sm font-medium text-slate-700">Current Location</label>
-              <input
-                type="text"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                placeholder="Austin, TX"
-              />
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-sm font-medium text-slate-700">LinkedIn Profile URL</label>
-              <input
-                type="text"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                placeholder="https://linkedin.com/in/yourname"
-              />
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-sm font-medium text-slate-700">
-                Resume *{' '}
-                <span className="text-slate-400 font-normal">(PDF, DOC, or DOCX)</span>
-              </label>
-              <label htmlFor="public-resume-input" className="block border-2 border-dashed border-slate-300 rounded-xl p-6 text-center hover:border-emerald-400 transition-colors cursor-pointer">
-                <Upload size={22} className="text-slate-400 mx-auto mb-2" />
-                <p className="text-sm text-slate-500">
-                  Drag & drop or{' '}
-                  <span className="text-emerald-700 font-medium">browse files</span>
-                </p>
-                <p className="text-xs text-slate-400 mt-1">Max 10MB</p>
-                <input type="file" accept=".pdf,.doc,.docx" className="sr-only" id="public-resume-input" />
-              </label>
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-sm font-medium text-slate-700">Anything else we should know?</label>
-              <textarea
-                rows={3}
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white resize-none"
-                placeholder="Ideal role, relocation preferences, availability, etc."
-              />
-            </div>
-
-            <div className="flex items-start gap-2.5">
-              <input
-                type="checkbox"
-                id="consent"
-                required
-                className="mt-0.5 h-4 w-4 text-emerald-600 border-slate-300 rounded"
-              />
-              <label htmlFor="consent" className="text-xs text-slate-500">
-                I agree to have my profile listed on BESSjobs.com. My contact information
-                will remain private and will only be shared with employers who pay to unlock it.
-                I can request removal at any time.
-              </label>
-            </div>
-
-            <button
-              type="submit"
-              className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition-colors"
-            >
-              Submit My Resume — Free
-            </button>
-          </form>
+          <ResumeSubmitForm />
         </div>
       </section>
 
