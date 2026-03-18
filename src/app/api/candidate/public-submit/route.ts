@@ -94,7 +94,7 @@ export async function POST(req: NextRequest) {
   if (uploadError) {
     console.error('Public resume upload error:', uploadError);
     return NextResponse.json(
-      { error: 'Resume upload failed. Please email your resume to candidates@bessjobs.com' },
+      { error: 'Resume upload failed. Please email your resume to candidates@evjobs.ai' },
       { status: 500 }
     );
   }
@@ -163,9 +163,9 @@ export async function POST(req: NextRequest) {
 
   // Send confirmation — profile is LIVE now
   await resend.emails.send({
-    from: 'BESSjobs <mason@bessjobs.com>',
+    from: 'EVjobs.ai <mason@evjobs.ai>',
     to: email,
-    subject: '⚡ Your BESSjobs profile is live!',
+    subject: '⚡ Your EVjobs.ai profile is live!',
     html: `
       <div style="font-family: sans-serif; max-width: 560px; margin: 0 auto; color: #1e293b;">
         <div style="background: linear-gradient(135deg, #0f172a, #1e293b); padding: 32px; border-radius: 12px 12px 0 0; text-align: center;">
@@ -173,11 +173,11 @@ export async function POST(req: NextRequest) {
         </div>
         <div style="background: #f8fafc; padding: 32px; border: 1px solid #e2e8f0; border-top: none; border-radius: 0 0 12px 12px;">
           <p>Hi ${firstName},</p>
-          <p>Your BESS candidate profile is now live on BESSjobs.com. BESS employers can already find you.</p>
+          <p>Your EV candidate profile is now live on evjobs.ai. EV employers can already find you.</p>
           
           ${aiProfile.skills.length > 0 ? `
           <div style="background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin: 20px 0;">
-            <p style="font-weight: 600; margin: 0 0 8px 0; color: #059669;">Skills we tagged on your profile:</p>
+            <p style="font-weight: 600; margin: 0 0 8px 0; color: #2563eb;">Skills we tagged on your profile:</p>
             <p style="color: #475569; margin: 0;">${aiProfile.skills.join(' · ')}</p>
           </div>
           ` : ''}
@@ -189,11 +189,11 @@ export async function POST(req: NextRequest) {
             <li>You'll get an email notification when someone views your profile</li>
           </ul>
 
-          <p>Want to update your profile or remove it? Email us at <a href="mailto:candidates@bessjobs.com" style="color: #059669;">candidates@bessjobs.com</a></p>
+          <p>Want to update your profile or remove it? Email us at <a href="mailto:candidates@evjobs.ai" style="color: #2563eb;">candidates@evjobs.ai</a></p>
 
           <p style="color: #6b7280; font-size: 12px; margin-top: 32px; border-top: 1px solid #e2e8f0; padding-top: 16px;">
-            BESSjobs.com — The BESS Industry Job Board<br>
-            Founded by BESS industry veterans.
+            evjobs.ai — The EV Industry Job Board<br>
+            Founded by EV industry veterans.
           </p>
         </div>
       </div>
@@ -202,8 +202,8 @@ export async function POST(req: NextRequest) {
 
   // Notify admin
   await resend.emails.send({
-    from: 'BESSjobs <mason@bessjobs.com>',
-    to: 'mason@bessjobs.com',
+    from: 'EVjobs.ai <mason@evjobs.ai>',
+    to: 'mason@evjobs.ai',
     subject: `⚡ New candidate profile created: ${aiProfile.full_name}`,
     html: `
       <p><strong>New AI-generated candidate profile</strong></p>

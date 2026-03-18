@@ -77,8 +77,8 @@ export function CheckoutButton({ plan, label, variant = 'primary', className = '
 function getButtonClass(variant: string, extra: string): string {
   const base = 'w-full font-semibold py-3 rounded-xl transition-colors text-sm';
   const variants: Record<string, string> = {
-    primary: `${base} bg-emerald-600 hover:bg-emerald-700 text-white`,
-    outline: `${base} border-2 border-emerald-600 text-emerald-700 hover:bg-emerald-50`,
+    primary: `${base} bg-blue-600 hover:bg-blue-700 text-white`,
+    outline: `${base} border-2 border-blue-600 text-blue-700 hover:bg-blue-50`,
     white:   `${base} bg-white text-slate-900 hover:bg-slate-100`,
   };
   return `${variants[variant] ?? variants.primary} ${extra}`;

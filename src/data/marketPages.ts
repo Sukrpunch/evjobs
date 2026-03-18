@@ -20,30 +20,30 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'ercot-bess-jobs',
-    title: 'ERCOT BESS Jobs — Battery Energy Storage Jobs in Texas',
+    title: 'ERCOT EV Jobs — electric vehicle Jobs in Texas',
     metaDescription:
-      'Browse battery energy storage jobs in the ERCOT market. Find BESS engineering, development, commissioning, and O&M roles in Texas.',
-    heroTitle: 'BESS Jobs in ERCOT — Texas',
+      'Browse electric vehicle jobs in the ERCOT market. Find EV engineering, development, commissioning, and O&M roles in Texas.',
+    heroTitle: 'EV Jobs in ERCOT — Texas',
     heroSubtitle:
       "The world's most dynamic energy storage market. Find your next role in ERCOT.",
     isoName: 'ERCOT',
     region: 'Texas',
     about: [
-      "The Electric Reliability Council of Texas (ERCOT) is the most active battery energy storage market in North America. Texas has deployed more utility-scale BESS capacity than any other state, driven by a deregulated market structure that rewards fast-responding resources, a robust ancillary services market, and some of the most attractive interconnection economics in the country.",
+      "The Electric Reliability Council of Texas (ERCOT) is the most active electric vehicle market in North America. Texas has deployed more utility-scale EV capacity than any other state, driven by a deregulated market structure that rewards fast-responding resources, a robust ancillary services market, and some of the most attractive interconnection economics in the country.",
       "ERCOT's energy-only market design — where prices can spike to $5,000/MWh during scarcity events — makes battery storage uniquely valuable. The 2021 Winter Storm Uri demonstrated both the grid's vulnerability and the critical role storage can play in resilience. Since then, ERCOT has deployed gigawatts of new battery capacity, with tens of gigawatts more in the interconnection queue.",
-      "For BESS professionals, ERCOT represents the epicenter of the US storage buildout. Texas-based roles span the full project lifecycle — from development and interconnection through EPC, commissioning, and long-term O&M — and are concentrated around Austin, Houston, and the West Texas transmission corridor.",
+      "For EV professionals, ERCOT represents the epicenter of the US storage buildout. Texas-based roles span the full project lifecycle — from development and interconnection through EPC, commissioning, and long-term O&M — and are concentrated around Austin, Houston, and the West Texas transmission corridor.",
     ],
     whyItMatters: [
-      'Largest utility-scale BESS market in the US by installed capacity',
+      'Largest utility-scale EV market in the US by installed capacity',
       'Energy-only market creates strong price signals for storage revenue',
       'Active ancillary services market — regulation up/down, responsive reserve, ECRS',
       'Fast interconnection process relative to other ISOs — lower queue backlog per MW',
       'Pro-development regulatory environment with minimal state-level barriers',
       'Strong growth trajectory — tens of GW in active development',
-      'Home to major BESS developers, IPPs, and OEM offices',
+      'Home to major EV developers, IPPs, and OEM offices',
     ],
     keyStats: [
-      { label: 'Installed BESS Capacity', value: '10+ GW (2024)' },
+      { label: 'Installed EV Capacity', value: '10+ GW (2024)' },
       { label: 'Storage in Queue', value: '100+ GW' },
       { label: 'Market Type', value: 'Energy-only, deregulated' },
       { label: 'Peak Price Cap', value: '$5,000/MWh' },
@@ -55,11 +55,11 @@ const ALL_MARKETS: MarketPage[] = [
       'Qcells', 'Strata Clean Energy', 'National Grid Renewables',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS Controls Engineer', slug: 'bess-controls-engineer-jobs' },
-      { label: 'BESS Field Technician', slug: 'bess-field-technician-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Controls Engineer', slug: 'bess-controls-engineer-jobs' },
+      { label: 'EV Field Technician', slug: 'bess-field-technician-jobs' },
     ],
     relatedMarkets: [
       { label: 'CAISO (California)', slug: 'caiso-bess-jobs' },
@@ -72,18 +72,18 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'caiso-bess-jobs',
-    title: 'CAISO BESS Jobs — Battery Energy Storage Jobs in California',
+    title: 'CAISO EV Jobs — electric vehicle Jobs in California',
     metaDescription:
-      'Browse battery energy storage jobs in the CAISO market. Find BESS engineering, development, commissioning, and O&M roles in California.',
-    heroTitle: 'BESS Jobs in CAISO — California',
+      'Browse electric vehicle jobs in the CAISO market. Find EV engineering, development, commissioning, and O&M roles in California.',
+    heroTitle: 'EV Jobs in CAISO — California',
     heroSubtitle:
-      "California leads the nation in BESS policy and deployment. Build your career here.",
+      "California leads the nation in EV policy and deployment. Build your career here.",
     isoName: 'CAISO',
     region: 'California',
     about: [
       "The California Independent System Operator (CAISO) oversees one of the world's most ambitious clean energy grids. California has deployed more battery storage capacity than any other state in absolute terms, driven by state mandates, CPUC procurement requirements, declining solar costs, and an aggressive 100% clean electricity goal by 2045. The state has been a global proving ground for utility-scale storage — many of the industry's most influential projects have been developed here.",
       "California's storage market is shaped by a combination of state policy tools — Resource Adequacy requirements, the Integrated Resource Plan, SGIP incentives for behind-the-meter storage — and the unique operational challenges of a grid with extremely high solar penetration. The 'duck curve' makes battery storage essential for absorbing midday solar generation and delivering it into the evening peak demand period.",
-      "BESS professionals in California work across the full spectrum of project types — from massive 4-hour utility-scale systems providing Resource Adequacy to commercial and industrial projects at hospitals, campuses, and data centers. The Bay Area, Los Angeles, and the Central Valley are the primary hubs of activity.",
+      "EV professionals in California work across the full spectrum of project types — from massive 4-hour utility-scale systems providing Resource Adequacy to commercial and industrial projects at hospitals, campuses, and data centers. The Bay Area, Los Angeles, and the Central Valley are the primary hubs of activity.",
     ],
     whyItMatters: [
       '100% clean electricity mandate by 2045 drives relentless storage procurement',
@@ -91,11 +91,11 @@ const ALL_MARKETS: MarketPage[] = [
       'High solar penetration creates massive need for 4–8 hour storage systems',
       'SGIP and other incentives support C&I and residential storage markets',
       'Leading edge of technology — longer duration, virtual power plants, VPP pilots',
-      'Strong labor market for BESS professionals, particularly in tech-adjacent roles',
+      'Strong labor market for EV professionals, particularly in tech-adjacent roles',
       'Home to major storage technology companies, OEMs, and software platforms',
     ],
     keyStats: [
-      { label: 'Installed BESS Capacity', value: '13+ GW (2024)' },
+      { label: 'Installed EV Capacity', value: '13+ GW (2024)' },
       { label: 'State Storage Target', value: '52+ GW by 2045' },
       { label: 'Market Type', value: 'Centrally dispatched, restructured' },
       { label: 'Key Revenue Products', value: 'Resource Adequacy, spinning reserve, energy' },
@@ -107,11 +107,11 @@ const ALL_MARKETS: MarketPage[] = [
       'Recurrent Energy', 'Arevon Energy', 'Terra-Gen',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
     ],
     relatedMarkets: [
       { label: 'ERCOT (Texas)', slug: 'ercot-bess-jobs' },
@@ -124,18 +124,18 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'pjm-bess-jobs',
-    title: 'PJM BESS Jobs — Battery Energy Storage Jobs in the Mid-Atlantic & Midwest',
+    title: 'PJM EV Jobs — electric vehicle Jobs in the Mid-Atlantic & Midwest',
     metaDescription:
-      'Browse battery energy storage jobs in the PJM market. Find BESS engineering, development, commissioning, and O&M roles across Pennsylvania, New Jersey, Maryland, Virginia, Ohio, and beyond.',
-    heroTitle: 'BESS Jobs in PJM — Mid-Atlantic & Midwest',
+      'Browse electric vehicle jobs in the PJM market. Find EV engineering, development, commissioning, and O&M roles across Pennsylvania, New Jersey, Maryland, Virginia, Ohio, and beyond.',
+    heroTitle: 'EV Jobs in PJM — Mid-Atlantic & Midwest',
     heroSubtitle:
       "The largest competitive electricity market in the world is rapidly deploying battery storage.",
     isoName: 'PJM',
     region: 'Mid-Atlantic & Midwest',
     about: [
-      "PJM Interconnection is the largest competitive wholesale electricity market in the world, serving 13 states from New Jersey to Illinois and a population of 65 million. As PJM retires aging coal and natural gas capacity, battery energy storage has become a critical resource for maintaining grid reliability — both for frequency regulation and for meeting capacity obligations in PJM's capacity market (RPM).",
-      "PJM's market structure offers BESS multiple revenue streams: the regulation market (which PJM pioneered for storage with Performance Score regulation), the capacity market, the energy market, and synchronous reserves. The introduction of the FERC Order 841 compliance reforms has continued to improve storage market access, though PJM's interconnection queue — the largest and most backlogged in the country — remains a significant development challenge.",
-      "BESS development in PJM is concentrated along transmission corridors in the Mid-Atlantic states, with growing activity in Ohio, Indiana, and Illinois. The combination of strong capacity market revenues, large load pockets, and substantial federal and state policy support makes PJM one of the most attractive markets for storage investment over the next decade.",
+      "PJM Interconnection is the largest competitive wholesale electricity market in the world, serving 13 states from New Jersey to Illinois and a population of 65 million. As PJM retires aging coal and natural gas capacity, electric vehicle has become a critical resource for maintaining grid reliability — both for frequency regulation and for meeting capacity obligations in PJM's capacity market (RPM).",
+      "PJM's market structure offers EV multiple revenue streams: the regulation market (which PJM pioneered for storage with Performance Score regulation), the capacity market, the energy market, and synchronous reserves. The introduction of the FERC Order 841 compliance reforms has continued to improve storage market access, though PJM's interconnection queue — the largest and most backlogged in the country — remains a significant development challenge.",
+      "EV development in PJM is concentrated along transmission corridors in the Mid-Atlantic states, with growing activity in Ohio, Indiana, and Illinois. The combination of strong capacity market revenues, large load pockets, and substantial federal and state policy support makes PJM one of the most attractive markets for storage investment over the next decade.",
     ],
     whyItMatters: [
       "World's largest competitive wholesale electricity market by load served",
@@ -147,7 +147,7 @@ const ALL_MARKETS: MarketPage[] = [
       'Active behind-the-meter market in high-cost Mid-Atlantic load zones',
     ],
     keyStats: [
-      { label: 'Installed BESS Capacity', value: '5+ GW (2024)' },
+      { label: 'Installed EV Capacity', value: '5+ GW (2024)' },
       { label: 'Market Footprint', value: '13 states + DC' },
       { label: 'Market Type', value: 'Energy + capacity, competitive' },
       { label: 'Key Revenue Products', value: 'Capacity (RPM), Regulation, Energy' },
@@ -159,11 +159,11 @@ const ALL_MARKETS: MarketPage[] = [
       'Pattern Energy', 'EDF Renewables', 'Orion Energy',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
     ],
     relatedMarkets: [
       { label: 'ERCOT (Texas)', slug: 'ercot-bess-jobs' },
@@ -176,10 +176,10 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'miso-bess-jobs',
-    title: 'MISO BESS Jobs — Battery Energy Storage Jobs in the Midwest & South',
+    title: 'MISO EV Jobs — electric vehicle Jobs in the Midwest & South',
     metaDescription:
-      'Browse battery energy storage jobs in the MISO market. Find BESS development, engineering, and O&M roles across the Midwest and South.',
-    heroTitle: 'BESS Jobs in MISO — Midwest & South',
+      'Browse electric vehicle jobs in the MISO market. Find EV development, engineering, and O&M roles across the Midwest and South.',
+    heroTitle: 'EV Jobs in MISO — Midwest & South',
     heroSubtitle:
       "An emerging powerhouse for utility-scale storage as the Midwest accelerates its energy transition.",
     isoName: 'MISO',
@@ -187,7 +187,7 @@ const ALL_MARKETS: MarketPage[] = [
     about: [
       "The Midcontinent Independent System Operator (MISO) covers a vast 15-state footprint from Manitoba, Canada to Louisiana, serving over 45 million people across the Midwest, Mid-South, and parts of the Southeast. MISO is undergoing one of the most significant grid transformation programs in its history — retiring coal capacity at scale while integrating massive wind resources and an accelerating pipeline of solar and battery storage.",
       "MISO's Long Range Transmission Planning (LRTP) program has identified hundreds of billions of dollars in needed transmission upgrades, and battery storage is increasingly being deployed to maximize the utilization of new and existing transmission infrastructure. The footprint's combination of low land costs, favorable interconnection economics in some zones, and growing state-level storage policies makes it an attractive development market.",
-      "BESS activity in MISO is concentrated in the Midwest — Illinois, Indiana, Ohio, Michigan, and Minnesota — as well as in the South, where Louisiana and Mississippi have seen growing activity. The Illinois Climate and Equitable Jobs Act (CEJA) has been a particularly significant driver of storage procurement.",
+      "EV activity in MISO is concentrated in the Midwest — Illinois, Indiana, Ohio, Michigan, and Minnesota — as well as in the South, where Louisiana and Mississippi have seen growing activity. The Illinois Climate and Equitable Jobs Act (CEJA) has been a particularly significant driver of storage procurement.",
     ],
     whyItMatters: [
       '15-state footprint — one of the largest ISOs in North America',
@@ -211,10 +211,10 @@ const ALL_MARKETS: MarketPage[] = [
       'Apex Clean Energy', 'Calpine',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Field Technician', slug: 'bess-field-technician-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Field Technician', slug: 'bess-field-technician-jobs' },
     ],
     relatedMarkets: [
       { label: 'ERCOT (Texas)', slug: 'ercot-bess-jobs' },
@@ -227,10 +227,10 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'iso-ne-bess-jobs',
-    title: 'ISO-NE BESS Jobs — Battery Energy Storage Jobs in New England',
+    title: 'ISO-NE EV Jobs — electric vehicle Jobs in New England',
     metaDescription:
-      'Browse battery energy storage jobs in the ISO-NE market. Find BESS development, engineering, and O&M roles across New England.',
-    heroTitle: 'BESS Jobs in ISO-NE — New England',
+      'Browse electric vehicle jobs in the ISO-NE market. Find EV development, engineering, and O&M roles across New England.',
+    heroTitle: 'EV Jobs in ISO-NE — New England',
     heroSubtitle:
       "New England is betting big on storage to replace retiring gas capacity and integrate offshore wind.",
     isoName: 'ISO-NE',
@@ -262,10 +262,10 @@ const ALL_MARKETS: MarketPage[] = [
       'New Leaf Energy', 'Longroad Energy', 'Ørsted',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
     ],
     relatedMarkets: [
       { label: 'NYISO (New York)', slug: 'nyiso-bess-jobs' },
@@ -278,10 +278,10 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'nyiso-bess-jobs',
-    title: 'NYISO BESS Jobs — Battery Energy Storage Jobs in New York',
+    title: 'NYISO EV Jobs — electric vehicle Jobs in New York',
     metaDescription:
-      'Browse battery energy storage jobs in the NYISO market. Find BESS development, engineering, commissioning, and O&M roles in New York.',
-    heroTitle: 'BESS Jobs in NYISO — New York',
+      'Browse electric vehicle jobs in the NYISO market. Find EV development, engineering, commissioning, and O&M roles in New York.',
+    heroTitle: 'EV Jobs in NYISO — New York',
     heroSubtitle:
       "New York's Climate Leadership Act is driving one of the most ambitious storage buildouts in the world.",
     isoName: 'NYISO',
@@ -313,11 +313,11 @@ const ALL_MARKETS: MarketPage[] = [
       'Ørsted', 'Equinor', 'BP / Lightsource bp', 'SunPower',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
     ],
     relatedMarkets: [
       { label: 'ISO-NE (New England)', slug: 'iso-ne-bess-jobs' },
@@ -330,10 +330,10 @@ const ALL_MARKETS: MarketPage[] = [
   {
     type: 'market',
     slug: 'spp-bess-jobs',
-    title: 'SPP BESS Jobs — Battery Energy Storage Jobs in the Great Plains',
+    title: 'SPP EV Jobs — electric vehicle Jobs in the Great Plains',
     metaDescription:
-      'Browse battery energy storage jobs in the SPP market. Find BESS development, engineering, and O&M roles across Kansas, Oklahoma, Nebraska, and the Great Plains.',
-    heroTitle: 'BESS Jobs in SPP — Great Plains',
+      'Browse electric vehicle jobs in the SPP market. Find EV development, engineering, and O&M roles across Kansas, Oklahoma, Nebraska, and the Great Plains.',
+    heroTitle: 'EV Jobs in SPP — Great Plains',
     heroSubtitle:
       "Wind-rich and rapidly evolving, SPP is an emerging frontier for utility-scale battery storage.",
     isoName: 'SPP',
@@ -341,7 +341,7 @@ const ALL_MARKETS: MarketPage[] = [
     about: [
       "Southwest Power Pool (SPP) covers 14 states across the Great Plains and parts of the South, managing one of the windiest grids in North America. Kansas, Oklahoma, Nebraska, and the Dakotas are among the top wind-producing states in the US, and SPP's grid increasingly needs battery storage to absorb surplus wind generation and deliver it when it's needed.",
       "Historically, SPP has lagged other ISOs in storage deployment due to lower electricity prices and less state policy support. But that is changing rapidly. Oklahoma and Kansas have growing renewable energy industries, transmission constraints are creating value for co-located storage, and the broader economics of LFP batteries have made SPP viable for merchant storage developers.",
-      "For BESS professionals, SPP represents a frontier market with lower competition and significant long-term growth potential. Wind-plus-storage hybrid projects are particularly active in the corridor from Kansas through Oklahoma and into the Texas panhandle, where ERCOT and SPP interconnect.",
+      "For EV professionals, SPP represents a frontier market with lower competition and significant long-term growth potential. Wind-plus-storage hybrid projects are particularly active in the corridor from Kansas through Oklahoma and into the Texas panhandle, where ERCOT and SPP interconnect.",
     ],
     whyItMatters: [
       'Highest wind penetration of any US ISO — creates strong need for storage balancing',
@@ -365,10 +365,10 @@ const ALL_MARKETS: MarketPage[] = [
       'Apex Clean Energy', 'EDP Renewables', 'Ranger Power', 'TradeWind Energy',
     ],
     hotRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Field Technician', slug: 'bess-field-technician-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Field Technician', slug: 'bess-field-technician-jobs' },
     ],
     relatedMarkets: [
       { label: 'ERCOT (Texas)', slug: 'ercot-bess-jobs' },

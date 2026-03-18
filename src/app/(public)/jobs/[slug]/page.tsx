@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!job) return { title: 'Job Not Found' };
   return {
     title: `${job.title} at ${job.employer?.company_name}`,
-    description: `${job.title} — ${job.work_mode}, ${job.location ?? 'Location TBD'}. Apply on BESSjobs.com.`,
+    description: `${job.title} — ${job.work_mode}, ${job.location ?? 'Location TBD'}. Apply on evjobs.ai.`,
   };
 }
 
@@ -74,7 +74,7 @@ export default async function JobDetailPage({ params }: { params: Promise<{ slug
                     {job.location && <span className="flex items-center gap-1.5"><MapPin size={14} className="text-slate-400" />{job.location}</span>}
                     <span className="flex items-center gap-1.5"><Briefcase size={14} className="text-slate-400" />{JOB_TYPE_LABELS[job.job_type] ?? job.job_type}</span>
                     <span className="flex items-center gap-1.5 capitalize"><Building2 size={14} className="text-slate-400" />{job.work_mode}</span>
-                    {salary && <span className="flex items-center gap-1.5 text-emerald-700 font-medium"><DollarSign size={14} />{salary}</span>}
+                    {salary && <span className="flex items-center gap-1.5 text-blue-700 font-medium"><DollarSign size={14} />{salary}</span>}
                   </div>
                 </div>
               </div>
@@ -113,14 +113,14 @@ export default async function JobDetailPage({ params }: { params: Promise<{ slug
           {/* Sidebar */}
           <div className="lg:w-72 shrink-0 space-y-5">
             {/* Apply card */}
-            <div className="bg-white border border-emerald-300 rounded-2xl p-6 space-y-4 sticky top-24">
+            <div className="bg-white border border-blue-300 rounded-2xl p-6 space-y-4 sticky top-24">
               <h3 className="font-bold text-slate-900 text-lg">Apply for this role</h3>
               {job.apply_url ? (
-                <a href={job.apply_url} target="_blank" rel="noopener noreferrer" className="block w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 rounded-xl text-center transition-colors">
+                <a href={job.apply_url} target="_blank" rel="noopener noreferrer" className="block w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl text-center transition-colors">
                   Apply Now →
                 </a>
               ) : job.apply_email ? (
-                <a href={`mailto:${job.apply_email}?subject=Application: ${encodeURIComponent(job.title)}`} className="block w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 rounded-xl text-center transition-colors">
+                <a href={`mailto:${job.apply_email}?subject=Application: ${encodeURIComponent(job.title)}`} className="block w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3.5 rounded-xl text-center transition-colors">
                   Apply via Email →
                 </a>
               ) : (
@@ -144,11 +144,11 @@ export default async function JobDetailPage({ params }: { params: Promise<{ slug
                 </div>
                 {job.employer.description && <p className="text-sm text-slate-500 leading-relaxed line-clamp-4">{job.employer.description}</p>}
                 {job.employer.website && (
-                  <a href={job.employer.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-sm text-emerald-700 hover:underline">
+                  <a href={job.employer.website} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-sm text-blue-700 hover:underline">
                     <Globe size={13} /> Visit website
                   </a>
                 )}
-                <Link href={`/employers/${job.employer.company_slug}`} className="block text-sm text-slate-500 hover:text-emerald-700 transition-colors">
+                <Link href={`/employers/${job.employer.company_slug}`} className="block text-sm text-slate-500 hover:text-blue-700 transition-colors">
                   View all jobs from {job.employer.company_name} →
                 </Link>
               </div>

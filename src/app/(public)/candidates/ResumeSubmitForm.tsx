@@ -72,13 +72,13 @@ export function ResumeSubmitForm() {
       const result = await res.json();
 
       if (!res.ok || result.error) {
-        setError(result.error ?? 'Something went wrong. Please try again or email candidates@bessjobs.com');
+        setError(result.error ?? 'Something went wrong. Please try again or email candidates@evjobs.ai');
         return;
       }
 
       setSubmitted(true);
     } catch {
-      setError('Network error. Please try again or email your resume to candidates@bessjobs.com');
+      setError('Network error. Please try again or email your resume to candidates@evjobs.ai');
     } finally {
       setSubmitting(false);
     }
@@ -86,8 +86,8 @@ export function ResumeSubmitForm() {
 
   if (submitted) {
     return (
-      <div className="text-center space-y-4 bg-emerald-50 border border-emerald-200 rounded-2xl p-10">
-        <CheckCircle2 size={48} className="text-emerald-600 mx-auto" />
+      <div className="text-center space-y-4 bg-blue-50 border border-blue-200 rounded-2xl p-10">
+        <CheckCircle2 size={48} className="text-blue-600 mx-auto" />
         <h3 className="text-2xl font-bold text-slate-900">Resume Received!</h3>
         <p className="text-slate-600 max-w-sm mx-auto">
           We'll build your candidate profile and have it live within 1 business day.
@@ -110,13 +110,13 @@ export function ResumeSubmitForm() {
         <div className="space-y-1.5">
           <label className="text-sm font-medium text-slate-700">First Name *</label>
           <input name="firstName" type="text" required
-            className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+            className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
             placeholder="Jane" />
         </div>
         <div className="space-y-1.5">
           <label className="text-sm font-medium text-slate-700">Last Name *</label>
           <input name="lastName" type="text" required
-            className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+            className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
             placeholder="Smith" />
         </div>
       </div>
@@ -124,21 +124,21 @@ export function ResumeSubmitForm() {
       <div className="space-y-1.5">
         <label className="text-sm font-medium text-slate-700">Email Address *</label>
         <input name="email" type="email" required
-          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
           placeholder="jane@example.com" />
       </div>
 
       <div className="space-y-1.5">
         <label className="text-sm font-medium text-slate-700">Current Location</label>
         <input name="location" type="text"
-          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
           placeholder="Austin, TX" />
       </div>
 
       <div className="space-y-1.5">
         <label className="text-sm font-medium text-slate-700">LinkedIn Profile URL</label>
         <input name="linkedin" type="text"
-          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
           placeholder="https://linkedin.com/in/yourname" />
       </div>
 
@@ -163,9 +163,9 @@ export function ResumeSubmitForm() {
         />
 
         {file ? (
-          <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3">
-            <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-            <span className="text-sm text-emerald-800 font-medium flex-1 truncate">{file.name}</span>
+          <div className="flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-xl px-4 py-3">
+            <CheckCircle2 size={16} className="text-blue-600 shrink-0" />
+            <span className="text-sm text-blue-800 font-medium flex-1 truncate">{file.name}</span>
             <button type="button" onClick={() => setFile(null)} className="text-slate-400 hover:text-slate-600">
               <X size={14} />
             </button>
@@ -181,18 +181,18 @@ export function ResumeSubmitForm() {
             onDragEnter={(e) => { e.preventDefault(); e.stopPropagation(); setDragOver(true); }}
             onDragLeave={(e) => { e.preventDefault(); setDragOver(false); }}
             onDrop={handleDrop}
-            className={`border-2 border-dashed rounded-xl p-8 text-center cursor-pointer transition-colors outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+            className={`border-2 border-dashed rounded-xl p-8 text-center cursor-pointer transition-colors outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
               dragOver
-                ? 'border-emerald-400 bg-emerald-50'
+                ? 'border-blue-400 bg-blue-50'
                 : fileError
                 ? 'border-red-400 bg-red-50'
-                : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
+                : 'border-slate-300 hover:border-blue-400 hover:bg-slate-50'
             }`}
           >
-            <Upload size={24} className={`mx-auto mb-2 ${dragOver ? 'text-emerald-500' : 'text-slate-400'}`} />
+            <Upload size={24} className={`mx-auto mb-2 ${dragOver ? 'text-blue-500' : 'text-slate-400'}`} />
             <p className="text-sm text-slate-600">
               Drag & drop your resume here or{' '}
-              <span className="text-emerald-700 font-medium underline">browse files</span>
+              <span className="text-blue-700 font-medium underline">browse files</span>
             </p>
             <p className="text-xs text-slate-400 mt-1">PDF, DOC, DOCX · Max {MAX_SIZE_MB}MB</p>
           </div>
@@ -208,22 +208,22 @@ export function ResumeSubmitForm() {
       <div className="space-y-1.5">
         <label className="text-sm font-medium text-slate-700">Anything else we should know?</label>
         <textarea name="notes" rows={3}
-          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white resize-none"
+          className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white resize-none"
           placeholder="Ideal role, relocation preferences, availability, etc." />
       </div>
 
       <div className="flex items-start gap-2.5">
         <input type="checkbox" id="consent" required
-          className="mt-0.5 h-4 w-4 text-emerald-600 border-slate-300 rounded" />
+          className="mt-0.5 h-4 w-4 text-blue-600 border-slate-300 rounded" />
         <label htmlFor="consent" className="text-xs text-slate-500">
-          I agree to have my profile listed on BESSjobs.com. My contact information
+          I agree to have my profile listed on evjobs.ai. My contact information
           will remain private and will only be shared with employers who pay to unlock it.
           I can request removal at any time.
         </label>
       </div>
 
       <button type="submit" disabled={submitting}
-        className="w-full bg-emerald-600 hover:bg-emerald-700 disabled:opacity-60 text-white font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2">
+        className="w-full bg-blue-600 hover:bg-blue-700 disabled:opacity-60 text-white font-bold py-3.5 rounded-xl transition-colors flex items-center justify-center gap-2">
         {submitting ? (
           <><Loader2 size={18} className="animate-spin" /> Submitting...</>
         ) : (

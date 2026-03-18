@@ -53,13 +53,13 @@ export default async function EmployerCandidatesPage({
         <div>
           <h1 className="text-2xl font-bold text-slate-900">Candidate Database</h1>
           <p className="text-slate-500 mt-1">
-            {allCandidates.length} BESS professionals — unlock a profile to reveal contact info.
+            {allCandidates.length} EV professionals — unlock a profile to reveal contact info.
           </p>
         </div>
         {!hasResumeDB && (
           <Link
             href="/pricing"
-            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors"
+            className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors"
           >
             <Unlock size={15} />
             Get Resume DB Access
@@ -72,7 +72,7 @@ export default async function EmployerCandidatesPage({
         <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-xl p-5 flex items-center justify-between gap-4 flex-wrap">
           <div className="space-y-1">
             <p className="font-semibold flex items-center gap-2">
-              <Lock size={16} className="text-emerald-400" />
+              <Lock size={16} className="text-blue-400" />
               Contact info is locked
             </p>
             <p className="text-sm text-slate-300">
@@ -81,7 +81,7 @@ export default async function EmployerCandidatesPage({
           </div>
           <Link
             href="/pricing"
-            className="shrink-0 bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors flex items-center gap-2"
+            className="shrink-0 bg-blue-500 hover:bg-blue-400 text-white font-bold px-5 py-2.5 rounded-lg text-sm transition-colors flex items-center gap-2"
           >
             View Plans <ChevronRight size={14} />
           </Link>
@@ -94,18 +94,18 @@ export default async function EmployerCandidatesPage({
           name="q"
           defaultValue={q}
           placeholder="Search skills (e.g. SCADA, BMS, commissioning)"
-          className="flex-1 min-w-48 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="flex-1 min-w-48 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         <input
           name="location"
           defaultValue={location}
           placeholder="Location (e.g. Texas)"
-          className="w-44 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="w-44 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         <select
           name="min_exp"
           defaultValue={min_exp}
-          className="w-44 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="w-44 border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
         >
           <option value="">Any experience</option>
           <option value="2">2+ years</option>
@@ -141,7 +141,7 @@ export default async function EmployerCandidatesPage({
                 {/* Header row */}
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-700 font-bold text-sm shrink-0">
+                    <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold text-sm shrink-0">
                       {candidate.full_name?.[0]?.toUpperCase() ?? '?'}
                     </div>
                     <div>
@@ -154,7 +154,7 @@ export default async function EmployerCandidatesPage({
                     </div>
                   </div>
                   {isUnlocked && (
-                    <span className="inline-flex items-center gap-1 text-xs font-medium bg-emerald-100 text-emerald-700 px-2.5 py-1 rounded-full shrink-0">
+                    <span className="inline-flex items-center gap-1 text-xs font-medium bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full shrink-0">
                       <Unlock size={11} /> Unlocked
                     </span>
                   )}
@@ -195,7 +195,7 @@ export default async function EmployerCandidatesPage({
                     <div className="space-y-1.5 text-sm">
                       <p className="text-slate-700">
                         <span className="font-medium">Email:</span>{' '}
-                        <a href={`mailto:${candidate.email}`} className="text-emerald-600 hover:underline">
+                        <a href={`mailto:${candidate.email}`} className="text-blue-600 hover:underline">
                           {candidate.email}
                         </a>
                       </p>
@@ -209,7 +209,7 @@ export default async function EmployerCandidatesPage({
                           href={candidate.linkedin_url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="text-emerald-600 hover:underline text-xs"
+                          className="text-blue-600 hover:underline text-xs"
                         >
                           View LinkedIn →
                         </a>
@@ -226,7 +226,7 @@ export default async function EmployerCandidatesPage({
                       ) : (
                         <Link
                           href="/pricing"
-                          className="text-xs font-semibold text-emerald-600 hover:underline flex items-center gap-1"
+                          className="text-xs font-semibold text-blue-600 hover:underline flex items-center gap-1"
                         >
                           <Star size={11} /> Unlock
                         </Link>

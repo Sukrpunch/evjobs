@@ -39,9 +39,9 @@ export default async function UnsubscribePage({
         )}
         {success && (
           <>
-            <CheckCircle size={48} className="text-emerald-500 mx-auto" />
+            <CheckCircle size={48} className="text-blue-500 mx-auto" />
             <h1 className="text-2xl font-bold text-slate-900">Unsubscribed</h1>
-            <p className="text-slate-500">You&apos;ve been successfully removed from BESS job alerts. You won&apos;t receive any more emails from us.</p>
+            <p className="text-slate-500">You&apos;ve been successfully removed from EV job alerts. You won&apos;t receive any more emails from us.</p>
           </>
         )}
         {notFound && (
@@ -51,8 +51,8 @@ export default async function UnsubscribePage({
             <p className="text-slate-500">We couldn&apos;t find a subscription with this token. It may have already been unsubscribed.</p>
           </>
         )}
-        <Link href="/" className="inline-block text-emerald-700 font-medium hover:underline text-sm mt-4">
-          ← Back to BESSjobs.com
+        <Link href="/" className="inline-block text-blue-700 font-medium hover:underline text-sm mt-4">
+          ← Back to evjobs.ai
         </Link>
       </div>
     </div>

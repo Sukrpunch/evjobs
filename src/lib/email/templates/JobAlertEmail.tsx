@@ -20,8 +20,8 @@ interface Props {
 
 export function JobAlertEmail({ recipientName, jobs, unsubscribeUrl }: Props) {
   const preview = jobs.length === 1
-    ? `New BESS job: ${jobs[0].title} at ${jobs[0].company}`
-    : `${jobs.length} new BESS jobs matching your preferences`;
+    ? `New EV job: ${jobs[0].title} at ${jobs[0].company}`
+    : `${jobs.length} new EV jobs matching your preferences`;
 
   return (
     <Html>
@@ -31,7 +31,7 @@ export function JobAlertEmail({ recipientName, jobs, unsubscribeUrl }: Props) {
         <Body className="bg-slate-50 font-sans">
           <Container className="max-w-xl mx-auto py-10 px-4">
             <Text className="text-xl font-bold text-slate-900 mb-6">
-              BESS<span style={{ color: '#059669' }}>jobs</span>.com
+              BESS<span style={{ color: '#2563eb' }}>jobs</span>.com
             </Text>
 
             <Section className="bg-white rounded-2xl border border-slate-200 p-8">
@@ -40,7 +40,7 @@ export function JobAlertEmail({ recipientName, jobs, unsubscribeUrl }: Props) {
               </Heading>
 
               <Text className="text-slate-500 mt-2 text-sm">
-                {`${recipientName ? `Hi ${recipientName}, new` : 'New'} BESS opportunities matching your preferences just went live.`}
+                {`${recipientName ? `Hi ${recipientName}, new` : 'New'} EV opportunities matching your preferences just went live.`}
               </Text>
 
               {jobs.map((job, i) => (
@@ -56,7 +56,7 @@ export function JobAlertEmail({ recipientName, jobs, unsubscribeUrl }: Props) {
                   </Row>
                   <Button
                     href={job.url}
-                    className="bg-emerald-600 text-white text-xs font-semibold px-4 py-2 rounded-lg mt-3 inline-block"
+                    className="bg-blue-600 text-white text-xs font-semibold px-4 py-2 rounded-lg mt-3 inline-block"
                   >
                     View Job →
                   </Button>
@@ -64,16 +64,16 @@ export function JobAlertEmail({ recipientName, jobs, unsubscribeUrl }: Props) {
               ))}
 
               <Button
-                href="https://bessjobs.com/jobs"
+                href="https://evjobs.ai/jobs"
                 className="border border-slate-300 text-slate-700 font-medium px-5 py-2.5 rounded-xl text-sm block text-center mt-6"
               >
-                Browse All BESS Jobs
+                Browse All EV Jobs
               </Button>
             </Section>
 
             <Hr className="border-slate-200 my-6" />
             <Text className="text-xs text-slate-400 text-center">
-              You&apos;re receiving this because you signed up for BESS job alerts.<br />
+              You&apos;re receiving this because you signed up for EV job alerts.<br />
               <a href={unsubscribeUrl} style={{ color: '#94a3b8' }}>Unsubscribe</a>
             </Text>
           </Container>

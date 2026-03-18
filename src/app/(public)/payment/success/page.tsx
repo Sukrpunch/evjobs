@@ -21,8 +21,8 @@ export default async function PaymentSuccessPage({
       <div className="max-w-md w-full bg-white rounded-2xl shadow-2xl p-8 text-center space-y-6">
         {/* Icon */}
         <div className="flex justify-center">
-          <div className="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center">
-            <CheckCircle2 className="text-emerald-600" size={44} />
+          <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center">
+            <CheckCircle2 className="text-blue-600" size={44} />
           </div>
         </div>
 
@@ -42,30 +42,30 @@ export default async function PaymentSuccessPage({
             {plan === 'resume_db' ? (
               <>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Browse candidate profiles in your dashboard</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Unlock candidate contact info with one click</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Reach out directly — no middleman</span>
                 </li>
               </>
             ) : (
               <>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Post your first job from your dashboard</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Your listing goes live immediately after review</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 className="text-emerald-500 mt-0.5 flex-shrink-0" size={16} />
+                  <CheckCircle2 className="text-blue-500 mt-0.5 flex-shrink-0" size={16} />
                   <span>Receive applications directly in your dashboard</span>
                 </li>
               </>
@@ -77,7 +77,7 @@ export default async function PaymentSuccessPage({
         <div className="flex flex-col sm:flex-row gap-3">
           <Link
             href="/dashboard/employer"
-            className="flex-1 flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 px-4 rounded-xl transition-colors text-sm"
+            className="flex-1 flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-xl transition-colors text-sm"
           >
             <LayoutDashboard size={16} />
             Go to Dashboard

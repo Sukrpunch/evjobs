@@ -51,7 +51,7 @@ export default async function EmployerDashboardPage({
     .limit(5);
 
   const STATS = [
-    { label: 'Total Listings', value: totalJobs ?? 0, icon: Briefcase, color: 'text-emerald-600' },
+    { label: 'Total Listings', value: totalJobs ?? 0, icon: Briefcase, color: 'text-blue-600' },
     { label: 'Active Now', value: activeJobs ?? 0, icon: Eye, color: 'text-blue-600' },
     { label: 'Total Applicants', value: totalApps ?? 0, icon: Users, color: 'text-purple-600' },
   ];
@@ -61,18 +61,18 @@ export default async function EmployerDashboardPage({
 
       {/* Settings saved banner */}
       {saved && (
-        <div className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800">
+        <div className="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm text-blue-800">
           ✓ Company settings saved successfully.
         </div>
       )}
 
       {/* Welcome banner */}
       {params.welcome && (
-        <div className="bg-emerald-50 border border-emerald-300 rounded-xl p-5 flex items-start gap-3">
-          <Zap size={20} className="text-emerald-600 mt-0.5 shrink-0" fill="currentColor" />
+        <div className="bg-blue-50 border border-blue-300 rounded-xl p-5 flex items-start gap-3">
+          <Zap size={20} className="text-blue-600 mt-0.5 shrink-0" fill="currentColor" />
           <div>
-            <p className="font-semibold text-emerald-800">Welcome to BESSjobs.com! 🎉</p>
-            <p className="text-sm text-emerald-700 mt-0.5">
+            <p className="font-semibold text-blue-800">Welcome to evjobs.ai! 🎉</p>
+            <p className="text-sm text-blue-700 mt-0.5">
               Your account is live. Post your first job — it&apos;s free during our launch period.
             </p>
           </div>
@@ -89,7 +89,7 @@ export default async function EmployerDashboardPage({
         </div>
         <Link
           href="/dashboard/employer/post"
-          className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
+          className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
         >
           <PlusCircle size={16} />
           Post a Job
@@ -115,7 +115,7 @@ export default async function EmployerDashboardPage({
           <h2 className="font-semibold text-slate-800">Recent Listings</h2>
           <Link
             href="/dashboard/employer/jobs"
-            className="text-sm text-emerald-700 hover:underline flex items-center gap-1"
+            className="text-sm text-blue-700 hover:underline flex items-center gap-1"
           >
             View all <ArrowRight size={13} />
           </Link>
@@ -127,7 +127,7 @@ export default async function EmployerDashboardPage({
             <p className="text-slate-500 font-medium">No jobs posted yet</p>
             <Link
               href="/dashboard/employer/post"
-              className="inline-flex items-center gap-2 bg-emerald-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors text-sm"
+              className="inline-flex items-center gap-2 bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-colors text-sm"
             >
               <PlusCircle size={15} />
               Post Your First Job — Free
@@ -144,7 +144,7 @@ export default async function EmployerDashboardPage({
                     <span
                       className={`font-medium ${
                         job.status === 'active'
-                          ? 'text-emerald-600'
+                          ? 'text-blue-600'
                           : job.status === 'expired'
                           ? 'text-red-500'
                           : 'text-slate-400'
@@ -156,7 +156,7 @@ export default async function EmployerDashboardPage({
                 </div>
                 <Link
                   href={`/dashboard/employer/jobs/${job.id}`}
-                  className="text-xs text-slate-500 hover:text-emerald-700 whitespace-nowrap"
+                  className="text-xs text-slate-500 hover:text-blue-700 whitespace-nowrap"
                 >
                   Manage →
                 </Link>
@@ -176,7 +176,7 @@ export default async function EmployerDashboardPage({
         </div>
         <Link
           href="/dashboard/employer/post"
-          className="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-4 py-2 rounded-lg text-sm whitespace-nowrap transition-colors"
+          className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-4 py-2 rounded-lg text-sm whitespace-nowrap transition-colors"
         >
           Post a Job
         </Link>

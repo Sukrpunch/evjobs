@@ -44,11 +44,11 @@ export async function RolePageContent({ page }: Props) {
           </h1>
           <p className="text-slate-300 text-lg max-w-2xl">{page.heroSubtitle}</p>
           <div className="flex flex-wrap items-center gap-4 pt-2">
-            <span className="text-emerald-400 font-semibold text-lg">
+            <span className="text-blue-400 font-semibold text-lg">
               {jobs.length > 0 ? `${jobs.length} open position${jobs.length !== 1 ? 's' : ''}` : 'Be first to post a role'}
             </span>
             <Link href="/employers/post-job"
-              className="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors">
+              className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors">
               Post a Job — Free →
             </Link>
           </div>
@@ -64,7 +64,7 @@ export async function RolePageContent({ page }: Props) {
               Open {page.heroTitle}
             </h2>
             <Link href={`/jobs?category=${page.category}`}
-              className="text-sm text-emerald-700 font-medium hover:underline flex items-center gap-1">
+              className="text-sm text-blue-700 font-medium hover:underline flex items-center gap-1">
               View all <ArrowRight size={13} />
             </Link>
           </div>
@@ -77,7 +77,7 @@ export async function RolePageContent({ page }: Props) {
                 Be the first employer to post a {page.heroTitle.replace(' Jobs', '')} role — it&apos;s free during our launch period.
               </p>
               <Link href="/employers/post-job"
-                className="inline-block bg-emerald-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors text-sm mt-2">
+                className="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 transition-colors text-sm mt-2">
                 Post This Role — Free →
               </Link>
             </div>
@@ -110,7 +110,7 @@ export async function RolePageContent({ page }: Props) {
             <ul className="space-y-2.5">
               {page.responsibilities.map((r) => (
                 <li key={r} className="flex items-start gap-2.5 text-sm text-slate-700">
-                  <CheckCircle size={15} className="text-emerald-500 mt-0.5 shrink-0" />
+                  <CheckCircle size={15} className="text-blue-500 mt-0.5 shrink-0" />
                   {r}
                 </li>
               ))}
@@ -122,7 +122,7 @@ export async function RolePageContent({ page }: Props) {
             <ul className="space-y-2.5">
               {page.skills.map((s) => (
                 <li key={s} className="flex items-start gap-2.5 text-sm text-slate-700">
-                  <CheckCircle size={15} className="text-emerald-500 mt-0.5 shrink-0" />
+                  <CheckCircle size={15} className="text-blue-500 mt-0.5 shrink-0" />
                   {s}
                 </li>
               ))}
@@ -137,7 +137,7 @@ export async function RolePageContent({ page }: Props) {
             <ul className="space-y-3">
               {page.qualifications.map((q) => (
                 <li key={q} className="flex items-start gap-3 text-sm text-slate-700">
-                  <span className="w-5 h-5 bg-emerald-100 text-emerald-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <span className="w-5 h-5 bg-blue-100 text-blue-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
                   {q}
                 </li>
               ))}
@@ -146,21 +146,21 @@ export async function RolePageContent({ page }: Props) {
         </section>
 
         {/* Salary */}
-        <section className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 space-y-3">
+        <section className="bg-blue-50 border border-blue-200 rounded-2xl p-8 space-y-3">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center shrink-0">
+            <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center shrink-0">
               <DollarSign size={20} className="text-white" />
             </div>
             <h2 className="text-xl font-bold text-slate-900">Salary Range</h2>
           </div>
-          <p className="text-3xl font-extrabold text-emerald-700">{page.salaryRange}</p>
+          <p className="text-3xl font-extrabold text-blue-700">{page.salaryRange}</p>
           <p className="text-slate-600 text-sm leading-relaxed">{page.salaryNote}</p>
         </section>
 
         {/* Career Path */}
         <section className="space-y-5">
           <div className="flex items-center gap-3">
-            <TrendingUp size={22} className="text-emerald-600" />
+            <TrendingUp size={22} className="text-blue-600" />
             <h2 className="text-2xl font-bold text-slate-900">Career Path</h2>
           </div>
           <div className="flex flex-wrap items-center gap-2">
@@ -180,15 +180,15 @@ export async function RolePageContent({ page }: Props) {
 
         {/* Related roles */}
         <section className="space-y-5">
-          <h2 className="text-2xl font-bold text-slate-900">Related BESS Roles</h2>
+          <h2 className="text-2xl font-bold text-slate-900">Related EV Roles</h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {page.relatedRoles.map((r) => (
               <Link key={r.slug} href={`/${r.slug}`}
-                className="bg-white border border-slate-200 hover:border-emerald-300 hover:shadow-sm rounded-xl px-5 py-3.5 flex items-center justify-between transition-all group">
-                <span className="font-medium text-slate-800 group-hover:text-emerald-700 transition-colors text-sm">
+                className="bg-white border border-slate-200 hover:border-blue-300 hover:shadow-sm rounded-xl px-5 py-3.5 flex items-center justify-between transition-all group">
+                <span className="font-medium text-slate-800 group-hover:text-blue-700 transition-colors text-sm">
                   {r.label}
                 </span>
-                <ArrowRight size={15} className="text-slate-300 group-hover:text-emerald-500 transition-colors" />
+                <ArrowRight size={15} className="text-slate-300 group-hover:text-blue-500 transition-colors" />
               </Link>
             ))}
           </div>
@@ -196,11 +196,11 @@ export async function RolePageContent({ page }: Props) {
 
         {/* Bottom CTA */}
         <section className="bg-slate-900 text-white rounded-2xl p-8 text-center space-y-4">
-          <h2 className="text-2xl font-bold">Ready to find your next BESS role?</h2>
+          <h2 className="text-2xl font-bold">Ready to find your next EV role?</h2>
           <p className="text-slate-400">Browse all open positions or upload your resume for our concierge placement service.</p>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
             <Link href="/jobs"
-              className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl transition-colors">
+              className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-6 py-3 rounded-xl transition-colors">
               Browse All Jobs
             </Link>
             <Link href="/candidates"

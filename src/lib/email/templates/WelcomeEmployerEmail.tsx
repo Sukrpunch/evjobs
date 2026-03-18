@@ -14,20 +14,20 @@ export function WelcomeEmployerEmail({ companyName, dashboardUrl, postJobUrl }: 
   return (
     <Html>
       <Head />
-      <Preview>Welcome to BESSjobs — your company profile is live.</Preview>
+      <Preview>Welcome to EVjobs.ai — your company profile is live.</Preview>
       <Body style={body}>
         <Container style={container}>
           {/* Header */}
           <Section style={header}>
-            <Heading style={logo}>⚡ BESSjobs</Heading>
+            <Heading style={logo}>⚡ EVjobs.ai</Heading>
           </Section>
 
           {/* Main */}
           <Section style={main}>
-            <Heading style={h1}>Welcome to BESSjobs, {companyName}!</Heading>
+            <Heading style={h1}>Welcome to EVjobs.ai, {companyName}!</Heading>
             <Text style={p}>
               Your employer account is set up and your company profile is live on the
-              BESS industry's dedicated job board.
+              EV industry's dedicated job board.
             </Text>
             <Text style={p}>
               During our free launch period (through July 4, 2026), all job postings
@@ -38,7 +38,7 @@ export function WelcomeEmployerEmail({ companyName, dashboardUrl, postJobUrl }: 
               <Text style={stepsTitle}>Here's how to get started:</Text>
               <Text style={step}><strong>1.</strong> Complete your company profile — add your logo, website, and description so candidates know who you are.</Text>
               <Text style={step}><strong>2.</strong> Post your first job — it takes about 2 minutes and goes live instantly.</Text>
-              <Text style={step}><strong>3.</strong> Browse our resume database — search BESS-qualified candidates and unlock their contact info.</Text>
+              <Text style={step}><strong>3.</strong> Browse our resume database — search EV-qualified candidates and unlock their contact info.</Text>
             </Section>
 
             <Button style={btn} href={postJobUrl}>
@@ -54,17 +54,17 @@ export function WelcomeEmployerEmail({ companyName, dashboardUrl, postJobUrl }: 
             <Hr style={hr} />
 
             <Text style={footer}>
-              BESSjobs is built specifically for the Battery Energy Storage industry —
-              founded by BESS veterans who know how hard it is to find qualified talent.
+              EVjobs.ai is built specifically for the Electric Vehicle industry —
+              founded by EV veterans who know how hard it is to find qualified talent.
               We're here to change that.
             </Text>
             <Text style={footer}>
               Questions? Reply to this email or reach us at{' '}
-              <a href="mailto:hello@bessjobs.com" style={link}>hello@bessjobs.com</a>
+              <a href="mailto:mason@evjobs.ai" style={link}>mason@evjobs.ai</a>
             </Text>
             <Text style={footer}>
-              <a href="https://bessjobs.com" style={link}>bessjobs.com</a>
-              {' '}· The BESS Industry Job Board
+              <a href="https://evjobs.ai" style={link}>evjobs.ai</a>
+              {' '}· The EV Industry Job Board
             </Text>
           </Section>
         </Container>
@@ -87,7 +87,7 @@ const header: React.CSSProperties = {
   marginBottom: '32px',
 };
 const logo: React.CSSProperties = {
-  color: '#059669',
+  color: '#2563eb',
   fontSize: '24px',
   fontWeight: '800',
   margin: '0',
@@ -133,7 +133,7 @@ const step: React.CSSProperties = {
   margin: '0 0 8px',
 };
 const btn: React.CSSProperties = {
-  backgroundColor: '#059669',
+  backgroundColor: '#2563eb',
   color: '#ffffff',
   borderRadius: '8px',
   padding: '14px 28px',
@@ -154,6 +154,6 @@ const footer: React.CSSProperties = {
   margin: '0 0 8px',
 };
 const link: React.CSSProperties = {
-  color: '#059669',
+  color: '#2563eb',
   textDecoration: 'underline',
 };

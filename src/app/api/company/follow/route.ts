@@ -64,9 +64,9 @@ export async function POST(req: NextRequest) {
         const claimUrl = `${process.env.NEXT_PUBLIC_APP_URL}/register?type=employer&claim=${slug}`;
 
         await resend.emails.send({
-          from: 'Mason at BESSjobs <mason@bessjobs.com>',
+          from: 'Mason at EVjobs.ai <mason@evjobs.ai>',
           to: contact.alertEmail,
-          subject: `A BESS professional wants to work at ${profile.name}`,
+          subject: `A EV professional wants to work at ${profile.name}`,
           react: CandidateFollowAlertEmail({
             companyName: profile.name,
             companySlug: slug,

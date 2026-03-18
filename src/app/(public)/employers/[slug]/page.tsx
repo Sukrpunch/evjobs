@@ -118,8 +118,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const result = await getEmployerWithJobs(slug);
   const name = result?.employer.company_name ?? profile?.name ?? 'Employer';
   return {
-    title: `${name} BESS Jobs — BESSjobs.com`,
-    description: `View open Battery Energy Storage jobs at ${name}. ${profile?.description?.slice(0, 100) ?? ''}`,
+    title: `${name} EV Jobs — evjobs.ai`,
+    description: `View open electric vehicle jobs at ${name}. ${profile?.description?.slice(0, 100) ?? ''}`,
   };
 }
 
@@ -160,19 +160,19 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
 
       {/* Unclaimed banner */}
       {!isClaimed && profile && (
-        <div className="bg-emerald-600 text-white py-3 px-4">
+        <div className="bg-blue-600 text-white py-3 px-4">
           <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div className="space-y-0.5">
               <p className="font-semibold text-sm">
                 🏢 Is this your company? Claim your free profile.
               </p>
-              <p className="text-emerald-100 text-xs">
-                Get <strong>3 free job postings</strong>, a branded employer page, and access to the BESS talent pool. No credit card required.
+              <p className="text-blue-100 text-xs">
+                Get <strong>3 free job postings</strong>, a branded employer page, and access to the EV talent pool. No credit card required.
               </p>
             </div>
             <Link
               href={`/register?type=employer&claim=${slug}`}
-              className="shrink-0 bg-white text-emerald-700 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-emerald-50 transition-colors whitespace-nowrap"
+              className="shrink-0 bg-white text-blue-700 font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-blue-50 transition-colors whitespace-nowrap"
             >
               Claim Your Profile →
             </Link>
@@ -193,7 +193,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
               // eslint-disable-next-line @next/next/no-img-element
               <img src={displayLogo} alt={displayName} className="w-16 h-16 rounded-xl object-contain border border-slate-200 shrink-0" />
             ) : (
-              <div className="w-16 h-16 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl font-bold text-emerald-600 shrink-0">
+              <div className="w-16 h-16 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-2xl font-bold text-blue-600 shrink-0">
                 {displayName[0]}
               </div>
             )}
@@ -202,7 +202,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
               <div className="flex items-center gap-2 flex-wrap">
                 <h1 className="text-2xl font-bold text-slate-900">{displayName}</h1>
                 {isClaimed && (
-                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-blue-700 bg-blue-50 border border-blue-200 px-2 py-0.5 rounded-full">
                     <BadgeCheck size={12} /> Verified
                   </span>
                 )}
@@ -219,7 +219,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
                 )}
                 {displayWebsite && (
                   <a href={displayWebsite} target="_blank" rel="noopener noreferrer"
-                    className="flex items-center gap-1.5 text-emerald-700 hover:underline">
+                    className="flex items-center gap-1.5 text-blue-700 hover:underline">
                     <Globe size={14} /> {displayWebsite.replace(/^https?:\/\//, '')}
                   </a>
                 )}
@@ -255,7 +255,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
                   </span>
                 )}
                 {profile.sectors.map((s) => (
-                  <span key={s} className="bg-emerald-50 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full border border-emerald-100">
+                  <span key={s} className="bg-blue-50 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full border border-blue-100">
                     {SECTOR_LABELS[s] ?? s}
                   </span>
                 ))}
@@ -288,14 +288,14 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
             <div className="bg-white border border-slate-200 rounded-xl p-10 text-center space-y-3">
               {!isClaimed ? (
                 <>
-                  <Zap size={32} className="text-emerald-400 mx-auto" />
+                  <Zap size={32} className="text-blue-400 mx-auto" />
                   <p className="text-slate-700 font-semibold">No listings yet — this profile hasn&apos;t been claimed.</p>
                   <p className="text-sm text-slate-400 max-w-sm mx-auto">
                     Are you from {displayName}? Claim this page and post your first 3 jobs for free.
                   </p>
                   <Link
                     href={`/register?type=employer&claim=${slug}`}
-                    className="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors mt-2"
+                    className="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold text-sm px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-colors mt-2"
                   >
                     Claim & Post Jobs <ChevronRight size={14} />
                   </Link>
@@ -304,8 +304,8 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
                 <>
                   <p className="text-slate-500 font-medium">No open positions right now.</p>
                   <p className="text-sm text-slate-400">Check back soon, or set a job alert.</p>
-                  <Link href="/jobs" className="inline-block text-sm text-emerald-700 font-medium hover:underline mt-1">
-                    Browse all BESS jobs →
+                  <Link href="/jobs" className="inline-block text-sm text-blue-700 font-medium hover:underline mt-1">
+                    Browse all EV jobs →
                   </Link>
                 </>
               )}
@@ -319,7 +319,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
 
         {/* Claim perks (unclaimed only) */}
         {!isClaimed && profile && (
-          <div className="bg-white border border-emerald-200 rounded-2xl p-7">
+          <div className="bg-white border border-blue-200 rounded-2xl p-7">
             <h3 className="text-lg font-bold text-slate-900 mb-4">
               What you get when you claim this page
             </h3>
@@ -327,7 +327,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
               {[
                 { icon: '🎁', title: '3 Free Job Postings', desc: 'Yours to keep — even after our free launch period ends.' },
                 { icon: '📊', title: 'Employer Dashboard', desc: 'Post, manage, and track all listings in one place.' },
-                { icon: '🔍', title: 'BESS Talent Pool', desc: 'Reach candidates who are specifically looking for BESS roles.' },
+                { icon: '🔍', title: 'EV Talent Pool', desc: 'Reach candidates who are specifically looking for EV roles.' },
               ].map((perk) => (
                 <div key={perk.title} className="flex gap-3">
                   <span className="text-2xl shrink-0">{perk.icon}</span>
@@ -340,7 +340,7 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
             </div>
             <Link
               href={`/register?type=employer&claim=${slug}`}
-              className="inline-flex items-center gap-2 bg-emerald-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-emerald-700 transition-colors"
+              className="inline-flex items-center gap-2 bg-blue-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-700 transition-colors"
             >
               <CheckCircle size={16} />
               Claim Your Free Profile
@@ -353,9 +353,9 @@ export default async function EmployerProfilePage({ params }: { params: Promise<
           <div className="space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-xl font-bold text-slate-900">
-                Similar BESS Jobs You Might Like
+                Similar EV Jobs You Might Like
               </h2>
-              <Link href="/jobs" className="text-sm text-emerald-700 font-medium hover:underline">
+              <Link href="/jobs" className="text-sm text-blue-700 font-medium hover:underline">
                 View all jobs →
               </Link>
             </div>

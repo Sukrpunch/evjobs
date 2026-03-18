@@ -6,9 +6,9 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'BESS Recruiting Services — Expert Battery Storage Talent Acquisition',
+  title: 'EV Recruiting Services — Expert Battery Storage Talent Acquisition',
   description:
-    'BESSjobs.com offers expert BESS recruiting services. Contingency, retained, and embedded recruiting for battery energy storage companies. 22% contingency. 90-day guarantee.',
+    'evjobs.ai offers expert EV recruiting services. Contingency, retained, and embedded recruiting for electric vehicle companies. 22% contingency. 90-day guarantee.',
 };
 
 const TIERS = [
@@ -18,10 +18,10 @@ const TIERS = [
     price: '22% of base salary',
     sub: 'Only pay when we place',
     description:
-      "The lowest-risk way to access our BESS talent network. We source, screen, and present qualified candidates — you only pay our fee when you make a hire.",
+      "The lowest-risk way to access our EV talent network. We source, screen, and present qualified candidates — you only pay our fee when you make a hire.",
     features: [
-      'Dedicated BESS recruiter on your role',
-      'Active sourcing from our BESS candidate network',
+      'Dedicated EV recruiter on your role',
+      'Active sourcing from our EV candidate network',
       'Thorough candidate screening and skills assessment',
       'Coordinated interview process management',
       '90-day replacement guarantee',
@@ -57,13 +57,13 @@ const TIERS = [
     price: 'From $7,500 / month',
     sub: '$7,500 for 1 role · $13,000 for 3 roles',
     description:
-      "For companies with ongoing BESS hiring needs. We become your outsourced BESS recruiting team — continuously building your pipeline, managing searches, and delivering candidates.",
+      "For companies with ongoing EV hiring needs. We become your outsourced EV recruiting team — continuously building your pipeline, managing searches, and delivering candidates.",
     features: [
-      'Dedicated BESS recruiter embedded with your team',
+      'Dedicated EV recruiter embedded with your team',
       'Multiple simultaneous role searches',
       'Continuous pipeline building and talent mapping',
       'Monthly talent market reports',
-      'Priority access to our BESS candidate database',
+      'Priority access to our EV candidate database',
       'Quarterly hiring strategy review',
       'Reduced per-placement rate for volume hires',
     ],
@@ -82,7 +82,7 @@ const PROCESS = [
   {
     step: '02',
     title: 'Active Sourcing',
-    desc: "We reach into our BESS professional network — LinkedIn, our candidate database, referrals, and industry contacts — to identify qualified candidates who aren't on job boards.",
+    desc: "We reach into our EV professional network — LinkedIn, our candidate database, referrals, and industry contacts — to identify qualified candidates who aren't on job boards.",
   },
   {
     step: '03',
@@ -108,42 +108,42 @@ const PROCESS = [
 
 const WHY_BESSJOBS = [
   {
-    icon: <Zap size={22} className="text-emerald-600" />,
+    icon: <Zap size={22} className="text-blue-600" />,
     title: 'We Only Do BESS',
     desc: "We don't recruit for solar, wind, or general energy. Just BESS. That means deeper candidate relationships, faster searches, and hires who actually know the space.",
   },
   {
-    icon: <Users size={22} className="text-emerald-600" />,
-    title: 'Existing BESS Network',
+    icon: <Users size={22} className="text-blue-600" />,
+    title: 'Existing EV Network',
     desc: "Our candidates aren't just job board applicants — they're professionals in our network: commissioning engineers, project developers, systems engineers, and executives across every major market.",
   },
   {
-    icon: <Search size={22} className="text-emerald-600" />,
+    icon: <Search size={22} className="text-blue-600" />,
     title: 'Technical Fluency',
     desc: 'We speak your language — BMS, PCS, ERCOT interconnection, NFPA 855, LFP chemistry. We screen for the right things because we understand what you actually need.',
   },
   {
-    icon: <Shield size={22} className="text-emerald-600" />,
+    icon: <Shield size={22} className="text-blue-600" />,
     title: '90-Day Guarantee',
     desc: "Every contingency and retained placement comes with a 90-day guarantee. If the hire doesn't work out, we recruit again at no charge.",
   },
   {
-    icon: <Clock size={22} className="text-emerald-600" />,
+    icon: <Clock size={22} className="text-blue-600" />,
     title: 'Fast Time-to-Hire',
-    desc: "Our focused market presence means we can present qualified BESS candidates faster than generalist firms who have to start from scratch.",
+    desc: "Our focused market presence means we can present qualified EV candidates faster than generalist firms who have to start from scratch.",
   },
   {
-    icon: <Star size={22} className="text-emerald-600" />,
+    icon: <Star size={22} className="text-blue-600" />,
     title: 'Senior + Niche Roles',
     desc: "We specialize in the hard-to-fill roles: senior PMs, commissioning managers, systems engineers, and ERCOT/CAISO market specialists. The roles generalists struggle with.",
   },
 ];
 
 const ROLES_WE_FILL = [
-  'BESS Project Manager', 'BESS Systems Engineer', 'Commissioning Manager',
-  'Commissioning Engineer', 'BESS Project Developer', 'Controls / SCADA Engineer',
+  'EV Project Manager', 'EV Systems Engineer', 'Commissioning Manager',
+  'Commissioning Engineer', 'EV Project Developer', 'Controls / SCADA Engineer',
   'O&M Manager', 'Field Technician / Service Tech', 'Director of Development',
-  'VP of Operations', 'BESS Sales Executive', 'Finance / Investment Analyst',
+  'VP of Operations', 'EV Sales Executive', 'Finance / Investment Analyst',
   'Policy & Regulatory Affairs', 'Director of Engineering', 'Site Manager',
 ];
 
@@ -154,12 +154,12 @@ export default function RecruitingPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center space-y-6">
-          <div className="inline-flex items-center gap-2 bg-emerald-900/50 border border-emerald-700 text-emerald-300 text-sm font-medium px-4 py-1.5 rounded-full">
-            <Zap size={14} fill="currentColor" /> Expert BESS Recruiting
+          <div className="inline-flex items-center gap-2 bg-blue-900/50 border border-blue-700 text-blue-300 text-sm font-medium px-4 py-1.5 rounded-full">
+            <Zap size={14} fill="currentColor" /> Expert EV Recruiting
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight tracking-tight">
-            Find the BESS Talent<br />
-            <span className="text-emerald-400">You Can&apos;t Find Anywhere Else.</span>
+            Find the EV Talent<br />
+            <span className="text-blue-400">You Can&apos;t Find Anywhere Else.</span>
           </h1>
           <p className="text-slate-300 text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed">
             We&apos;re not a generalist staffing firm. We recruit exclusively for the battery energy
@@ -168,7 +168,7 @@ export default function RecruitingPage() {
           <div className="flex flex-wrap justify-center gap-4 pt-2">
             <a
               href="#contact"
-              className="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg"
+              className="bg-blue-600 hover:bg-blue-500 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg"
             >
               Start a Search →
             </a>
@@ -185,19 +185,19 @@ export default function RecruitingPage() {
         </div>
       </section>
 
-      {/* Why BESSjobs Recruiting */}
+      {/* Why EVjobs.ai Recruiting */}
       <section className="py-16 px-4 bg-slate-50">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-slate-900">Why BESSjobs Recruiting?</h2>
+            <h2 className="text-3xl font-bold text-slate-900">Why EVjobs.ai Recruiting?</h2>
             <p className="text-slate-500 mt-2 max-w-xl mx-auto">
-              The BESS talent market is thin and specialized. You need a recruiter who lives in it.
+              The EV talent market is thin and specialized. You need a recruiter who lives in it.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {WHY_BESSJOBS.map((item) => (
               <div key={item.title} className="bg-white border border-slate-200 rounded-xl p-6 space-y-3">
-                <div className="w-10 h-10 bg-emerald-50 border border-emerald-100 rounded-lg flex items-center justify-center">
+                <div className="w-10 h-10 bg-blue-50 border border-blue-100 rounded-lg flex items-center justify-center">
                   {item.icon}
                 </div>
                 <h3 className="font-bold text-slate-900">{item.title}</h3>
@@ -221,17 +221,17 @@ export default function RecruitingPage() {
                 key={tier.name}
                 className={`rounded-2xl border p-7 space-y-5 relative ${
                   tier.highlight
-                    ? 'border-emerald-400 ring-2 ring-emerald-200 shadow-lg bg-white'
+                    ? 'border-blue-400 ring-2 ring-blue-200 shadow-lg bg-white'
                     : 'border-slate-200 bg-white'
                 }`}
               >
                 {tier.badge && (
-                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-emerald-600 text-white text-xs font-bold px-4 py-1 rounded-full whitespace-nowrap">
+                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-4 py-1 rounded-full whitespace-nowrap">
                     {tier.badge}
                   </div>
                 )}
                 <div className="space-y-1">
-                  <div className="text-xs font-bold text-emerald-600 uppercase tracking-widest">{tier.model}</div>
+                  <div className="text-xs font-bold text-blue-600 uppercase tracking-widest">{tier.model}</div>
                   <h3 className="text-xl font-bold text-slate-900">{tier.name}</h3>
                   <p className="text-2xl font-extrabold text-slate-900">{tier.price}</p>
                   <p className="text-xs text-slate-400">{tier.sub}</p>
@@ -240,7 +240,7 @@ export default function RecruitingPage() {
                 <ul className="space-y-2.5">
                   {tier.features.map((f) => (
                     <li key={f} className="flex items-start gap-2.5 text-sm text-slate-600">
-                      <CheckCircle size={15} className="text-emerald-500 mt-0.5 shrink-0" />
+                      <CheckCircle size={15} className="text-blue-500 mt-0.5 shrink-0" />
                       {f}
                     </li>
                   ))}
@@ -249,8 +249,8 @@ export default function RecruitingPage() {
                   href="#contact"
                   className={`block w-full text-center font-semibold py-3 rounded-xl transition-colors ${
                     tier.highlight
-                      ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                      : 'border-2 border-emerald-600 text-emerald-700 hover:bg-emerald-50'
+                      ? 'bg-blue-600 hover:bg-blue-700 text-white'
+                      : 'border-2 border-blue-600 text-blue-700 hover:bg-blue-50'
                   }`}
                 >
                   {tier.cta}
@@ -265,7 +265,7 @@ export default function RecruitingPage() {
       <section className="py-14 px-4 bg-slate-50">
         <div className="max-w-4xl mx-auto text-center space-y-6">
           <h2 className="text-2xl font-bold text-slate-900">Roles We Fill</h2>
-          <p className="text-slate-500">Every discipline in the BESS industry. Senior to entry level.</p>
+          <p className="text-slate-500">Every discipline in the EV industry. Senior to entry level.</p>
           <div className="flex flex-wrap justify-center gap-2">
             {ROLES_WE_FILL.map((role) => (
               <span
@@ -288,7 +288,7 @@ export default function RecruitingPage() {
           <div className="space-y-6">
             {PROCESS.map((step, i) => (
               <div key={step.step} className="flex gap-5 items-start">
-                <div className="w-12 h-12 bg-emerald-600 text-white rounded-xl flex items-center justify-center text-lg font-extrabold shrink-0">
+                <div className="w-12 h-12 bg-blue-600 text-white rounded-xl flex items-center justify-center text-lg font-extrabold shrink-0">
                   {step.step}
                 </div>
                 <div className="space-y-1 pt-1.5">
@@ -302,12 +302,12 @@ export default function RecruitingPage() {
       </section>
 
       {/* For candidates */}
-      <section className="py-14 px-4 bg-emerald-50 border-y border-emerald-200">
+      <section className="py-14 px-4 bg-blue-50 border-y border-blue-200">
         <div className="max-w-3xl mx-auto flex flex-col sm:flex-row items-center gap-8">
           <div className="flex-1 space-y-3">
-            <h2 className="text-2xl font-bold text-slate-900">Are You a BESS Professional?</h2>
+            <h2 className="text-2xl font-bold text-slate-900">Are You a EV Professional?</h2>
             <p className="text-slate-600 text-sm leading-relaxed">
-              We place BESS candidates in roles that match their skills, experience, and goals —
+              We place EV candidates in roles that match their skills, experience, and goals —
               and we never share your contact info without your permission.
               Submit your resume and let us go to work for you.
             </p>
@@ -319,7 +319,7 @@ export default function RecruitingPage() {
                 'Salary negotiation support',
               ].map((b) => (
                 <li key={b} className="flex items-center gap-2 text-sm text-slate-700">
-                  <CheckCircle size={14} className="text-emerald-600 shrink-0" /> {b}
+                  <CheckCircle size={14} className="text-blue-600 shrink-0" /> {b}
                 </li>
               ))}
             </ul>
@@ -327,7 +327,7 @@ export default function RecruitingPage() {
           <div className="shrink-0">
             <Link
               href="/candidates"
-              className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-4 rounded-xl transition-colors"
+              className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold px-7 py-4 rounded-xl transition-colors"
             >
               Submit My Resume <ArrowRight size={17} />
             </Link>
@@ -346,7 +346,7 @@ export default function RecruitingPage() {
           </div>
           <form
             className="bg-slate-50 border border-slate-200 rounded-2xl p-7 space-y-5"
-            action="mailto:recruiting@bessjobs.com"
+            action="mailto:recruiting@evjobs.ai"
             method="get"
           >
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -354,7 +354,7 @@ export default function RecruitingPage() {
                 <label className="text-sm font-medium text-slate-700">Your Name *</label>
                 <input
                   type="text" name="name" required
-                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
                   placeholder="Jane Smith"
                 />
               </div>
@@ -362,7 +362,7 @@ export default function RecruitingPage() {
                 <label className="text-sm font-medium text-slate-700">Company *</label>
                 <input
                   type="text" name="company" required
-                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+                  className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
                   placeholder="Acme Energy Storage"
                 />
               </div>
@@ -371,7 +371,7 @@ export default function RecruitingPage() {
               <label className="text-sm font-medium text-slate-700">Work Email *</label>
               <input
                 type="email" name="email" required
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
                 placeholder="you@company.com"
               />
             </div>
@@ -379,15 +379,15 @@ export default function RecruitingPage() {
               <label className="text-sm font-medium text-slate-700">Role You Need to Fill *</label>
               <input
                 type="text" name="role" required
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
-                placeholder="e.g. BESS Commissioning Manager"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
+                placeholder="e.g. EV Commissioning Manager"
               />
             </div>
             <div className="space-y-1.5">
               <label className="text-sm font-medium text-slate-700">Recruiting Model</label>
               <select
                 name="model"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
               >
                 <option value="">Not sure yet — let&apos;s talk</option>
                 <option value="contingency">On Demand — Contingency (22%)</option>
@@ -400,20 +400,20 @@ export default function RecruitingPage() {
               <textarea
                 rows={4}
                 name="body"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white resize-none"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white resize-none"
                 placeholder="Location, experience required, salary range, timeline, any context that helps..."
               />
             </div>
             <button
               type="submit"
-              className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition-colors"
+              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 rounded-xl transition-colors"
             >
               Submit Inquiry →
             </button>
             <p className="text-xs text-slate-400 text-center">
               Or email us directly at{' '}
-              <a href="mailto:recruiting@bessjobs.com" className="text-emerald-700 hover:underline">
-                recruiting@bessjobs.com
+              <a href="mailto:recruiting@evjobs.ai" className="text-blue-700 hover:underline">
+                recruiting@evjobs.ai
               </a>
             </p>
           </form>

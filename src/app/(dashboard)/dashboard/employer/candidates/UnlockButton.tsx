@@ -29,7 +29,7 @@ export function UnlockButton({ candidateId, employerId }: Props) {
       <button
         onClick={handleUnlock}
         disabled={loading}
-        className="flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
+        className="flex items-center gap-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {loading ? <Loader2 size={12} className="animate-spin" /> : <Unlock size={12} />}
         {loading ? 'Unlocking...' : 'Unlock Profile'}

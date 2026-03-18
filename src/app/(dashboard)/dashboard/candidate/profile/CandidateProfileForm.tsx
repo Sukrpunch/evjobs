@@ -32,7 +32,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
       <input type="hidden" name="resume_url" value={resumeUrl} />
 
       {saved && (
-        <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 rounded-xl px-4 py-3 text-sm font-medium">
+        <div className="flex items-center gap-2 bg-blue-50 border border-blue-200 text-blue-800 rounded-xl px-4 py-3 text-sm font-medium">
           <CheckCircle2 size={16} />
           Profile saved successfully.
         </div>
@@ -49,7 +49,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
               name="full_name"
               required
               defaultValue={candidate?.full_name ?? ''}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="Jane Smith"
             />
           </div>
@@ -58,7 +58,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             <input
               name="location"
               defaultValue={candidate?.location ?? ''}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="Austin, TX"
             />
           </div>
@@ -70,7 +70,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
               min={0}
               max={50}
               defaultValue={candidate?.experience_years ?? ''}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="5"
             />
           </div>
@@ -80,7 +80,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
               name="linkedin_url"
               type="text"
               defaultValue={candidate?.linkedin_url ?? ''}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="https://linkedin.com/in/yourprofile"
             />
           </div>
@@ -92,8 +92,8 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             name="bio"
             rows={4}
             defaultValue={candidate?.bio ?? ''}
-            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 resize-none"
-            placeholder="Brief overview of your background, BESS specialties, and what you're looking for..."
+            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"
+            placeholder="Brief overview of your background, EV specialties, and what you're looking for..."
           />
         </div>
       </div>
@@ -102,12 +102,12 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
       <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
         <h2 className="font-semibold text-slate-900">Skills</h2>
         <div className="space-y-1.5">
-          <label className="block text-sm font-medium text-slate-700">BESS Skills</label>
+          <label className="block text-sm font-medium text-slate-700">EV Skills</label>
           <input
             name="skills"
             defaultValue={candidate?.skills?.join(', ') ?? ''}
-            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
-            placeholder="BESS commissioning, BMS, SCADA, PCS, thermal management, NEC 706..."
+            className="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+            placeholder="EV commissioning, BMS, SCADA, PCS, thermal management, NEC 706..."
           />
           <p className="text-xs text-slate-400">Separate with commas</p>
         </div>
@@ -148,7 +148,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             <select
               name="open_to_contact"
               defaultValue={candidate?.open_to_contact !== false ? 'true' : 'false'}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               <option value="true">Yes — employers can contact me</option>
               <option value="false">No — not currently looking</option>
@@ -159,7 +159,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
             <select
               name="profile_visible"
               defaultValue={candidate?.profile_visible !== false ? 'true' : 'false'}
-              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               <option value="true">Visible — show in employer search</option>
               <option value="false">Hidden — private profile</option>
@@ -175,7 +175,7 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
       <div className="flex justify-end">
         <button
           type="submit"
-          className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm"
+          className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors text-sm"
         >
           Save Profile
         </button>

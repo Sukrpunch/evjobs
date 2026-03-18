@@ -10,7 +10,7 @@ interface Props {
  * https://developers.google.com/search/docs/appearance/structured-data/job-posting
  */
 export function JobStructuredData({ job }: Props) {
-  const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com';
+  const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://evjobs.ai';
 
   const employmentTypeMap: Record<string, string> = {
     'full-time': 'FULL_TIME',

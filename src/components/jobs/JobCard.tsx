@@ -61,12 +61,12 @@ export function JobCard({ job }: JobCardProps) {
   return (
     <Link
       href={`/jobs/${job.slug}`}
-      className={`group block bg-white border rounded-xl p-5 hover:shadow-md hover:border-emerald-300 transition-all ${
-        job.is_featured ? 'border-emerald-400 ring-1 ring-emerald-200' : 'border-slate-200'
+      className={`group block bg-white border rounded-xl p-5 hover:shadow-md hover:border-blue-300 transition-all ${
+        job.is_featured ? 'border-blue-400 ring-1 ring-blue-200' : 'border-slate-200'
       }`}
     >
       {job.is_featured && (
-        <div className="flex items-center gap-1 text-xs font-semibold text-emerald-700 mb-3">
+        <div className="flex items-center gap-1 text-xs font-semibold text-blue-700 mb-3">
           <Star size={12} fill="currentColor" />
           Featured
         </div>
@@ -81,7 +81,7 @@ export function JobCard({ job }: JobCardProps) {
             </div>
             <div className="min-w-0">
               <p className="text-xs text-slate-500 truncate">{job.employer?.company_name}</p>
-              <h3 className="font-semibold text-slate-900 text-base leading-tight group-hover:text-emerald-700 transition-colors truncate">
+              <h3 className="font-semibold text-slate-900 text-base leading-tight group-hover:text-blue-700 transition-colors truncate">
                 {job.title}
               </h3>
             </div>
@@ -89,7 +89,7 @@ export function JobCard({ job }: JobCardProps) {
 
           {/* Tags row */}
           <div className="flex flex-wrap gap-2 mt-3">
-            <span className="text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+            <span className="text-xs font-medium bg-blue-50 text-blue-700 border border-blue-200 px-2.5 py-0.5 rounded-full">
               {CATEGORY_LABELS[job.category] ?? job.category}
             </span>
             <span className="text-xs font-medium bg-slate-100 text-slate-600 border border-slate-200 px-2.5 py-0.5 rounded-full">

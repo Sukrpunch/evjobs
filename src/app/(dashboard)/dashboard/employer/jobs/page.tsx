@@ -40,7 +40,7 @@ export default async function ManageJobsPage() {
         <h1 className="text-2xl font-bold text-slate-900">My Job Listings</h1>
         <Link
           href="/dashboard/employer/post"
-          className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm transition-colors"
+          className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm transition-colors"
         >
           <PlusCircle size={16} /> Post a Job
         </Link>
@@ -62,7 +62,7 @@ export default async function ManageJobsPage() {
           <p className="text-slate-500 font-medium">No listings yet</p>
           <Link
             href="/dashboard/employer/post"
-            className="inline-flex items-center gap-2 bg-emerald-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors text-sm"
+            className="inline-flex items-center gap-2 bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-colors text-sm"
           >
             <PlusCircle size={15} /> Post Your First Job — Free
           </Link>
@@ -102,7 +102,7 @@ export default async function ManageJobsPage() {
                     <td className="px-4 py-3.5">
                       <span className={`inline-block text-xs font-semibold px-2.5 py-1 rounded-full capitalize ${
                         job.status === 'active'
-                          ? 'bg-emerald-100 text-emerald-700'
+                          ? 'bg-blue-100 text-blue-700'
                           : job.status === 'expired'
                           ? 'bg-red-50 text-red-600'
                           : job.status === 'filled'
@@ -117,7 +117,7 @@ export default async function ManageJobsPage() {
                         <Link
                           href={`/jobs/${job.slug}`}
                           target="_blank"
-                          className="text-slate-400 hover:text-emerald-700 transition-colors"
+                          className="text-slate-400 hover:text-blue-700 transition-colors"
                           title="View live"
                         >
                           <Eye size={15} />

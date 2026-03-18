@@ -8,7 +8,7 @@ import {
 import type { Metadata } from 'next';
 import { AnalyticsCharts } from './AnalyticsCharts';
 
-export const metadata: Metadata = { title: 'Analytics — BESSjobs Employer' };
+export const metadata: Metadata = { title: 'Analytics — EVjobs.ai Employer' };
 
 // ── Helpers ────────────────────────────────────────────────────
 
@@ -188,8 +188,8 @@ export default async function EmployerAnalyticsPage() {
       subvalue: 'Hiring actively',
       trend: { dir: 'flat' as const, pct: 0 },
       icon: Briefcase,
-      color: 'text-emerald-600',
-      bg: 'bg-emerald-50',
+      color: 'text-blue-600',
+      bg: 'bg-blue-50',
     },
     {
       label: 'Applications',
@@ -218,7 +218,7 @@ export default async function EmployerAnalyticsPage() {
         </div>
         <Link
           href="/dashboard/employer/post"
-          className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
+          className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2.5 rounded-xl transition-colors text-sm"
         >
           <PlusCircle size={16} />
           Post a Job
@@ -234,7 +234,7 @@ export default async function EmployerAnalyticsPage() {
                 <kpi.icon size={17} className={kpi.color} />
               </div>
               {kpi.trend.dir === 'up' && (
-                <span className="flex items-center gap-0.5 text-xs font-semibold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full">
+                <span className="flex items-center gap-0.5 text-xs font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">
                   <ArrowUpRight size={12} /> {kpi.trend.pct}%
                 </span>
               )}
@@ -263,7 +263,7 @@ export default async function EmployerAnalyticsPage() {
         <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
           <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
             <h2 className="font-semibold text-slate-800">Active Listing Health</h2>
-            <Link href="/dashboard/employer/jobs" className="text-sm text-emerald-700 hover:underline">
+            <Link href="/dashboard/employer/jobs" className="text-sm text-blue-700 hover:underline">
               Manage all →
             </Link>
           </div>
@@ -288,7 +288,7 @@ export default async function EmployerAnalyticsPage() {
                     </div>
                     <Link
                       href={`/dashboard/employer/jobs/${job.id}`}
-                      className="text-xs text-emerald-700 hover:underline whitespace-nowrap"
+                      className="text-xs text-blue-700 hover:underline whitespace-nowrap"
                     >
                       Manage →
                     </Link>
@@ -312,7 +312,7 @@ export default async function EmployerAnalyticsPage() {
       {/* Quick actions */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         {[
-          { label: 'Post a New Job', desc: 'Keep your pipeline fresh', href: '/dashboard/employer/post', cta: 'Post Now', color: 'bg-emerald-600' },
+          { label: 'Post a New Job', desc: 'Keep your pipeline fresh', href: '/dashboard/employer/post', cta: 'Post Now', color: 'bg-blue-600' },
           { label: 'Complete Your Profile', desc: `You're at ${strengthScore}% — boost visibility`, href: '/dashboard/employer/settings', cta: 'Update Profile', color: 'bg-slate-800' },
           { label: 'View Applicants', desc: 'Review your candidate pipeline', href: '/dashboard/employer/applicants', cta: 'View Pipeline', color: 'bg-blue-600' },
         ].map((action) => (

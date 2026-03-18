@@ -24,7 +24,7 @@ export default function SavedJobsPage() {
         </div>
         <Link
           href="/jobs"
-          className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors"
+          className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors"
         >
           <Briefcase size={15} />
           Browse Jobs

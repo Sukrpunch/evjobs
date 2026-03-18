@@ -2,13 +2,13 @@ import type { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'BESSjobs.com',
-    short_name: 'BESSjobs',
-    description: 'The BESS industry job board — Battery Energy Storage careers.',
+    name: 'evjobs.ai',
+    short_name: 'EVjobs.ai',
+    description: 'The EV industry job board — electric vehicle careers.',
     start_url: '/',
     display: 'standalone',
     background_color: '#f8fafc',
-    theme_color: '#059669',
+    theme_color: '#2563eb',
     orientation: 'portrait',
     icons: [
       {

@@ -54,7 +54,7 @@ export default async function JobManagePage({
         </Link>
         <h1 className="text-2xl font-bold text-slate-900 truncate">{job.title}</h1>
         <span className={`ml-auto text-xs font-semibold px-2.5 py-1 rounded-full capitalize ${
-          job.status === 'active' ? 'bg-emerald-100 text-emerald-700' :
+          job.status === 'active' ? 'bg-blue-100 text-blue-700' :
           job.status === 'expired' ? 'bg-red-50 text-red-600' :
           job.status === 'filled' ? 'bg-blue-50 text-blue-600' :
           'bg-slate-100 text-slate-500'
@@ -63,7 +63,7 @@ export default async function JobManagePage({
 
       {/* Success banners */}
       {sp.posted && (
-        <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm px-4 py-3 rounded-xl">
+        <div className="flex items-center gap-2 bg-blue-50 border border-blue-200 text-blue-800 text-sm px-4 py-3 rounded-xl">
           <CheckCircle size={16} /> Your job is live! Candidates can find it now.
         </div>
       )}
@@ -135,7 +135,7 @@ export default async function JobManagePage({
 
         {(job.status === 'expired' || job.status === 'filled') && (
           <form action={handleRenew}>
-            <button type="submit" className="flex items-center gap-2 text-emerald-700 border border-emerald-200 bg-emerald-50 hover:bg-emerald-100 font-medium px-4 py-2.5 rounded-xl text-sm transition-colors">
+            <button type="submit" className="flex items-center gap-2 text-blue-700 border border-blue-200 bg-blue-50 hover:bg-blue-100 font-medium px-4 py-2.5 rounded-xl text-sm transition-colors">
               <RefreshCw size={15} /> Renew Listing (30 more days)
             </button>
           </form>

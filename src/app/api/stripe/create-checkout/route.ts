@@ -58,7 +58,7 @@ export async function POST(req: NextRequest) {
     .eq('user_id', user.id)
     .single();
 
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://bessjobs.com';
+  const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'https://evjobs.ai';
 
   const session = await stripe.checkout.sessions.create({
     mode: planConfig.priceId.startsWith('price_') ? 'subscription' : 'payment',

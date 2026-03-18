@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — Careers Page Scrape Targets
+// evjobs.ai — Careers Page Scrape Targets
 // ============================================================
 // Each entry defines a company's careers page and how to parse it.
 // ATS platforms (Greenhouse, Lever, Workday) have structured APIs —

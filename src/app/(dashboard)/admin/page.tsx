@@ -29,7 +29,7 @@ export default async function AdminOverviewPage() {
     .limit(5);
 
   const STATS = [
-    { label: 'Total Job Listings', value: totalJobs ?? 0, sub: `${activeJobs ?? 0} active`, icon: Briefcase, color: 'text-emerald-600', href: '/admin/jobs' },
+    { label: 'Total Job Listings', value: totalJobs ?? 0, sub: `${activeJobs ?? 0} active`, icon: Briefcase, color: 'text-blue-600', href: '/admin/jobs' },
     { label: 'Candidates', value: totalCandidates ?? 0, sub: 'in resume database', icon: Users, color: 'text-blue-600', href: '/admin/candidates' },
     { label: 'Employers', value: totalEmployers ?? 0, sub: 'registered companies', icon: Building2, color: 'text-purple-600', href: '/admin/employers' },
     { label: 'Alert Subscribers', value: totalAlerts ?? 0, sub: `${totalApplications ?? 0} total applications`, icon: Bell, color: 'text-orange-500', href: '/admin/alerts' },
@@ -46,7 +46,7 @@ export default async function AdminOverviewPage() {
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {STATS.map((s) => (
           <Link key={s.label} href={s.href}
-            className="bg-white border border-slate-200 rounded-xl p-5 hover:border-emerald-300 hover:shadow-sm transition-all group">
+            className="bg-white border border-slate-200 rounded-xl p-5 hover:border-blue-300 hover:shadow-sm transition-all group">
             <div className="flex items-center justify-between mb-2">
               <span className="text-xs font-medium text-slate-500">{s.label}</span>
               <s.icon size={16} className={s.color} />
@@ -61,7 +61,7 @@ export default async function AdminOverviewPage() {
       <div className="bg-white border border-slate-200 rounded-xl">
         <div className="flex items-center justify-between px-5 py-4 border-b border-slate-100">
           <h2 className="font-semibold text-slate-800">Recent Job Listings</h2>
-          <Link href="/admin/jobs" className="text-sm text-emerald-700 hover:underline flex items-center gap-1">
+          <Link href="/admin/jobs" className="text-sm text-blue-700 hover:underline flex items-center gap-1">
             View all <ArrowRight size={13} />
           </Link>
         </div>
@@ -76,7 +76,7 @@ export default async function AdminOverviewPage() {
                   <p className="text-xs text-slate-400 mt-0.5">{job.employer?.company_name} · {new Date(job.created_at).toLocaleDateString()}</p>
                 </div>
                 <span className={`text-xs font-semibold px-2.5 py-1 rounded-full capitalize ${
-                  job.status === 'active' ? 'bg-emerald-100 text-emerald-700' :
+                  job.status === 'active' ? 'bg-blue-100 text-blue-700' :
                   job.status === 'expired' ? 'bg-red-50 text-red-500' :
                   'bg-slate-100 text-slate-500'}`}>
                   {job.status}

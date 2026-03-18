@@ -44,7 +44,7 @@ export function FollowCompanyButton({ companySlug, companyName }: Props) {
 
   if (state === 'done') {
     return (
-      <div className="flex items-center gap-2 text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3">
+      <div className="flex items-center gap-2 text-sm text-blue-700 bg-blue-50 border border-blue-200 rounded-xl px-4 py-3">
         <Bell size={15} className="shrink-0" />
         <span>
           <strong>You&apos;re following {companyName}.</strong> We&apos;ll notify you when they post new roles.
@@ -67,7 +67,7 @@ export function FollowCompanyButton({ companySlug, companyName }: Props) {
           placeholder="Your name (optional)"
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         <input
           type="email"
@@ -75,14 +75,14 @@ export function FollowCompanyButton({ companySlug, companyName }: Props) {
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
-          className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         {error && <p className="text-xs text-red-600">{error}</p>}
         <div className="flex gap-2">
           <button
             type="submit"
             disabled={isLoading}
-            className="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold py-2 rounded-lg transition-colors flex items-center justify-center gap-2"
+            className="flex-1 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold py-2 rounded-lg transition-colors flex items-center justify-center gap-2"
           >
             {isLoading ? (
               <><Loader2 size={14} className="animate-spin" /> Saving...</>
@@ -99,7 +99,7 @@ export function FollowCompanyButton({ companySlug, companyName }: Props) {
           </button>
         </div>
         <p className="text-xs text-slate-400">
-          No spam. Only notified when {companyName} posts new BESS roles.
+          No spam. Only notified when {companyName} posts new EV roles.
         </p>
       </form>
     );
@@ -108,7 +108,7 @@ export function FollowCompanyButton({ companySlug, companyName }: Props) {
   return (
     <button
       onClick={() => setState('prompting')}
-      className="w-full flex items-center justify-center gap-2 border border-slate-200 hover:border-emerald-400 hover:bg-emerald-50 text-slate-600 hover:text-emerald-700 text-sm font-semibold py-2.5 rounded-xl transition-all"
+      className="w-full flex items-center justify-center gap-2 border border-slate-200 hover:border-blue-400 hover:bg-blue-50 text-slate-600 hover:text-blue-700 text-sm font-semibold py-2.5 rounded-xl transition-all"
     >
       <Bell size={15} />
       Follow {companyName}

@@ -42,7 +42,7 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
 
   if (success) {
     return (
-      <div className="flex items-center justify-center gap-2.5 bg-emerald-500/10 border border-emerald-500/30 rounded-xl px-5 py-4 text-emerald-400 font-medium text-sm">
+      <div className="flex items-center justify-center gap-2.5 bg-blue-500/10 border border-blue-500/30 rounded-xl px-5 py-4 text-blue-400 font-medium text-sm">
         <CheckCircle2 size={18} />
         You&apos;re in! First issue lands in your inbox soon.
       </div>
@@ -58,12 +58,12 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
           onChange={(e) => setEmail(e.target.value)}
           placeholder="your@email.com"
           required
-          className="flex-1 bg-slate-800 border border-slate-700 text-white placeholder-slate-500 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="flex-1 bg-slate-800 border border-slate-700 text-white placeholder-slate-500 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         <button
           type="submit"
           disabled={loading}
-          className="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors disabled:opacity-60 flex items-center gap-1.5"
+          className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors disabled:opacity-60 flex items-center gap-1.5"
         >
           {loading ? <Loader2 size={14} className="animate-spin" /> : <Zap size={14} fill="currentColor" />}
           Subscribe
@@ -82,12 +82,12 @@ export function NewsletterSignup({ variant = 'inline' }: Props) {
           onChange={(e) => setEmail(e.target.value)}
           placeholder="Enter your work email"
           required
-          className="flex-1 bg-slate-800 border border-slate-700 text-white placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+          className="flex-1 bg-slate-800 border border-slate-700 text-white placeholder-slate-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
         <button
           type="submit"
           disabled={loading}
-          className="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-colors disabled:opacity-60 flex items-center justify-center gap-2 shrink-0"
+          className="bg-blue-500 hover:bg-blue-400 text-slate-950 font-bold px-6 py-3 rounded-xl text-sm transition-colors disabled:opacity-60 flex items-center justify-center gap-2 shrink-0"
         >
           {loading
             ? <Loader2 size={15} className="animate-spin" />

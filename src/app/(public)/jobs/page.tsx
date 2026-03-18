@@ -5,22 +5,22 @@ import { createClient } from '@/lib/supabase/server';
 import type { Job, JobCategory, JobType, WorkMode } from '@/types';
 
 export const metadata: Metadata = {
-  title: 'Browse BESS Jobs',
+  title: 'Browse EV Jobs',
   description:
-    'Browse all open Battery Energy Storage Systems jobs. Filter by category, location, job type, and more.',
+    'Browse all open electric vehicle Systems jobs. Filter by category, location, job type, and more.',
 };
 
 const CATEGORIES: { value: JobCategory | ''; label: string }[] = [
   { value: '', label: 'All Categories' },
-  { value: 'project-development', label: 'Project Development' },
-  { value: 'engineering', label: 'Engineering' },
-  { value: 'operations-maintenance', label: 'Operations & Maintenance' },
-  { value: 'commissioning', label: 'Commissioning' },
-  { value: 'sales-business-development', label: 'Sales & Business Dev' },
-  { value: 'finance-investment', label: 'Finance & Investment' },
-  { value: 'policy-regulatory', label: 'Policy & Regulatory' },
-  { value: 'software-controls', label: 'Software & Controls' },
-  { value: 'supply-chain', label: 'Supply Chain' },
+  { value: 'program_project_management', label: 'Project Development' },
+  { value: 'battery_engineering', label: 'Engineering' },
+  { value: 'manufacturing_production', label: 'Operations & Maintenance' },
+  { value: 'manufacturing_production', label: 'Commissioning' },
+  { value: 'sales_business_development', label: 'Sales & Business Dev' },
+  { value: 'sales_business_development', label: 'Finance & Investment' },
+  { value: 'policy_regulatory', label: 'Policy & Regulatory' },
+  { value: 'ev_software_controls', label: 'Software & Controls' },
+  { value: 'supply_chain_procurement', label: 'Supply Chain' },
 ];
 
 const JOB_TYPES: { value: JobType | ''; label: string }[] = [
@@ -68,7 +68,7 @@ export default async function JobsPage({ searchParams }: Props) {
     <div className="min-h-screen bg-slate-50">
       <div className="bg-white border-b border-slate-200 py-8 px-4">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl font-bold text-slate-900">BESS Jobs</h1>
+          <h1 className="text-3xl font-bold text-slate-900">EV Jobs</h1>
           <p className="text-slate-500 mt-1">
             {total > 0 ? `${total} open position${total !== 1 ? 's' : ''}` : 'No listings yet — be the first to post'}
           </p>
@@ -80,10 +80,10 @@ export default async function JobsPage({ searchParams }: Props) {
                 name="q"
                 defaultValue={params.q}
                 placeholder="Search job titles, keywords..."
-                className="w-full pl-9 pr-4 py-2.5 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+                className="w-full pl-9 pr-4 py-2.5 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
               />
             </div>
-            <button type="submit" className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition-colors">
+            <button type="submit" className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-2.5 rounded-lg text-sm transition-colors">
               Search
             </button>
           </form>
@@ -109,13 +109,13 @@ export default async function JobsPage({ searchParams }: Props) {
                   <select
                     name={name}
                     defaultValue={(params as Record<string, string>)[name] ?? ''}
-                    className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                    className="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                   >
                     {options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
                   </select>
                 </div>
               ))}
-              <button type="submit" className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg text-sm transition-colors">
+              <button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 rounded-lg text-sm transition-colors">
                 Apply Filters
               </button>
               {(params.category || params.job_type || params.work_mode) && (
@@ -133,9 +133,9 @@ export default async function JobsPage({ searchParams }: Props) {
                 <div className="text-5xl">⚡</div>
                 <h2 className="text-xl font-bold text-slate-800">No jobs posted yet</h2>
                 <p className="text-slate-500 max-w-sm mx-auto">
-                  Be the first company to post a BESS job — it&apos;s free during our launch period.
+                  Be the first company to post a EV job — it&apos;s free during our launch period.
                 </p>
-                <a href="/employers/post-job" className="inline-block bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl hover:bg-emerald-700 transition-colors mt-2">
+                <a href="/employers/post-job" className="inline-block bg-blue-600 text-white font-semibold px-6 py-3 rounded-xl hover:bg-blue-700 transition-colors mt-2">
                   Post the First Job →
                 </a>
               </div>

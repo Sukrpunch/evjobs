@@ -16,7 +16,7 @@ export function LaunchBanner() {
   if (dismissed) return null;
 
   return (
-    <div className="bg-emerald-600 text-white text-sm py-2 px-4 flex items-center justify-center gap-3 relative">
+    <div className="bg-blue-600 text-white text-sm py-2 px-4 flex items-center justify-center gap-3 relative">
       {isEarlyBird ? (
         <>
           <span className="font-medium">⚡ Early-Bird Pricing:</span>
@@ -35,7 +35,7 @@ export function LaunchBanner() {
       )}
       <a
         href="/employers/post-job"
-        className="underline font-semibold hover:text-emerald-100 transition-colors"
+        className="underline font-semibold hover:text-blue-100 transition-colors"
       >
         Post a Job →
       </a>

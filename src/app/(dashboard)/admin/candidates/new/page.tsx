@@ -1,6 +1,6 @@
 import { createCandidate } from './actions';
 
-const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white';
+const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white';
 
 export default function NewCandidatePage() {
   return (
@@ -56,11 +56,11 @@ export default function NewCandidatePage() {
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-slate-700">Bio / Summary</label>
             <textarea name="bio" rows={4} className={`${INPUT} resize-y`}
-              placeholder="BESS project manager with 8 years experience in utility-scale storage deployment across ERCOT and CAISO markets..." />
+              placeholder="EV project manager with 8 years experience in utility-scale storage deployment across ERCOT and CAISO markets..." />
           </div>
 
           <div className="space-y-1.5">
-            <label className="text-sm font-medium text-slate-700">BESS Skills</label>
+            <label className="text-sm font-medium text-slate-700">EV Skills</label>
             <input type="text" name="skills" className={INPUT}
               placeholder="Battery Management Systems, SCADA, LFP Chemistry, ERCOT, Commissioning" />
             <p className="text-xs text-slate-400">Comma-separated skill tags.</p>
@@ -77,7 +77,7 @@ export default function NewCandidatePage() {
 
           <label className="flex items-center gap-3 cursor-pointer">
             <input type="checkbox" name="profile_visible" defaultChecked
-              className="h-4 w-4 text-emerald-600 border-slate-300 rounded" />
+              className="h-4 w-4 text-blue-600 border-slate-300 rounded" />
             <div>
               <span className="text-sm font-medium text-slate-700">Profile visible to employers</span>
               <p className="text-xs text-slate-400">Employers can find this profile in the resume database.</p>
@@ -86,7 +86,7 @@ export default function NewCandidatePage() {
 
           <label className="flex items-center gap-3 cursor-pointer">
             <input type="checkbox" name="open_to_contact" defaultChecked
-              className="h-4 w-4 text-emerald-600 border-slate-300 rounded" />
+              className="h-4 w-4 text-blue-600 border-slate-300 rounded" />
             <div>
               <span className="text-sm font-medium text-slate-700">Open to contact</span>
               <p className="text-xs text-slate-400">Employers can unlock and view contact info.</p>
@@ -96,7 +96,7 @@ export default function NewCandidatePage() {
 
         <div className="flex items-center gap-4">
           <button type="submit"
-            className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-3.5 rounded-xl text-sm transition-colors">
+            className="bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-3.5 rounded-xl text-sm transition-colors">
             Create Profile
           </button>
           <a href="/admin/candidates" className="text-sm text-slate-500 hover:text-slate-700">Cancel</a>

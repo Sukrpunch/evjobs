@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — Job Data Normalizer
+// evjobs.ai — Job Data Normalizer
 // Converts raw scraped job data into our Job schema
 // ============================================================
 
@@ -33,15 +33,18 @@ export interface NormalizedJob {
 // ── Category inference from title/department ──────────────────
 
 const CATEGORY_SIGNALS: [JobCategory, string[]][] = [
-  ['engineering', ['engineer', 'engineering', 'electrical', 'mechanical', 'structural', 'power systems', 'grid', 'battery', 'thermal', 'hardware']],
-  ['software-controls', ['software', 'controls', 'scada', 'firmware', 'developer', 'devops', 'data engineer', 'ml', 'machine learning', 'ai ', 'platform', 'backend', 'frontend', 'fullstack', 'full-stack']],
-  ['project-development', ['project manager', 'program manager', 'project developer', 'development manager', 'origination', 'project management', 'permitting', 'interconnection', 'land']],
-  ['commissioning', ['commissioning', 'startup', 'start-up', 'field engineer', 'site engineer', 'testing', 'quality']],
-  ['operations-maintenance', ['operations', 'o&m', 'maintenance', 'asset management', 'plant manager', 'site manager', 'facility']],
-  ['sales-business-development', ['sales', 'business development', 'account executive', 'account manager', 'partnership', 'commercial', 'revenue', 'growth', 'marketing']],
-  ['finance-investment', ['finance', 'financial', 'investment', 'analyst', 'treasury', 'accounting', 'controller', 'cfo', 'procurement', 'contracts']],
-  ['policy-regulatory', ['policy', 'regulatory', 'government', 'affairs', 'compliance', 'legal', 'counsel', 'attorney']],
-  ['supply-chain', ['supply chain', 'procurement', 'logistics', 'sourcing', 'vendor', 'materials', 'warehouse']],
+  ['battery_engineering', ['battery', 'bms', 'pack design', 'cell chemistry', 'thermal management', 'battery engineer']],
+  ['power_electronics', ['power electronics', 'inverter', 'converter', 'semiconductor', 'sic', 'gan', 'power semiconductor']],
+  ['charging_infrastructure', ['charging', 'evse', 'dc fast charging', 'charging station', 'grid integration', 'charging infrastructure']],
+  ['ev_software_controls', ['software', 'controls', 'firmware', 'developer', 'devops', 'data engineer', 'ml', 'machine learning', 'ai ', 'platform', 'backend', 'frontend', 'fullstack', 'full-stack', 'autosar', 'can bus', 'lin bus']],
+  ['vehicle_integration', ['vehicle integration', 'vehicle engineer', 'integration engineer', 'vehicle systems']],
+  ['autonomous_systems', ['autonomous', 'adas', 'sensor fusion', 'lidar', 'computer vision', 'perception']],
+  ['manufacturing_production', ['manufacturing', 'production', 'npi', 'process engineer', 'quality', 'testing', 'commissioning', 'startup', 'field engineer']],
+  ['grid_energy_storage', ['grid', 'energy storage', 'ercot', 'caiso', 'pjm', 'energy management', 'scada', 'ems']],
+  ['sales_business_development', ['sales', 'business development', 'account executive', 'account manager', 'partnership', 'commercial', 'revenue', 'growth', 'marketing']],
+  ['program_project_management', ['project manager', 'program manager', 'program director', 'project development', 'development manager', 'origination', 'permitting', 'interconnection']],
+  ['supply_chain_procurement', ['supply chain', 'procurement', 'logistics', 'sourcing', 'vendor', 'materials', 'warehouse', 'procurement specialist']],
+  ['policy_regulatory', ['policy', 'regulatory', 'government', 'affairs', 'compliance', 'legal', 'counsel', 'attorney']],
 ];
 
 export function inferCategory(title: string, department?: string): JobCategory {
@@ -49,7 +52,7 @@ export function inferCategory(title: string, department?: string): JobCategory {
   for (const [category, signals] of CATEGORY_SIGNALS) {
     if (signals.some((s) => text.includes(s))) return category;
   }
-  return 'other';
+  return 'sales_business_development'; // default fallback
 }
 
 // ── Work mode inference ────────────────────────────────────────

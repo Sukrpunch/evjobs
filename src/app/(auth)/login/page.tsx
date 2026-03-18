@@ -24,7 +24,7 @@ function LoginForm() {
         <div className="text-center space-y-1">
           <Link href="/">
             <span className="text-2xl font-extrabold text-slate-900">
-              BESS<span className="text-emerald-600">jobs</span>.com
+              BESS<span className="text-blue-600">jobs</span>.com
             </span>
           </Link>
           <p className="text-slate-500 text-sm">
@@ -36,10 +36,10 @@ function LoginForm() {
         {isEmailNotConfirmed && (
           <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-800 space-y-2">
             <p className="font-semibold">📧 Please confirm your email first.</p>
-            <p>Check your inbox for a confirmation link from BESSjobs. If you can&apos;t find it:</p>
+            <p>Check your inbox for a confirmation link from EVjobs.ai. If you can&apos;t find it:</p>
             <Link
               href="/register"
-              className="inline-block text-emerald-700 font-semibold hover:underline"
+              className="inline-block text-blue-700 font-semibold hover:underline"
             >
               Resend confirmation email →
             </Link>
@@ -66,7 +66,7 @@ function LoginForm() {
               type="email"
               required
               placeholder="you@company.com"
-              className="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
@@ -75,7 +75,7 @@ function LoginForm() {
               <label className="text-sm font-semibold text-slate-700" htmlFor="password">
                 Password
               </label>
-              <Link href="/forgot-password" className="text-xs text-emerald-700 hover:underline">
+              <Link href="/forgot-password" className="text-xs text-blue-700 hover:underline">
                 Forgot password?
               </Link>
             </div>
@@ -85,13 +85,13 @@ function LoginForm() {
               type="password"
               required
               placeholder="••••••••"
-              className="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
 
           <button
             type="submit"
-            className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-xl transition-colors text-sm"
+            className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-xl transition-colors text-sm"
           >
             Sign In
           </button>
@@ -99,7 +99,7 @@ function LoginForm() {
 
         <p className="text-center text-sm text-slate-500">
           Don&apos;t have an account?{' '}
-          <Link href={`/register?type=${type}`} className="text-emerald-700 font-semibold hover:underline">
+          <Link href={`/register?type=${type}`} className="text-blue-700 font-semibold hover:underline">
             Create one free →
           </Link>
         </p>

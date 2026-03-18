@@ -133,13 +133,13 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
       {/* Current resume on file */}
       {currentResumeUrl && !success && (
         <div className="flex items-center gap-2 text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2.5">
-          <FileText size={15} className="text-emerald-600 shrink-0" />
+          <FileText size={15} className="text-blue-600 shrink-0" />
           <span className="flex-1 truncate">Resume on file</span>
           <a
             href={currentResumeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-emerald-600 hover:underline text-xs font-medium shrink-0"
+            className="text-blue-600 hover:underline text-xs font-medium shrink-0"
           >
             View →
           </a>
@@ -148,7 +148,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
 
       {/* Success state */}
       {success && (
-        <div className="flex items-center gap-2 text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-lg px-3 py-2.5">
+        <div className="flex items-center gap-2 text-sm text-blue-700 bg-blue-50 border border-blue-200 rounded-lg px-3 py-2.5">
           <CheckCircle2 size={15} className="shrink-0" />
           <span className="flex-1 truncate">{fileName} — uploaded successfully</span>
           <button
@@ -176,15 +176,15 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
         onDragEnter={handleDragOver}
         onDragLeave={handleDragLeave}
         onDrop={handleDrop}
-        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
+        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${
           dragOver
-            ? 'border-emerald-400 bg-emerald-50'
-            : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
+            ? 'border-blue-400 bg-blue-50'
+            : 'border-slate-300 hover:border-blue-400 hover:bg-slate-50'
         }`}
       >
         {uploading ? (
           <div className="flex flex-col items-center gap-2 text-slate-500">
-            <Loader2 size={24} className="animate-spin text-emerald-600" />
+            <Loader2 size={24} className="animate-spin text-blue-600" />
             <p className="text-sm font-medium">Uploading {fileName}...</p>
           </div>
         ) : (
@@ -193,7 +193,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             <div>
               <p className="text-sm font-medium text-slate-700">
                 Drop your resume here or{' '}
-                <span className="text-emerald-600 underline">browse files</span>
+                <span className="text-blue-600 underline">browse files</span>
               </p>
               <p className="text-xs text-slate-400 mt-0.5">
                 {ALLOWED_LABELS} · Max {MAX_SIZE_MB}MB

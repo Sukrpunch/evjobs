@@ -19,7 +19,7 @@ export default async function SettingsPage({
 
   const sp = await searchParams;
 
-  const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white';
+  const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white';
 
   return (
     <div className="max-w-2xl space-y-6">
@@ -29,13 +29,13 @@ export default async function SettingsPage({
       </div>
 
       {sp.setup && (
-        <div className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800">
+        <div className="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm text-blue-800">
           Welcome! Please complete your company profile before posting jobs.
         </div>
       )}
 
       {sp.saved && (
-        <div className="bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800">
+        <div className="bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm text-blue-800">
           ✓ Settings saved successfully.
         </div>
       )}
@@ -57,10 +57,10 @@ export default async function SettingsPage({
           <label className="text-sm font-medium text-slate-700">Company Description</label>
           <textarea name="description" rows={5} defaultValue={employer?.description ?? ''}
             className={`${INPUT} resize-y`}
-            placeholder="Tell candidates who you are and what you do in the BESS space..." />
+            placeholder="Tell candidates who you are and what you do in the EV space..." />
         </div>
         <button type="submit"
-          className="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition-colors">
+          className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-2.5 rounded-xl text-sm transition-colors">
           Save Settings
         </button>
       </form>
@@ -70,7 +70,7 @@ export default async function SettingsPage({
         <p className="text-sm text-slate-500">Signed in as <strong>{user.email}</strong></p>
         <p className="text-xs text-slate-400">
           To change your email or password, contact{' '}
-          <a href="mailto:support@bessjobs.com" className="text-emerald-700 hover:underline">support@bessjobs.com</a>
+          <a href="mailto:support@evjobs.ai" className="text-blue-700 hover:underline">support@evjobs.ai</a>
         </p>
       </div>
     </div>

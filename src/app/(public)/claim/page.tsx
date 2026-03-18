@@ -4,8 +4,8 @@ import { BadgeCheck, Zap, Users, BarChart3, Mail, Star, ChevronRight } from 'luc
 import companiesData from '@/data/companies.json';
 
 export const metadata: Metadata = {
-  title: 'Claim Your Company Profile | BESSjobs.com',
-  description: 'Free BESS company profiles on BESSjobs.com. Claim yours to post jobs, attract talent, and connect with the battery energy storage industry.',
+  title: 'Claim Your Company Profile | evjobs.ai',
+  description: 'Free EV company profiles on evjobs.ai. Claim yours to post jobs, attract talent, and connect with the electric vehicle industry.',
 };
 
 const companies = companiesData as any[];
@@ -15,8 +15,8 @@ const BENEFITS = [
   {
     icon: Zap,
     title: 'Free job postings',
-    description: 'Post your open roles to thousands of BESS professionals. No credit card required.',
-    color: 'text-emerald-500 bg-emerald-50',
+    description: 'Post your open roles to thousands of EV professionals. No credit card required.',
+    color: 'text-blue-500 bg-blue-50',
   },
   {
     icon: BadgeCheck,
@@ -57,19 +57,19 @@ export default function ClaimPage() {
       {/* Hero */}
       <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-950 text-white py-20 px-4">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
+          <div className="inline-flex items-center gap-2 bg-blue-500/10 border border-blue-500/20 text-blue-400 text-sm font-semibold px-4 py-1.5 rounded-full mb-6">
             <BadgeCheck size={14} /> Free — always
           </div>
           <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4">
-            Your company is already on BESSjobs.
-            <span className="text-emerald-400"> Claim it.</span>
+            Your company is already on EVjobs.ai.
+            <span className="text-blue-400"> Claim it.</span>
           </h1>
           <p className="text-lg text-slate-300 max-w-2xl mx-auto mb-8">
-            We've pre-built profiles for 75 leading BESS companies. Claim yours to post jobs, attract followers, and connect with the industry's top talent — free.
+            We've pre-built profiles for 75 leading EV companies. Claim yours to post jobs, attract followers, and connect with the industry's top talent — free.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/register?type=employer"
-              className="bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
+              className="bg-blue-500 hover:bg-blue-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
               Claim Your Profile →
             </Link>
             <Link href="/employers"
@@ -109,19 +109,19 @@ export default function ClaimPage() {
               <Link
                 key={company.slug}
                 href={`/employers/${company.slug}`}
-                className="group bg-white border border-slate-200 hover:border-emerald-300 hover:shadow-md rounded-xl p-4 flex items-center gap-3 transition-all">
-                <div className="w-9 h-9 rounded-lg bg-emerald-50 flex items-center justify-center text-emerald-700 font-black text-sm flex-shrink-0">
+                className="group bg-white border border-slate-200 hover:border-blue-300 hover:shadow-md rounded-xl p-4 flex items-center gap-3 transition-all">
+                <div className="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center text-blue-700 font-black text-sm flex-shrink-0">
                   {company.name[0]}
                 </div>
                 <div className="min-w-0">
-                  <p className="font-semibold text-slate-800 text-sm truncate group-hover:text-emerald-700 transition-colors">{company.name}</p>
+                  <p className="font-semibold text-slate-800 text-sm truncate group-hover:text-blue-700 transition-colors">{company.name}</p>
                   <p className="text-xs text-slate-400 truncate">{company.headquarters}</p>
                 </div>
               </Link>
             ))}
           </div>
           <div className="text-center mt-8">
-            <Link href="/employers" className="text-emerald-600 hover:text-emerald-700 font-semibold text-sm inline-flex items-center gap-1">
+            <Link href="/employers" className="text-blue-600 hover:text-blue-700 font-semibold text-sm inline-flex items-center gap-1">
               View all 75 companies <ChevronRight size={14} />
             </Link>
           </div>
@@ -135,11 +135,11 @@ export default function ClaimPage() {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {[
               { step: '01', title: 'Create an account', desc: 'Sign up free as an employer. No credit card.' },
-              { step: '02', title: 'Find your profile', desc: 'Search for your company in our directory of 75 BESS firms.' },
+              { step: '02', title: 'Find your profile', desc: 'Search for your company in our directory of 75 EV firms.' },
               { step: '03', title: 'Click Claim', desc: 'Instant access to your dashboard, job posting, and analytics.' },
             ].map(({ step, title, desc }) => (
               <div key={step} className="bg-white rounded-2xl border border-slate-200 p-6">
-                <div className="text-3xl font-black text-emerald-500 mb-3">{step}</div>
+                <div className="text-3xl font-black text-blue-500 mb-3">{step}</div>
                 <h3 className="font-bold text-slate-900 mb-1">{title}</h3>
                 <p className="text-sm text-slate-500">{desc}</p>
               </div>
@@ -147,7 +147,7 @@ export default function ClaimPage() {
           </div>
           <div className="mt-10">
             <Link href="/register?type=employer"
-              className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
+              className="inline-flex items-center gap-2 bg-blue-500 hover:bg-blue-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
               Claim Your Profile Free <ChevronRight size={18} />
             </Link>
           </div>
@@ -156,12 +156,12 @@ export default function ClaimPage() {
 
       {/* Bottom CTA */}
       <section className="py-16 px-4 bg-slate-900 text-white text-center">
-        <h2 className="text-3xl font-black mb-3">The BESS talent market is moving fast.</h2>
+        <h2 className="text-3xl font-black mb-3">The EV talent market is moving fast.</h2>
         <p className="text-slate-400 mb-8 max-w-xl mx-auto">
           70 GWh of storage deploying in 2026. $25B in capital. The companies with strong talent pipelines will win. Start building yours today.
         </p>
         <Link href="/register?type=employer"
-          className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
+          className="inline-flex items-center gap-2 bg-blue-500 hover:bg-blue-400 text-white font-bold px-8 py-4 rounded-xl transition-colors text-lg">
           Claim Your Free Profile →
         </Link>
       </section>

@@ -3,7 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { ALL_ROLE_SLUGS } from '@/data/rolePages';
 import { ALL_MARKET_SLUGS } from '@/data/marketPages';
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com';
+const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://evjobs.ai';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const supabase = await createClient();

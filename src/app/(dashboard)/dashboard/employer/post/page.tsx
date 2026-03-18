@@ -61,7 +61,7 @@ function Field({
 }
 
 const INPUT =
-  'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white';
+  'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white';
 const SELECT = INPUT;
 
 export default function PostJobPage() {
@@ -98,8 +98,8 @@ export default function PostJobPage() {
       </div>
 
       {/* Free launch badge */}
-      <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800 font-medium">
-        <Zap size={15} fill="currentColor" className="text-emerald-600" />
+      <div className="flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm text-blue-800 font-medium">
+        <Zap size={15} fill="currentColor" className="text-blue-600" />
         Free during our launch period — no payment required
       </div>
 
@@ -124,7 +124,7 @@ export default function PostJobPage() {
               name="title"
               required
               className={INPUT}
-              placeholder="e.g. BESS Commissioning Engineer"
+              placeholder="e.g. EV Commissioning Engineer"
             />
           </Field>
 
@@ -243,7 +243,7 @@ export default function PostJobPage() {
               name="requirements"
               rows={6}
               className={`${INPUT} resize-y`}
-              placeholder={`Required:\n- 3+ years BESS commissioning experience\n- Familiarity with LFP chemistry\n\nPreferred:\n- NABCEP certification\n- NFPA 855 knowledge`}
+              placeholder={`Required:\n- 3+ years EV commissioning experience\n- Familiarity with LFP chemistry\n\nPreferred:\n- NABCEP certification\n- NFPA 855 knowledge`}
             />
           </Field>
         </div>
@@ -284,7 +284,7 @@ export default function PostJobPage() {
           <button
             type="submit"
             disabled={isPending}
-            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 disabled:bg-emerald-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-sm"
+            className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-sm"
           >
             {isPending ? (
               'Publishing...'

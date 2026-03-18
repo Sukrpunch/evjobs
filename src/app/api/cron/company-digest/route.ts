@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — Monthly Company Digest Cron
+// evjobs.ai — Monthly Company Digest Cron
 // POST /api/cron/company-digest
 // Runs 1st of every month — sends page view + follow stats
 // to unclaimed companies to drive profile claims
@@ -96,9 +96,9 @@ export async function POST(req: NextRequest) {
 
     try {
       await resend.emails.send({
-        from: 'Mason at BESSjobs <mason@bessjobs.com>',
+        from: 'Mason at EVjobs.ai <mason@evjobs.ai>',
         to: contact.alertEmail,
-        subject: `${contact.name}'s BESSjobs profile had ${views} views in ${period}`,
+        subject: `${contact.name}'s EVjobs.ai profile had ${views} views in ${period}`,
         react: CompanyPageDigestEmail({
           companyName: contact.name,
           companySlug: contact.slug,

@@ -23,11 +23,11 @@ export function Navbar() {
 
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center group-hover:bg-emerald-700 transition-colors">
+            <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center group-hover:bg-blue-700 transition-colors">
               <Zap size={18} className="text-white" fill="white" />
             </div>
             <span className="text-xl font-bold text-slate-900 tracking-tight">
-              BESS<span className="text-emerald-600">jobs</span>
+              BESS<span className="text-blue-600">jobs</span>
               <span className="text-slate-400 font-normal">.com</span>
             </span>
           </Link>
@@ -55,7 +55,7 @@ export function Navbar() {
             </Link>
             <Link
               href="/employers/post-job"
-              className="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors"
+              className="bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition-colors"
             >
               Post a Job — Free
             </Link>
@@ -80,7 +80,7 @@ export function Navbar() {
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="block py-2 text-sm font-medium text-slate-700 hover:text-emerald-600 transition-colors"
+              className="block py-2 text-sm font-medium text-slate-700 hover:text-blue-600 transition-colors"
             >
               {link.label}
             </Link>
@@ -96,7 +96,7 @@ export function Navbar() {
           <Link
             href="/employers/post-job"
             onClick={() => setMobileOpen(false)}
-            className="block mt-2 bg-emerald-600 text-white text-sm font-semibold px-4 py-2 rounded-lg text-center"
+            className="block mt-2 bg-blue-600 text-white text-sm font-semibold px-4 py-2 rounded-lg text-center"
           >
             Post a Job — Free
           </Link>

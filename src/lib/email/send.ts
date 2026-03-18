@@ -6,7 +6,7 @@ import { JobAlertEmail } from './templates/JobAlertEmail';
 import { WelcomeEmployerEmail } from './templates/WelcomeEmployerEmail';
 import { WelcomeCandidateEmail } from './templates/WelcomeCandidateEmail';
 
-const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com';
+const BASE_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://evjobs.ai';
 
 // ── Employer: Job posted confirmation ─────────────────────────────
 export async function sendJobPostedEmail({
@@ -30,7 +30,7 @@ export async function sendJobPostedEmail({
     from: FROM,
     replyTo: REPLY_TO,
     to,
-    subject: `✅ Your job "${jobTitle}" is live on BESSjobs.com`,
+    subject: `✅ Your job "${jobTitle}" is live on evjobs.ai`,
     html,
   });
 }
@@ -80,8 +80,8 @@ export async function sendJobAlertEmail({
   const html = await render(JobAlertEmail({ recipientName, jobs: jobsWithUrls, unsubscribeUrl }));
 
   const subject = jobs.length === 1
-    ? `New BESS job: ${jobs[0].title} at ${jobs[0].company}`
-    : `⚡ ${jobs.length} new BESS jobs matching your preferences`;
+    ? `New EV job: ${jobs[0].title} at ${jobs[0].company}`
+    : `⚡ ${jobs.length} new EV jobs matching your preferences`;
 
   return resend.emails.send({
     from: FROM,
@@ -109,7 +109,7 @@ export async function sendWelcomeEmployerEmail({
     from: FROM,
     replyTo: REPLY_TO,
     to,
-    subject: `Welcome to BESSjobs, ${companyName} ⚡`,
+    subject: `Welcome to EVjobs.ai, ${companyName} ⚡`,
     html,
   });
 }
@@ -131,7 +131,7 @@ export async function sendWelcomeCandidateEmail({
     from: FROM,
     replyTo: REPLY_TO,
     to,
-    subject: `Welcome to BESSjobs ⚡ Your account is ready`,
+    subject: `Welcome to EVjobs.ai ⚡ Your account is ready`,
     html,
   });
 }
@@ -153,7 +153,7 @@ export async function sendContactEmail({
   return resend.emails.send({
     from: FROM,
     replyTo: fromEmail,
-    to: 'hello@bessjobs.com',
+    to: 'mason@evjobs.ai',
     subject: `[Contact Form] ${subject}`,
     text: `From: ${fromName} <${fromEmail}>\n\n${message}`,
   });

@@ -6,9 +6,9 @@ import { FileText, ExternalLink, Clock, CheckCircle2, XCircle, Loader2 } from 'l
 const STATUS_CONFIG: Record<string, { label: string; color: string; icon: React.ElementType }> = {
   pending:   { label: 'Under Review', color: 'bg-amber-100 text-amber-800', icon: Clock },
   reviewed:  { label: 'Reviewed', color: 'bg-blue-100 text-blue-800', icon: Loader2 },
-  shortlisted: { label: 'Shortlisted', color: 'bg-emerald-100 text-emerald-800', icon: CheckCircle2 },
+  shortlisted: { label: 'Shortlisted', color: 'bg-blue-100 text-blue-800', icon: CheckCircle2 },
   rejected:  { label: 'Not Selected', color: 'bg-slate-100 text-slate-500', icon: XCircle },
-  hired:     { label: 'Hired 🎉', color: 'bg-emerald-100 text-emerald-800', icon: CheckCircle2 },
+  hired:     { label: 'Hired 🎉', color: 'bg-blue-100 text-blue-800', icon: CheckCircle2 },
 };
 
 export default async function CandidateApplicationsPage() {
@@ -38,11 +38,11 @@ export default async function CandidateApplicationsPage() {
           </div>
           <div>
             <p className="font-semibold text-slate-700">No applications yet</p>
-            <p className="text-sm text-slate-500 mt-1">Start applying to BESS jobs to track them here.</p>
+            <p className="text-sm text-slate-500 mt-1">Start applying to EV jobs to track them here.</p>
           </div>
           <Link
             href="/jobs"
-            className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors"
+            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors"
           >
             Browse Open Jobs
           </Link>

@@ -14,29 +14,29 @@ export function WelcomeCandidateEmail({ name, profileUrl, jobsUrl }: Props) {
   return (
     <Html>
       <Head />
-      <Preview>Welcome to BESSjobs — your account is ready.</Preview>
+      <Preview>Welcome to EVjobs.ai — your account is ready.</Preview>
       <Body style={body}>
         <Container style={container}>
           {/* Header */}
           <Section style={header}>
-            <Heading style={logo}>⚡ BESSjobs</Heading>
+            <Heading style={logo}>⚡ EVjobs.ai</Heading>
           </Section>
 
           {/* Main */}
           <Section style={main}>
-            <Heading style={h1}>Welcome to BESSjobs, {name}!</Heading>
+            <Heading style={h1}>Welcome to EVjobs.ai, {name}!</Heading>
             <Text style={p}>
-              Your candidate account is live. BESSjobs is the BESS industry's dedicated
+              Your candidate account is live. EVjobs.ai is the EV industry's dedicated
               job board — built for professionals like you who want to find roles in
-              battery energy storage without wading through irrelevant listings.
+              electric vehicle without wading through irrelevant listings.
             </Text>
 
             <Section style={stepsBox}>
               <Text style={stepsTitle}>Get the most out of your profile:</Text>
               <Text style={step}><strong>1. Complete your profile</strong> — add your experience, skills, and upload your resume. The more complete your profile, the more likely employers will find you.</Text>
               <Text style={step}><strong>2. Your contact info stays private</strong> — employers can see your profile but your email and phone are only shared when they pay to unlock your profile. You're in control.</Text>
-              <Text style={step}><strong>3. Set job alerts</strong> — get notified by email when new BESS roles matching your preferences are posted.</Text>
-              <Text style={step}><strong>4. Browse open roles</strong> — apply directly to BESS jobs posted by leading companies in the industry.</Text>
+              <Text style={step}><strong>3. Set job alerts</strong> — get notified by email when new EV roles matching your preferences are posted.</Text>
+              <Text style={step}><strong>4. Browse open roles</strong> — apply directly to EV jobs posted by leading companies in the industry.</Text>
             </Section>
 
             <Button style={btn} href={profileUrl}>
@@ -45,23 +45,23 @@ export function WelcomeCandidateEmail({ name, profileUrl, jobsUrl }: Props) {
 
             <Text style={{ ...p, marginTop: '20px' }}>
               Or{' '}
-              <a href={jobsUrl} style={link}>browse open BESS jobs</a>
+              <a href={jobsUrl} style={link}>browse open EV jobs</a>
               {' '}right now.
             </Text>
 
             <Hr style={hr} />
 
             <Text style={footer}>
-              BESSjobs is free for candidates — always. We only charge employers
+              EVjobs.ai is free for candidates — always. We only charge employers
               to post jobs and unlock candidate profiles.
             </Text>
             <Text style={footer}>
               Questions? Reply to this email or reach us at{' '}
-              <a href="mailto:hello@bessjobs.com" style={link}>hello@bessjobs.com</a>
+              <a href="mailto:mason@evjobs.ai" style={link}>mason@evjobs.ai</a>
             </Text>
             <Text style={footer}>
-              <a href="https://bessjobs.com" style={link}>bessjobs.com</a>
-              {' '}· The BESS Industry Job Board
+              <a href="https://evjobs.ai" style={link}>evjobs.ai</a>
+              {' '}· The EV Industry Job Board
             </Text>
           </Section>
         </Container>
@@ -84,7 +84,7 @@ const header: React.CSSProperties = {
   marginBottom: '32px',
 };
 const logo: React.CSSProperties = {
-  color: '#059669',
+  color: '#2563eb',
   fontSize: '24px',
   fontWeight: '800',
   margin: '0',
@@ -130,7 +130,7 @@ const step: React.CSSProperties = {
   margin: '0 0 10px',
 };
 const btn: React.CSSProperties = {
-  backgroundColor: '#059669',
+  backgroundColor: '#2563eb',
   color: '#ffffff',
   borderRadius: '8px',
   padding: '14px 28px',
@@ -151,6 +151,6 @@ const footer: React.CSSProperties = {
   margin: '0 0 8px',
 };
 const link: React.CSSProperties = {
-  color: '#059669',
+  color: '#2563eb',
   textDecoration: 'underline',
 };

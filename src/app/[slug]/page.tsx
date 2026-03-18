@@ -25,7 +25,7 @@ export async function generateMetadata({
     openGraph: {
       title: page.title,
       description: page.metaDescription,
-      url: `https://bessjobs.com/${slug}`,
+      url: `https://evjobs.ai/${slug}`,
     },
   };
 }

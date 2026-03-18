@@ -41,11 +41,11 @@ export function DashboardSidebar({ employer, user }: Props) {
       {/* Logo */}
       <div className="p-5 border-b border-slate-800">
         <Link href="/" className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center">
+          <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
             <Zap size={16} className="text-white" fill="white" />
           </div>
           <span className="text-lg font-bold">
-            BESS<span className="text-emerald-400">jobs</span>
+            BESS<span className="text-blue-400">jobs</span>
           </span>
         </Link>
       </div>
@@ -53,7 +53,7 @@ export function DashboardSidebar({ employer, user }: Props) {
       {/* Company info */}
       <div className="p-5 border-b border-slate-800">
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 bg-emerald-700 rounded-lg flex items-center justify-center text-sm font-bold shrink-0">
+          <div className="w-9 h-9 bg-blue-700 rounded-lg flex items-center justify-center text-sm font-bold shrink-0">
             {employer?.company_name?.[0]?.toUpperCase() ?? user.email?.[0]?.toUpperCase() ?? '?'}
           </div>
           <div className="min-w-0">
@@ -79,7 +79,7 @@ export function DashboardSidebar({ employer, user }: Props) {
               href={href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${
                 active
-                  ? 'bg-emerald-600 text-white'
+                  ? 'bg-blue-600 text-white'
                   : 'text-slate-400 hover:bg-slate-800 hover:text-white'
               }`}
             >

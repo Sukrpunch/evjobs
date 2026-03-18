@@ -38,11 +38,11 @@ export default async function PaymentCancelPage({
         </div>
 
         {/* Free launch reminder */}
-        <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-left space-y-2">
-          <p className="text-sm font-semibold text-emerald-800 flex items-center gap-2">
+        <div className="bg-blue-50 border border-blue-200 rounded-xl p-4 text-left space-y-2">
+          <p className="text-sm font-semibold text-blue-800 flex items-center gap-2">
             <span>🎉</span> Remember — we&apos;re in free launch mode
           </p>
-          <p className="text-sm text-emerald-700">
+          <p className="text-sm text-blue-700">
             All job postings are free during our launch period. Post your first role now,
             no payment required.
           </p>

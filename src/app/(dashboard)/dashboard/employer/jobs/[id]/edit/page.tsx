@@ -42,7 +42,7 @@ const EXPERIENCE_LEVELS = [
   { value: 'executive', label: 'Executive / Director' },
 ];
 
-const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white';
+const INPUT = 'w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white';
 
 export default function EditJobPage() {
   const { id } = useParams<{ id: string }>();
@@ -83,7 +83,7 @@ export default function EditJobPage() {
   if (!job) return (
     <div className="text-center py-20 space-y-3">
       <p className="text-slate-500">Job not found.</p>
-      <Link href="/dashboard/employer/jobs" className="text-emerald-700 hover:underline text-sm">← Back to jobs</Link>
+      <Link href="/dashboard/employer/jobs" className="text-blue-700 hover:underline text-sm">← Back to jobs</Link>
     </div>
   );
 
@@ -99,8 +99,8 @@ export default function EditJobPage() {
         </div>
       </div>
 
-      <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3 text-sm text-emerald-800 font-medium">
-        <Zap size={15} fill="currentColor" className="text-emerald-600" />
+      <div className="flex items-center gap-2 bg-blue-50 border border-blue-200 rounded-xl px-4 py-3 text-sm text-blue-800 font-medium">
+        <Zap size={15} fill="currentColor" className="text-blue-600" />
         Edits go live immediately
       </div>
 
@@ -199,7 +199,7 @@ export default function EditJobPage() {
 
         <div className="flex items-center gap-4">
           <button type="submit" disabled={isPending}
-            className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 disabled:bg-emerald-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-sm">
+            className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-bold px-8 py-3.5 rounded-xl transition-colors text-sm">
             {isPending ? 'Saving...' : <><CheckCircle2 size={17} /> Save Changes</>}
           </button>
           <Link href={`/dashboard/employer/jobs/${id}`} className="text-sm text-slate-500 hover:text-slate-700">

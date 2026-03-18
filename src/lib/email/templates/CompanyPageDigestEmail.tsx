@@ -22,7 +22,7 @@ export function CompanyPageDigestEmail({
   openJobCount,
   claimUrl,
 }: Props) {
-  const preview = `${companyName}'s BESSjobs profile had ${viewCount} views in ${period}`;
+  const preview = `${companyName}'s EVjobs.ai profile had ${viewCount} views in ${period}`;
 
   return (
     <Html>
@@ -34,27 +34,27 @@ export function CompanyPageDigestEmail({
 
             {/* Logo */}
             <Text className="text-xl font-bold text-slate-900 mb-1">
-              BESS<span style={{ color: '#059669' }}>jobs</span>.com
+              BESS<span style={{ color: '#2563eb' }}>jobs</span>.com
             </Text>
             <Text className="text-xs text-slate-400 mt-0 mb-8">
-              The #1 Job Board for the BESS Industry
+              The #1 Job Board for the EV Industry
             </Text>
 
             <Section className="bg-white rounded-2xl border border-slate-200 p-8">
               <Heading className="text-2xl font-bold text-slate-900 m-0">
-                Your BESSjobs profile is getting attention 👀
+                Your EVjobs.ai profile is getting attention 👀
               </Heading>
 
               <Text className="text-slate-600 mt-4">
                 Here&apos;s how <strong>{companyName}</strong>&apos;s profile performed
-                on BESSjobs.com in <strong>{period}</strong>:
+                on evjobs.ai in <strong>{period}</strong>:
               </Text>
 
               {/* Stats */}
               <Section className="bg-slate-50 rounded-xl border border-slate-200 p-6 mt-4">
                 <Row>
                   <Column className="text-center pr-4">
-                    <Text className="text-4xl font-extrabold text-emerald-600 m-0">
+                    <Text className="text-4xl font-extrabold text-blue-600 m-0">
                       {viewCount}
                     </Text>
                     <Text className="text-xs text-slate-500 mt-1 m-0">
@@ -62,7 +62,7 @@ export function CompanyPageDigestEmail({
                     </Text>
                   </Column>
                   <Column className="text-center px-4" style={{ borderLeft: '1px solid #e2e8f0', borderRight: '1px solid #e2e8f0' }}>
-                    <Text className="text-4xl font-extrabold text-emerald-600 m-0">
+                    <Text className="text-4xl font-extrabold text-blue-600 m-0">
                       {followCount}
                     </Text>
                     <Text className="text-xs text-slate-500 mt-1 m-0">
@@ -82,8 +82,8 @@ export function CompanyPageDigestEmail({
 
               <Text className="text-slate-600 mt-6">
                 {followCount > 0
-                  ? `${followCount} BESS professional${followCount === 1 ? ' has' : 's have'} followed your company and will be notified the moment you post a job. They're waiting.`
-                  : `${viewCount} BESS professionals visited your profile last month. Give them something to apply to.`
+                  ? `${followCount} EV professional${followCount === 1 ? ' has' : 's have'} followed your company and will be notified the moment you post a job. They're waiting.`
+                  : `${viewCount} EV professionals visited your profile last month. Give them something to apply to.`
                 }
               </Text>
 
@@ -103,7 +103,7 @@ export function CompanyPageDigestEmail({
 
               <Button
                 href={claimUrl}
-                className="bg-emerald-600 text-white font-bold px-6 py-3 rounded-xl text-sm block text-center mt-6"
+                className="bg-blue-600 text-white font-bold px-6 py-3 rounded-xl text-sm block text-center mt-6"
               >
                 Claim {companyName}&apos;s Profile — Free →
               </Button>
@@ -116,14 +116,14 @@ export function CompanyPageDigestEmail({
             <Hr className="border-slate-200 my-6" />
 
             <Text className="text-xs text-slate-400 text-center">
-              BESSjobs.com · The #1 job board for the BESS industry<br />
+              evjobs.ai · The #1 job board for the EV industry<br />
               You&apos;re receiving this because <strong>{companyName}</strong> has an unclaimed
               profile at{' '}
-              <a href={`https://bessjobs.com/employers/${companySlug}`} style={{ color: '#059669' }}>
-                bessjobs.com/employers/{companySlug}
+              <a href={`https://evjobs.ai/employers/${companySlug}`} style={{ color: '#2563eb' }}>
+                evjobs.ai/employers/{companySlug}
               </a>
               <br />
-              <a href={`https://bessjobs.com/unsubscribe?slug=${companySlug}`} style={{ color: '#94a3b8' }}>
+              <a href={`https://evjobs.ai/unsubscribe?slug=${companySlug}`} style={{ color: '#94a3b8' }}>
                 Unsubscribe from company profile updates
               </a>
             </Text>

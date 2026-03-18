@@ -36,19 +36,19 @@ export default async function CandidateDashboardPage({
     { label: 'Applications Sent', value: appCount ?? 0, icon: FileText, href: '/dashboard/candidate/applications', color: 'text-blue-600 bg-blue-50' },
     { label: 'Saved Jobs', value: 0, icon: Bookmark, href: '/dashboard/candidate/saved', color: 'text-amber-600 bg-amber-50' },
     { label: 'Job Alerts', value: alertCount ?? 0, icon: Bell, href: '/dashboard/candidate/alerts', color: 'text-purple-600 bg-purple-50' },
-    { label: 'Profile Strength', value: `${completionPct}%`, icon: User, href: '/dashboard/candidate/profile', color: 'text-emerald-600 bg-emerald-50' },
+    { label: 'Profile Strength', value: `${completionPct}%`, icon: User, href: '/dashboard/candidate/profile', color: 'text-blue-600 bg-blue-50' },
   ];
 
   return (
     <div className="space-y-8">
       {/* Welcome banner */}
       {welcome && (
-        <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5 flex items-start gap-3">
-          <CheckCircle2 className="text-emerald-600 mt-0.5 shrink-0" size={20} />
+        <div className="bg-blue-50 border border-blue-200 rounded-xl p-5 flex items-start gap-3">
+          <CheckCircle2 className="text-blue-600 mt-0.5 shrink-0" size={20} />
           <div>
-            <p className="font-semibold text-emerald-900">Welcome to BESSjobs!</p>
-            <p className="text-sm text-emerald-700 mt-0.5">
-              Your candidate account is ready. Complete your profile to get noticed by BESS employers.
+            <p className="font-semibold text-blue-900">Welcome to EVjobs.ai!</p>
+            <p className="text-sm text-blue-700 mt-0.5">
+              Your candidate account is ready. Complete your profile to get noticed by EV employers.
             </p>
           </div>
         </div>
@@ -59,7 +59,7 @@ export default async function CandidateDashboardPage({
         <h1 className="text-2xl font-bold text-slate-900">
           Welcome back{candidate?.full_name ? `, ${candidate.full_name.split(' ')[0]}` : ''}
         </h1>
-        <p className="text-slate-500 mt-1">Track your applications and manage your BESS job search.</p>
+        <p className="text-slate-500 mt-1">Track your applications and manage your EV job search.</p>
       </div>
 
       {/* Stats */}
@@ -74,7 +74,7 @@ export default async function CandidateDashboardPage({
               <Icon size={20} />
             </div>
             <div className="text-2xl font-bold text-slate-900">{value}</div>
-            <div className="text-sm text-slate-500 mt-0.5 flex items-center gap-1 group-hover:text-emerald-600 transition-colors">
+            <div className="text-sm text-slate-500 mt-0.5 flex items-center gap-1 group-hover:text-blue-600 transition-colors">
               {label}
               <ArrowRight size={12} className="opacity-0 group-hover:opacity-100 transition-opacity" />
             </div>
@@ -92,11 +92,11 @@ export default async function CandidateDashboardPage({
                 A complete profile increases your chances of being contacted by employers.
               </p>
             </div>
-            <span className="text-sm font-bold text-emerald-600 shrink-0">{completionPct}%</span>
+            <span className="text-sm font-bold text-blue-600 shrink-0">{completionPct}%</span>
           </div>
           <div className="w-full bg-slate-100 rounded-full h-2">
             <div
-              className="bg-emerald-500 h-2 rounded-full transition-all"
+              className="bg-blue-500 h-2 rounded-full transition-all"
               style={{ width: `${completionPct}%` }}
             />
           </div>
@@ -111,7 +111,7 @@ export default async function CandidateDashboardPage({
             ].map(({ label, done }) => (
               <div key={label} className="flex items-center gap-2 text-sm">
                 {done
-                  ? <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
+                  ? <CheckCircle2 size={15} className="text-blue-500 shrink-0" />
                   : <AlertCircle size={15} className="text-slate-300 shrink-0" />
                 }
                 <span className={done ? 'text-slate-500 line-through' : 'text-slate-700'}>{label}</span>
@@ -120,7 +120,7 @@ export default async function CandidateDashboardPage({
           </div>
           <Link
             href="/dashboard/candidate/profile"
-            className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors"
+            className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition-colors"
           >
             Complete Profile <ArrowRight size={14} />
           </Link>
@@ -135,9 +135,9 @@ export default async function CandidateDashboardPage({
         >
           <div>
             <p className="font-semibold">Browse Open Jobs</p>
-            <p className="text-slate-400 text-sm mt-0.5">Find your next BESS role</p>
+            <p className="text-slate-400 text-sm mt-0.5">Find your next EV role</p>
           </div>
-          <div className="w-10 h-10 bg-slate-700 rounded-lg flex items-center justify-center group-hover:bg-emerald-600 transition-colors">
+          <div className="w-10 h-10 bg-slate-700 rounded-lg flex items-center justify-center group-hover:bg-blue-600 transition-colors">
             <Briefcase size={20} />
           </div>
         </Link>

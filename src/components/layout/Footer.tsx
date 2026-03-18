@@ -12,7 +12,7 @@ const footerLinks = {
     { label: 'Recruiting Services', href: '/recruiting' },
     { label: 'Employer Dashboard', href: '/dashboard/employer' },
     { label: 'Pricing', href: '/pricing' },
-    { label: 'Why BESSjobs?', href: '/employers' },
+    { label: 'Why EVjobs.ai?', href: '/employers' },
   ],
   Company: [
     { label: 'About Us', href: '/about' },
@@ -31,11 +31,11 @@ export function Footer() {
           {/* Brand column */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center">
+              <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
                 <Zap size={18} className="text-white" fill="white" />
               </div>
               <span className="text-xl font-bold text-white tracking-tight">
-                BESS<span className="text-emerald-400">jobs</span>
+                BESS<span className="text-blue-400">jobs</span>
                 <span className="text-slate-500 font-normal">.com</span>
               </span>
             </Link>
@@ -56,7 +56,7 @@ export function Footer() {
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="text-sm text-slate-400 hover:text-emerald-400 transition-colors"
+                      className="text-sm text-slate-400 hover:text-blue-400 transition-colors"
                     >
                       {link.label}
                     </Link>
@@ -68,8 +68,8 @@ export function Footer() {
         </div>
 
         <div className="border-t border-slate-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} BESSjobs.com. All rights reserved.</p>
-          <p>Built for the BESS industry. Powered by clean energy ambition. ⚡</p>
+          <p>© {new Date().getFullYear()} evjobs.ai. All rights reserved.</p>
+          <p>Built for the EV industry. Powered by clean energy ambition. ⚡</p>
         </div>
       </div>
     </footer>

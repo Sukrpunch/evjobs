@@ -1,5 +1,5 @@
 /**
- * Beehiiv newsletter integration for BESSjobs
+ * Beehiiv newsletter integration for EVjobs.ai
  *
  * To activate: add these to your Vercel environment variables
  *   BEEHIIV_API_KEY=your_api_key_here

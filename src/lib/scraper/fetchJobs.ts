@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — ATS Job Fetchers
+// evjobs.ai — ATS Job Fetchers
 // Pulls job listings from Greenhouse, Lever, Ashby, and HTML
 // ============================================================
 
@@ -16,9 +16,9 @@ async function fetchGreenhouse(target: ScrapeTarget): Promise<NormalizedJob[]> {
 
   const jobs: RawScrapedJob[] = (data.jobs ?? [])
     .filter((j: Record<string, unknown>) => {
-      // Filter for BESS-relevant roles only
+      // Filter for EV-relevant roles only
       const title = ((j.title as string) ?? '').toLowerCase();
-      return isBESSRelevant(title);
+      return isEVRelevant(title);
     })
     .map((j: Record<string, unknown>) => ({
       title: j.title as string,
@@ -41,7 +41,7 @@ async function fetchLever(target: ScrapeTarget): Promise<NormalizedJob[]> {
   const data: Array<Record<string, unknown>> = await res.json();
 
   const jobs: RawScrapedJob[] = data
-    .filter((j) => isBESSRelevant((j.text as string ?? '').toLowerCase()))
+    .filter((j) => isEVRelevant((j.text as string ?? '').toLowerCase()))
     .map((j) => ({
       title: j.text as string,
       location: (j.categories as Record<string, string>)?.location,
@@ -80,7 +80,7 @@ async function fetchAshby(target: ScrapeTarget): Promise<NormalizedJob[]> {
   const postings: Array<Record<string, unknown>> = data?.data?.jobBoard?.jobPostings ?? [];
 
   const jobs: RawScrapedJob[] = postings
-    .filter((j) => isBESSRelevant((j.title as string ?? '').toLowerCase()))
+    .filter((j) => isEVRelevant((j.title as string ?? '').toLowerCase()))
     .map((j) => ({
       title: j.title as string,
       location: j.locationName as string | undefined,
@@ -99,7 +99,7 @@ async function fetchAshby(target: ScrapeTarget): Promise<NormalizedJob[]> {
 async function fetchHTML(target: ScrapeTarget): Promise<NormalizedJob[]> {
   if (!target.careersUrl) return [];
   const res = await fetch(target.careersUrl, {
-    headers: { 'User-Agent': 'BESSjobs.com Job Aggregator (contact: hello@bessjobs.com)' },
+    headers: { 'User-Agent': 'evjobs.ai Job Aggregator (contact: mason@evjobs.ai)' },
     next: { revalidate: 3600 },
   });
   if (!res.ok) throw new Error(`HTML fetch failed for ${target.slug}: ${res.status}`);
@@ -119,7 +119,7 @@ async function fetchHTML(target: ScrapeTarget): Promise<NormalizedJob[]> {
 
       for (const posting of postings) {
         const title = posting.title ?? posting.name;
-        if (!title || !isBESSRelevant(title.toLowerCase())) continue;
+        if (!title || !isEVRelevant(title.toLowerCase())) continue;
         jobs.push({
           title,
           location: posting.jobLocation?.address?.addressLocality
@@ -138,11 +138,11 @@ async function fetchHTML(target: ScrapeTarget): Promise<NormalizedJob[]> {
   return jobs.map((r) => normalizeJob(r, target.slug));
 }
 
-// ── BESS relevance filter ──────────────────────────────────────
+// ── EV relevance filter ──────────────────────────────────────
 // Filters out HR, marketing, legal roles at large companies like Tesla
-// that have thousands of non-BESS jobs
-function isBESSRelevant(title: string): boolean {
-  const BESS_SIGNALS = [
+// that have thousands of non-EV jobs
+function isEVRelevant(title: string): boolean {
+  const EV_SIGNALS = [
     'battery', 'bess', 'energy storage', 'storage', 'grid', 'power',
     'electrical', 'commissioning', 'pv', 'solar', 'inverter', 'scada',
     'controls', 'renewable', 'microgrid', 'ems', 'bms', 'pcs',
@@ -155,7 +155,7 @@ function isBESSRelevant(title: string): boolean {
     'paint', 'gigafactory assembly', 'retail', 'service technician',
     'collision', 'insurance', 'customer service rep',
   ];
-  const hasSignal = BESS_SIGNALS.some((s) => title.includes(s));
+  const hasSignal = EV_SIGNALS.some((s) => title.includes(s));
   const excluded = EXCLUDE_SIGNALS.some((s) => title.includes(s));
   return hasSignal && !excluded;
 }

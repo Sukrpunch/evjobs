@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — Company Contact Emails
+// evjobs.ai — Company Contact Emails
 // Used for: candidate follow alerts + monthly digest emails
 // For unclaimed companies only — update as we research contacts
 // ============================================================

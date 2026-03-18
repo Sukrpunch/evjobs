@@ -10,8 +10,8 @@ export function getResend(): Resend {
   return _resend;
 }
 
-export const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'noreply@bessjobs.com';
-export const FROM_NAME = 'BESSjobs.com';
+export const FROM_EMAIL = process.env.RESEND_FROM_EMAIL || 'noreply@evjobs.ai';
+export const FROM_NAME = 'evjobs.ai';
 export const FROM = `${FROM_NAME} <${FROM_EMAIL}>`;
 
-export const REPLY_TO = 'hello@bessjobs.com';
+export const REPLY_TO = 'mason@evjobs.ai';

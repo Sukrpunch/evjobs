@@ -39,20 +39,20 @@ export async function MarketPageContent({ page }: Props) {
             <ChevronRight size={14} />
             <span className="text-slate-300">{page.isoName}</span>
           </div>
-          <div className="inline-flex items-center gap-2 bg-emerald-900/50 border border-emerald-700 text-emerald-300 text-sm font-medium px-3 py-1.5 rounded-full">
+          <div className="inline-flex items-center gap-2 bg-blue-900/50 border border-blue-700 text-blue-300 text-sm font-medium px-3 py-1.5 rounded-full">
             ⚡ {page.isoName} Market
           </div>
           <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight">{page.heroTitle}</h1>
           <p className="text-slate-300 text-lg max-w-2xl">{page.heroSubtitle}</p>
           <div className="flex flex-wrap items-center gap-4 pt-2">
-            <span className="text-emerald-400 font-semibold text-lg">
+            <span className="text-blue-400 font-semibold text-lg">
               {jobs.length > 0
                 ? `${jobs.length} open position${jobs.length !== 1 ? 's' : ''} in this market`
                 : 'Be first to post a role in this market'}
             </span>
             <Link
               href="/employers/post-job"
-              className="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors"
+              className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors"
             >
               Post a Job — Free →
             </Link>
@@ -66,10 +66,10 @@ export async function MarketPageContent({ page }: Props) {
         <section id="jobs" className="space-y-5">
           <div className="flex items-center justify-between">
             <h2 className="text-2xl font-bold text-slate-900">
-              Open BESS Jobs in {page.isoName}
+              Open EV Jobs in {page.isoName}
             </h2>
-            <Link href="/jobs" className="text-sm text-emerald-700 font-medium hover:underline flex items-center gap-1">
-              All BESS jobs <ArrowRight size={13} />
+            <Link href="/jobs" className="text-sm text-blue-700 font-medium hover:underline flex items-center gap-1">
+              All EV jobs <ArrowRight size={13} />
             </Link>
           </div>
           {jobs.length === 0 ? (
@@ -77,11 +77,11 @@ export async function MarketPageContent({ page }: Props) {
               <div className="text-4xl">⚡</div>
               <p className="font-semibold text-slate-700">No open positions in {page.isoName} right now</p>
               <p className="text-slate-500 text-sm max-w-sm mx-auto">
-                Post a job and reach BESS talent actively looking in this market — free during our launch period.
+                Post a job and reach EV talent actively looking in this market — free during our launch period.
               </p>
               <Link
                 href="/employers/post-job"
-                className="inline-block bg-emerald-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors text-sm"
+                className="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 transition-colors text-sm"
               >
                 Post a Job — Free →
               </Link>
@@ -99,7 +99,7 @@ export async function MarketPageContent({ page }: Props) {
         {/* About */}
         <section className="space-y-5">
           <h2 className="text-2xl font-bold text-slate-900">
-            Battery Energy Storage in {page.isoName}
+            electric vehicle in {page.isoName}
           </h2>
           <div className="space-y-4">
             {page.about.map((para, i) => (
@@ -111,7 +111,7 @@ export async function MarketPageContent({ page }: Props) {
         {/* Key stats */}
         <section className="space-y-5">
           <div className="flex items-center gap-3">
-            <BarChart3 size={22} className="text-emerald-600" />
+            <BarChart3 size={22} className="text-blue-600" />
             <h2 className="text-2xl font-bold text-slate-900">{page.isoName} at a Glance</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -127,13 +127,13 @@ export async function MarketPageContent({ page }: Props) {
         {/* Why it matters */}
         <section className="space-y-5">
           <h2 className="text-2xl font-bold text-slate-900">
-            Why {page.isoName} Is a Top BESS Market
+            Why {page.isoName} Is a Top EV Market
           </h2>
           <div className="bg-white border border-slate-200 rounded-2xl p-7">
             <ul className="space-y-3">
               {page.whyItMatters.map((point) => (
                 <li key={point} className="flex items-start gap-3 text-sm text-slate-700">
-                  <CheckCircle size={16} className="text-emerald-500 mt-0.5 shrink-0" />
+                  <CheckCircle size={16} className="text-blue-500 mt-0.5 shrink-0" />
                   {point}
                 </li>
               ))}
@@ -144,9 +144,9 @@ export async function MarketPageContent({ page }: Props) {
         {/* Major players */}
         <section className="space-y-5">
           <div className="flex items-center gap-3">
-            <Building2 size={22} className="text-emerald-600" />
+            <Building2 size={22} className="text-blue-600" />
             <h2 className="text-2xl font-bold text-slate-900">
-              Major BESS Players in {page.isoName}
+              Major EV Players in {page.isoName}
             </h2>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -164,19 +164,19 @@ export async function MarketPageContent({ page }: Props) {
         {/* Hot roles */}
         <section className="space-y-5">
           <h2 className="text-2xl font-bold text-slate-900">
-            Most In-Demand BESS Roles in {page.isoName}
+            Most In-Demand EV Roles in {page.isoName}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {page.hotRoles.map((r) => (
               <Link
                 key={r.slug}
                 href={`/${r.slug}`}
-                className="bg-white border border-slate-200 hover:border-emerald-300 hover:shadow-sm rounded-xl px-5 py-3.5 flex items-center justify-between transition-all group"
+                className="bg-white border border-slate-200 hover:border-blue-300 hover:shadow-sm rounded-xl px-5 py-3.5 flex items-center justify-between transition-all group"
               >
-                <span className="font-medium text-slate-800 group-hover:text-emerald-700 transition-colors text-sm">
+                <span className="font-medium text-slate-800 group-hover:text-blue-700 transition-colors text-sm">
                   {r.label}
                 </span>
-                <ArrowRight size={15} className="text-slate-300 group-hover:text-emerald-500 transition-colors" />
+                <ArrowRight size={15} className="text-slate-300 group-hover:text-blue-500 transition-colors" />
               </Link>
             ))}
           </div>
@@ -184,7 +184,7 @@ export async function MarketPageContent({ page }: Props) {
 
         {/* Related markets */}
         <section className="space-y-5">
-          <h2 className="text-2xl font-bold text-slate-900">Explore Other BESS Markets</h2>
+          <h2 className="text-2xl font-bold text-slate-900">Explore Other EV Markets</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {page.relatedMarkets.map((m) => (
               <Link
@@ -193,22 +193,22 @@ export async function MarketPageContent({ page }: Props) {
                 className="bg-slate-900 text-white rounded-xl px-5 py-4 flex items-center justify-between hover:bg-slate-800 transition-colors group"
               >
                 <span className="font-semibold text-sm">{m.label}</span>
-                <ArrowRight size={15} className="text-slate-500 group-hover:text-emerald-400 transition-colors" />
+                <ArrowRight size={15} className="text-slate-500 group-hover:text-blue-400 transition-colors" />
               </Link>
             ))}
           </div>
         </section>
 
         {/* Bottom CTA */}
-        <section className="bg-emerald-600 text-white rounded-2xl p-8 text-center space-y-4">
-          <h2 className="text-2xl font-bold">Hiring BESS talent in {page.isoName}?</h2>
-          <p className="text-emerald-100">
-            Post jobs free or let our BESS recruiting team source candidates for you.
+        <section className="bg-blue-600 text-white rounded-2xl p-8 text-center space-y-4">
+          <h2 className="text-2xl font-bold">Hiring EV talent in {page.isoName}?</h2>
+          <p className="text-blue-100">
+            Post jobs free or let our EV recruiting team source candidates for you.
           </p>
           <div className="flex flex-wrap justify-center gap-4 pt-2">
             <Link
               href="/employers/post-job"
-              className="bg-white text-emerald-700 font-bold px-6 py-3 rounded-xl hover:bg-emerald-50 transition-colors"
+              className="bg-white text-blue-700 font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-colors"
             >
               Post a Job — Free
             </Link>

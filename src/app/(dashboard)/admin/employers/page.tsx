@@ -37,13 +37,13 @@ export default async function AdminEmployersPage() {
               {emp.location && <p className="flex items-center gap-1"><MapPin size={11} />{emp.location}</p>}
               {emp.website && (
                 <a href={emp.website} target="_blank" rel="noopener noreferrer"
-                  className="flex items-center gap-1 text-emerald-700 hover:underline">
+                  className="flex items-center gap-1 text-blue-700 hover:underline">
                   <Globe size={11} />{emp.website.replace(/^https?:\/\//, '')}
                 </a>
               )}
             </div>
             <Link href={`/employers/${emp.company_slug}`} target="_blank"
-              className="block text-xs text-slate-500 hover:text-emerald-700 transition-colors">
+              className="block text-xs text-slate-500 hover:text-blue-700 transition-colors">
               View public profile →
             </Link>
           </div>

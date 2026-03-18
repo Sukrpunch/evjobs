@@ -30,11 +30,11 @@ export function CandidateSidebar({ user, candidateName }: Props) {
       {/* Logo */}
       <div className="p-5 border-b border-slate-700">
         <Link href="/" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 bg-emerald-500 rounded-lg flex items-center justify-center">
+          <div className="w-8 h-8 bg-blue-500 rounded-lg flex items-center justify-center">
             <Briefcase size={16} className="text-white" />
           </div>
-          <span className="font-bold text-lg text-white group-hover:text-emerald-400 transition-colors">
-            BESSjobs
+          <span className="font-bold text-lg text-white group-hover:text-blue-400 transition-colors">
+            EVjobs.ai
           </span>
         </Link>
       </div>
@@ -58,7 +58,7 @@ export function CandidateSidebar({ user, candidateName }: Props) {
               href={href}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
                 active
-                  ? 'bg-emerald-600 text-white'
+                  ? 'bg-blue-600 text-white'
                   : 'text-slate-300 hover:bg-slate-800 hover:text-white'
               }`}
             >

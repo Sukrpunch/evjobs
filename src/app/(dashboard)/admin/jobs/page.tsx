@@ -43,7 +43,7 @@ export default async function AdminJobsPage() {
                   </td>
                   <td className="px-4 py-3.5">
                     <span className={`text-xs font-semibold px-2.5 py-1 rounded-full capitalize ${
-                      job.status === 'active' ? 'bg-emerald-100 text-emerald-700' :
+                      job.status === 'active' ? 'bg-blue-100 text-blue-700' :
                       job.status === 'expired' ? 'bg-red-50 text-red-500' :
                       job.status === 'filled' ? 'bg-blue-50 text-blue-600' :
                       'bg-slate-100 text-slate-500'}`}>
@@ -52,7 +52,7 @@ export default async function AdminJobsPage() {
                   </td>
                   <td className="px-5 py-3.5 text-right">
                     <Link href={`/jobs/${job.slug}`} target="_blank"
-                      className="text-xs text-emerald-700 hover:underline font-medium">
+                      className="text-xs text-blue-700 hover:underline font-medium">
                       View →
                     </Link>
                   </td>

@@ -32,11 +32,11 @@ export default function RegisterPage() {
         {/* Logo */}
         <div className="text-center space-y-2">
           <Link href="/" className="inline-flex items-center gap-2">
-            <div className="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center">
+            <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center">
               <Zap size={22} className="text-white" fill="white" />
             </div>
             <span className="text-2xl font-bold text-slate-900 tracking-tight">
-              BESS<span className="text-emerald-600">jobs</span>
+              BESS<span className="text-blue-600">jobs</span>
               <span className="text-slate-400 font-normal">.com</span>
             </span>
           </Link>
@@ -51,7 +51,7 @@ export default function RegisterPage() {
             onClick={() => setRole('employer')}
             className={`flex items-center justify-center gap-2.5 py-3.5 rounded-xl border-2 font-semibold text-sm transition-all ${
               role === 'employer'
-                ? 'border-emerald-600 bg-emerald-50 text-emerald-700'
+                ? 'border-blue-600 bg-blue-50 text-blue-700'
                 : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300'
             }`}
           >
@@ -63,7 +63,7 @@ export default function RegisterPage() {
             onClick={() => setRole('candidate')}
             className={`flex items-center justify-center gap-2.5 py-3.5 rounded-xl border-2 font-semibold text-sm transition-all ${
               role === 'candidate'
-                ? 'border-emerald-600 bg-emerald-50 text-emerald-700'
+                ? 'border-blue-600 bg-blue-50 text-blue-700'
                 : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300'
             }`}
           >
@@ -91,7 +91,7 @@ export default function RegisterPage() {
               name="name"
               required
               autoComplete="name"
-              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="Jane Smith"
             />
           </div>
@@ -103,7 +103,7 @@ export default function RegisterPage() {
                 type="text"
                 name="company_name"
                 required
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
                 placeholder="Acme Energy Storage Inc."
               />
             </div>
@@ -116,7 +116,7 @@ export default function RegisterPage() {
               name="email"
               required
               autoComplete="email"
-              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="you@company.com"
             />
           </div>
@@ -130,7 +130,7 @@ export default function RegisterPage() {
                 required
                 minLength={8}
                 autoComplete="new-password"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 pr-10"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 pr-10"
                 placeholder="At least 8 characters"
               />
               <button
@@ -150,17 +150,17 @@ export default function RegisterPage() {
                 type="checkbox"
                 name="newsletter_opt_in"
                 defaultChecked
-                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer"
+                className="mt-0.5 h-4 w-4 rounded border-slate-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
               />
               <span className="text-xs text-slate-500 leading-relaxed group-hover:text-slate-700 transition-colors">
-                Subscribe to <span className="font-semibold text-slate-700">Charged</span> — the BESS industry newsletter. Hiring trends, project news, and workforce insights. Unsubscribe anytime.
+                Subscribe to <span className="font-semibold text-slate-700">Charged</span> — the EV industry newsletter. Hiring trends, project news, and workforce insights. Unsubscribe anytime.
               </span>
             </label>
 
             <button
               type="submit"
               disabled={isPending}
-              className="w-full bg-emerald-600 hover:bg-emerald-700 disabled:bg-emerald-400 text-white font-semibold py-3 rounded-xl transition-colors"
+              className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-semibold py-3 rounded-xl transition-colors"
             >
               {isPending
                 ? 'Creating account...'
@@ -180,7 +180,7 @@ export default function RegisterPage() {
 
         <p className="text-center text-sm text-slate-500">
           Already have an account?{' '}
-          <Link href="/login" className="text-emerald-700 font-medium hover:underline">
+          <Link href="/login" className="text-blue-700 font-medium hover:underline">
             Sign in →
           </Link>
         </p>

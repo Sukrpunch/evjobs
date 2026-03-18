@@ -33,11 +33,11 @@ export function LoginForm() {
       <div className="w-full max-w-md space-y-6">
         <div className="text-center space-y-2">
           <Link href="/" className="inline-flex items-center gap-2">
-            <div className="w-10 h-10 bg-emerald-600 rounded-xl flex items-center justify-center">
+            <div className="w-10 h-10 bg-blue-600 rounded-xl flex items-center justify-center">
               <Zap size={22} className="text-white" fill="white" />
             </div>
             <span className="text-2xl font-bold text-slate-900 tracking-tight">
-              BESS<span className="text-emerald-600">jobs</span>
+              BESS<span className="text-blue-600">jobs</span>
               <span className="text-slate-400 font-normal">.com</span>
             </span>
           </Link>
@@ -56,18 +56,18 @@ export function LoginForm() {
           <div className="space-y-1.5">
             <label className="text-sm font-medium text-slate-700">Email address</label>
             <input type="email" name="email" required autoComplete="email"
-              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+              className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               placeholder="you@company.com" />
           </div>
 
           <div className="space-y-1.5">
             <div className="flex items-center justify-between">
               <label className="text-sm font-medium text-slate-700">Password</label>
-              <a href="/forgot-password" className="text-xs text-emerald-700 hover:underline">Forgot password?</a>
+              <a href="/forgot-password" className="text-xs text-blue-700 hover:underline">Forgot password?</a>
             </div>
             <div className="relative">
               <input type={showPassword ? 'text' : 'password'} name="password" required autoComplete="current-password"
-                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 pr-10"
+                className="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 pr-10"
                 placeholder="••••••••" />
               <button type="button" onClick={() => setShowPassword(!showPassword)}
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600">
@@ -77,14 +77,14 @@ export function LoginForm() {
           </div>
 
           <button type="submit" disabled={isPending}
-            className="w-full bg-emerald-600 hover:bg-emerald-700 disabled:bg-emerald-400 text-white font-semibold py-3 rounded-xl transition-colors mt-2">
+            className="w-full bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-semibold py-3 rounded-xl transition-colors mt-2">
             {isPending ? 'Signing in...' : 'Sign In'}
           </button>
         </form>
 
         <p className="text-center text-sm text-slate-500">
           Don&apos;t have an account?{' '}
-          <Link href="/register" className="text-emerald-700 font-medium hover:underline">Create one free →</Link>
+          <Link href="/register" className="text-blue-700 font-medium hover:underline">Create one free →</Link>
         </p>
       </div>
     </div>

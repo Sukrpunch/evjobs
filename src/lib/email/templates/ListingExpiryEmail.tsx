@@ -19,7 +19,7 @@ export function ListingExpiryEmail({ jobTitle, companyName, daysLeft, renewUrl }
         <Body className="bg-slate-50 font-sans">
           <Container className="max-w-xl mx-auto py-10 px-4">
             <Text className="text-xl font-bold text-slate-900 mb-6">
-              BESS<span style={{ color: '#059669' }}>jobs</span>.com
+              BESS<span style={{ color: '#2563eb' }}>jobs</span>.com
             </Text>
 
             <Section className="bg-white rounded-2xl border border-orange-200 p-8">
@@ -38,7 +38,7 @@ export function ListingExpiryEmail({ jobTitle, companyName, daysLeft, renewUrl }
 
               <Button
                 href={renewUrl}
-                className="bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl text-sm block text-center mt-4"
+                className="bg-blue-600 text-white font-semibold px-6 py-3 rounded-xl text-sm block text-center mt-4"
               >
                 Renew Listing →
               </Button>
@@ -50,7 +50,7 @@ export function ListingExpiryEmail({ jobTitle, companyName, daysLeft, renewUrl }
 
             <Hr className="border-slate-200 my-6" />
             <Text className="text-xs text-slate-400 text-center">
-              BESSjobs.com · <a href="https://bessjobs.com/dashboard/employer" style={{ color: '#059669' }}>Dashboard</a>
+              evjobs.ai · <a href="https://evjobs.ai/dashboard/employer" style={{ color: '#2563eb' }}>Dashboard</a>
             </Text>
           </Container>
         </Body>

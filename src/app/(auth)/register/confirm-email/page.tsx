@@ -5,8 +5,8 @@ export default function ConfirmEmailPage() {
   return (
     <div className="min-h-screen bg-slate-50 flex items-center justify-center px-4">
       <div className="bg-white border border-slate-200 rounded-2xl p-10 max-w-md w-full text-center shadow-sm space-y-5">
-        <div className="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center mx-auto">
-          <Mail size={28} className="text-emerald-600" />
+        <div className="w-16 h-16 bg-blue-50 rounded-full flex items-center justify-center mx-auto">
+          <Mail size={28} className="text-blue-600" />
         </div>
         <h1 className="text-2xl font-bold text-slate-900">Check your email</h1>
         <p className="text-slate-500 text-sm leading-relaxed">
@@ -14,7 +14,7 @@ export default function ConfirmEmailPage() {
         </p>
         <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs text-slate-500">
           Didn&apos;t get it? Check your spam folder, or{' '}
-          <Link href="/register" className="text-emerald-700 font-semibold hover:underline">
+          <Link href="/register" className="text-blue-700 font-semibold hover:underline">
             try registering again
           </Link>
           .

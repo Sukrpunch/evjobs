@@ -65,11 +65,11 @@ export function DashboardShell({ sidebar, children, maxWidth = 'max-w-6xl' }: Pr
             <Menu size={20} className="text-slate-600" />
           </button>
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 bg-emerald-500 rounded-md flex items-center justify-center">
+            <div className="w-7 h-7 bg-blue-500 rounded-md flex items-center justify-center">
               <Zap size={14} className="text-white" />
             </div>
             <span className="font-bold text-slate-900 text-base">
-              BESS<span className="text-emerald-600">jobs</span>
+              BESS<span className="text-blue-600">jobs</span>
             </span>
           </div>
         </div>

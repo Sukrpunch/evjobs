@@ -75,7 +75,7 @@ export async function POST(req: NextRequest) {
   if (uploadError) {
     console.error('Storage upload error:', uploadError);
     return NextResponse.json(
-      { error: 'Upload failed. Please try again or email your resume to hello@bessjobs.com' },
+      { error: 'Upload failed. Please try again or email your resume to mason@evjobs.ai' },
       { status: 500 }
     );
   }

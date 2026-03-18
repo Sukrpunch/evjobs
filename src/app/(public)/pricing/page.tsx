@@ -6,7 +6,7 @@ import { CheckoutButton } from '@/components/stripe/CheckoutButton';
 export const metadata: Metadata = {
   title: 'Pricing',
   description:
-    'BESSjobs.com pricing. Free during our launch period — post unlimited jobs at no cost.',
+    'evjobs.ai pricing. Free during our launch period — post unlimited jobs at no cost.',
 };
 
 const LAUNCH_END_DATE = process.env.NEXT_PUBLIC_FREE_LAUNCH_END_DATE ?? 'July 4, 2026';
@@ -86,7 +86,7 @@ const RESUME_DB = {
   price: 299,
   period: 'per month',
   description:
-    'Search our BESS candidate database. Contact info stays cloaked until you unlock a profile.',
+    'Search our EV candidate database. Contact info stays cloaked until you unlock a profile.',
   features: [
     'Full candidate profile search',
     'Filter by skills, experience, location',
@@ -113,7 +113,7 @@ export default function PricingPage() {
               ⚡ Early-Bird Special — 50% off all plans through July 4, 2026
             </div>
           ) : (
-            <div className="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-300 text-emerald-700 text-sm font-semibold px-5 py-2 rounded-full">
+            <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-300 text-blue-700 text-sm font-semibold px-5 py-2 rounded-full">
               <Zap size={15} fill="currentColor" />
               FREE during our launch period — pricing takes effect {LAUNCH_END_DATE}
             </div>
@@ -139,12 +139,12 @@ export default function PricingPage() {
               key={plan.name}
               className={`bg-white rounded-2xl border p-7 space-y-5 relative ${
                 plan.highlight
-                  ? 'border-emerald-400 ring-2 ring-emerald-200 shadow-lg'
+                  ? 'border-blue-400 ring-2 ring-blue-200 shadow-lg'
                   : 'border-slate-200'
               }`}
             >
               {plan.badge && (
-                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-emerald-600 text-white text-xs font-bold px-4 py-1 rounded-full">
+                <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-4 py-1 rounded-full">
                   {plan.badge}
                 </div>
               )}
@@ -176,7 +176,7 @@ export default function PricingPage() {
                     </div>
                   </div>
                 ) : freeLaunch ? (
-                  <div className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-sm font-semibold px-3 py-1 rounded-full">
+                  <div className="inline-flex items-center gap-1.5 bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full">
                     <Zap size={12} fill="currentColor" />
                     FREE until {LAUNCH_END_DATE}
                   </div>
@@ -186,7 +186,7 @@ export default function PricingPage() {
               <ul className="space-y-2.5">
                 {plan.features.map((f) => (
                   <li key={f} className="flex items-start gap-2 text-sm text-slate-600">
-                    <CheckCircle size={15} className="text-emerald-500 mt-0.5 shrink-0" />
+                    <CheckCircle size={15} className="text-blue-500 mt-0.5 shrink-0" />
                     {f}
                   </li>
                 ))}
@@ -213,7 +213,7 @@ export default function PricingPage() {
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                 {RESUME_DB.features.map((f) => (
                   <li key={f} className="flex items-center gap-2 text-sm text-slate-300">
-                    <CheckCircle size={14} className="text-emerald-400 shrink-0" />
+                    <CheckCircle size={14} className="text-blue-400 shrink-0" />
                     {f}
                   </li>
                 ))}
@@ -233,7 +233,7 @@ export default function PricingPage() {
                     </div>
                   </div>
                 ) : (
-                  <div className="inline-flex items-center gap-1.5 bg-emerald-600 text-white text-sm font-semibold px-3 py-1 rounded-full mt-2">
+                  <div className="inline-flex items-center gap-1.5 bg-blue-600 text-white text-sm font-semibold px-3 py-1 rounded-full mt-2">
                     <Zap size={12} fill="currentColor" />
                     FREE until {LAUNCH_END_DATE}
                   </div>
@@ -250,7 +250,7 @@ export default function PricingPage() {
         </div>
 
         {/* FAQ note */}
-        <div className="mt-12 bg-emerald-50 border border-emerald-200 rounded-xl p-6 text-center space-y-2">
+        <div className="mt-12 bg-blue-50 border border-blue-200 rounded-xl p-6 text-center space-y-2">
           <p className="font-semibold text-slate-800">
             Questions? We&apos;re happy to help.
           </p>
@@ -259,8 +259,8 @@ export default function PricingPage() {
             cancel any time. Pricing subject to change with notice.
           </p>
           <a
-            href="mailto:hello@bessjobs.com"
-            className="text-sm text-emerald-700 font-medium hover:underline"
+            href="mailto:mason@evjobs.ai"
+            className="text-sm text-blue-700 font-medium hover:underline"
           >
             Contact us →
           </a>

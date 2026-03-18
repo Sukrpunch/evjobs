@@ -1,5 +1,5 @@
 // ============================================================
-// BESSjobs.com — Core Type Definitions
+// evjobs.ai — Core Type Definitions
 // ============================================================
 
 export type JobStatus = 'active' | 'expired' | 'draft' | 'filled';
@@ -8,16 +8,18 @@ export type WorkMode = 'onsite' | 'remote' | 'hybrid';
 export type ExperienceLevel = 'entry' | 'mid' | 'senior' | 'lead' | 'executive';
 
 export type JobCategory =
-  | 'project-development'
-  | 'engineering'
-  | 'operations-maintenance'
-  | 'commissioning'
-  | 'sales-business-development'
-  | 'finance-investment'
-  | 'policy-regulatory'
-  | 'software-controls'
-  | 'supply-chain'
-  | 'other';
+  | 'battery_engineering'
+  | 'power_electronics'
+  | 'charging_infrastructure'
+  | 'ev_software_controls'
+  | 'manufacturing_production'
+  | 'autonomous_systems'
+  | 'vehicle_integration'
+  | 'grid_energy_storage'
+  | 'sales_business_development'
+  | 'program_project_management'
+  | 'supply_chain_procurement'
+  | 'policy_regulatory';
 
 // -------------------------------------------------------
 // Employer
@@ -76,7 +78,7 @@ export interface Candidate {
   resume_url?: string;
   linkedin_url?: string;
   bio?: string;
-  skills: string[];             // BESS-specific skill tags
+  skills: string[];             // EV-specific skill tags
   experience_years?: number;
   desired_job_types: JobType[];
   desired_work_modes: WorkMode[];

@@ -10,16 +10,17 @@ export interface ExtractedProfile {
   experience_years: number | null;
 }
 
-const BESS_SKILLS = [
-  'Battery Management Systems', 'BMS', 'SCADA', 'EMS', 'PCS', 'BESS', 'Battery Storage',
-  'Energy Storage', 'Li-ion', 'LFP', 'NMC', 'Lithium', 'Grid Storage', 'Grid-Scale',
-  'Commissioning', 'Testing', 'O&M', 'Field Service', 'Inverter', 'DC/AC', 'Interconnection',
-  'NFPA 855', 'IFC', 'IEEE', 'ERCOT', 'CAISO', 'PJM', 'MISO', 'ISO-NE',
-  'Project Development', 'Project Management', 'Finance', 'Thermal Management',
-  'Cell Chemistry', 'SOC', 'SOH', 'Modbus', 'CAN bus', 'DNP3', 'IEC 61850',
-  'Arc Flash', 'LOTO', 'OSHA', 'SunSpec', 'Renewable Energy', 'Solar', 'Wind',
-  'Microgrid', 'VPP', 'Virtual Power Plant', 'Demand Response', 'Frequency Regulation',
-  'Site Assessment', 'Construction Management', 'Procurement', 'FAT', 'SAT',
+const EV_SKILLS = [
+  'Battery Pack Design', 'Cell Chemistry', 'BMS', 'Thermal Management', 'Electrification',
+  'CAN bus', 'LIN bus', 'Autosar', 'MATLAB', 'Simulink', 'dSPACE',
+  'DC Fast Charging', 'EVSE', 'SAE J1772', 'CHAdeMO', 'CCS', 'ISO 15118',
+  'Motor Control', 'Inverter Design', 'SiC', 'GaN', 'Power Electronics',
+  'ADAS', 'Sensor Fusion', 'LiDAR', 'Computer Vision', 'ROS',
+  'Manufacturing Engineering', 'NPI', 'PFMEA', 'APQP', 'IATF 16949',
+  'Vehicle Integration', 'Homologation', 'Type Approval',
+  'CATL', 'Panasonic', 'LG Energy', 'Rivian', 'Tesla', 'GM Ultium',
+  'NHTSA', 'FMVSS', 'UN ECE', 'CARB', 'Project Management', 'Supply Chain',
+  'Procurement', 'Testing', 'Commissioning', 'Field Service', 'O&M',
 ];
 
 export async function extractResumeProfile(
@@ -28,7 +29,7 @@ export async function extractResumeProfile(
   fallbackEmail: string,
   fallbackLocation: string,
 ): Promise<ExtractedProfile> {
-  const prompt = `You are an expert BESS (Battery Energy Storage System) industry recruiter. 
+  const prompt = `You are an expert Electric Vehicle (EV) industry recruiter. 
 Extract structured profile data from the following resume text.
 
 Resume text:
@@ -36,21 +37,21 @@ Resume text:
 ${resumeText.slice(0, 8000)}
 ---
 
-Known BESS-relevant skills to look for: ${BESS_SKILLS.slice(0, 30).join(', ')}
+Known EV-relevant skills to look for: ${EV_SKILLS.slice(0, 30).join(', ')}
 
 Return ONLY valid JSON with these exact fields:
 {
   "full_name": "extracted full name or use fallback",
   "location": "city, state if found, else null",
-  "bio": "2-3 sentence professional summary focused on BESS/energy storage experience",
-  "skills": ["array", "of", "relevant", "BESS", "skills", "found"],
+  "bio": "2-3 sentence professional summary focused on EV industry experience",
+  "skills": ["array", "of", "relevant", "EV", "skills", "found"],
   "experience_years": number or null
 }
 
 Rules:
 - full_name: use the name from the resume. Fallback: "${fallbackName}"
 - location: city and state only (e.g. "Austin, TX"). null if not found
-- bio: professional, third-person summary highlighting BESS/energy storage background
+- bio: professional, third-person summary highlighting EV/automotive background
 - skills: extract only relevant technical and domain skills, max 15 items
 - experience_years: total years of professional experience as integer, null if unclear
 - Return ONLY the JSON object, no markdown, no explanation`;

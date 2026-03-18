@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'BESSjobs.com Privacy Policy — how we collect, use, and protect your data.',
+  description: 'evjobs.ai Privacy Policy — how we collect, use, and protect your data.',
 };
 
 const LAST_UPDATED = 'TBD — update before launch';
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         </div>
 
         <p className="text-slate-600 leading-relaxed">
-          BESSjobs.com (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates the BESSjobs.com website and related services
+          evjobs.ai (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates the evjobs.ai website and related services
           (the &quot;Service&quot;). This Privacy Policy explains how we collect, use, disclose, and protect your
           personal information when you use our Service.
         </p>
@@ -58,7 +58,7 @@ export default function PrivacyPage() {
           </p>
           <p>
             You may request removal of your profile at any time by emailing{' '}
-            <a href="mailto:privacy@bessjobs.com" className="text-emerald-700 hover:underline">privacy@bessjobs.com</a>.
+            <a href="mailto:privacy@evjobs.ai" className="text-blue-700 hover:underline">privacy@evjobs.ai</a>.
           </p>
         </Section>
 
@@ -75,7 +75,7 @@ export default function PrivacyPage() {
           <p>
             We retain your information as long as your account is active. You may request deletion of your
             account and associated data at any time by contacting{' '}
-            <a href="mailto:privacy@bessjobs.com" className="text-emerald-700 hover:underline">privacy@bessjobs.com</a>.
+            <a href="mailto:privacy@evjobs.ai" className="text-blue-700 hover:underline">privacy@evjobs.ai</a>.
           </p>
         </Section>
 
@@ -111,7 +111,7 @@ export default function PrivacyPage() {
         <Section title="10. Contact Us">
           <p>
             For privacy-related requests or questions, contact us at{' '}
-            <a href="mailto:privacy@bessjobs.com" className="text-emerald-700 hover:underline">privacy@bessjobs.com</a>.
+            <a href="mailto:privacy@evjobs.ai" className="text-blue-700 hover:underline">privacy@evjobs.ai</a>.
           </p>
         </Section>
       </div>

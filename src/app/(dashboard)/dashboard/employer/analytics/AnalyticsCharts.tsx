@@ -24,7 +24,7 @@ interface Props {
   percentile: number;
 }
 
-const COLORS = ['#059669', '#10b981', '#34d399', '#6ee7b7', '#a7f3d0'];
+const COLORS = ['#2563eb', '#10b981', '#34d399', '#6ee7b7', '#a7f3d0'];
 
 export function AnalyticsCharts({
   viewTrend,
@@ -51,7 +51,7 @@ export function AnalyticsCharts({
                 <circle cx="18" cy="18" r="15.9" fill="none" stroke="#e2e8f0" strokeWidth="3" />
                 <circle
                   cx="18" cy="18" r="15.9" fill="none"
-                  stroke={profileStrength >= 80 ? '#059669' : profileStrength >= 50 ? '#f59e0b' : '#ef4444'}
+                  stroke={profileStrength >= 80 ? '#2563eb' : profileStrength >= 50 ? '#f59e0b' : '#ef4444'}
                   strokeWidth="3"
                   strokeDasharray={`${profileStrength} ${100 - profileStrength}`}
                   strokeLinecap="round"
@@ -62,7 +62,7 @@ export function AnalyticsCharts({
           <div className="space-y-2">
             {strengthItems.map((item) => (
               <div key={item.label} className="flex items-center gap-2 text-sm">
-                <span className={item.done ? 'text-emerald-500' : 'text-slate-300'}>
+                <span className={item.done ? 'text-blue-500' : 'text-slate-300'}>
                   {item.done ? '✓' : '○'}
                 </span>
                 <span className={item.done ? 'text-slate-700' : 'text-slate-400'}>
@@ -77,11 +77,11 @@ export function AnalyticsCharts({
         <div className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-6 flex flex-col justify-between">
           <div>
             <p className="text-sm font-semibold text-slate-400 uppercase tracking-wide">Employer Ranking</p>
-            <p className="text-5xl font-extrabold text-emerald-400 mt-2">
+            <p className="text-5xl font-extrabold text-blue-400 mt-2">
               Top {percentile}%
             </p>
             <p className="text-slate-300 text-sm mt-2">
-              of employers on BESSjobs.com this month
+              of employers on evjobs.ai this month
             </p>
           </div>
           <div className="mt-6 bg-white/10 rounded-xl p-3 text-xs text-slate-300">
@@ -102,8 +102,8 @@ export function AnalyticsCharts({
             <AreaChart data={viewTrend} margin={{ top: 4, right: 4, bottom: 0, left: -20 }}>
               <defs>
                 <linearGradient id="viewGradient" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="#059669" stopOpacity={0.2} />
-                  <stop offset="95%" stopColor="#059669" stopOpacity={0} />
+                  <stop offset="5%" stopColor="#2563eb" stopOpacity={0.2} />
+                  <stop offset="95%" stopColor="#2563eb" stopOpacity={0} />
                 </linearGradient>
               </defs>
               <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" />
@@ -114,7 +114,7 @@ export function AnalyticsCharts({
                 labelStyle={{ fontWeight: 600 }}
               />
               <Area
-                type="monotone" dataKey="views" stroke="#059669"
+                type="monotone" dataKey="views" stroke="#2563eb"
                 strokeWidth={2} fill="url(#viewGradient)" dot={false}
               />
             </AreaChart>
@@ -150,7 +150,7 @@ export function AnalyticsCharts({
             </BarChart>
           </ResponsiveContainer>
           <div className="mt-3 flex items-center gap-4 text-xs text-slate-500">
-            <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-emerald-600 inline-block" /> Views per listing</span>
+            <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-blue-600 inline-block" /> Views per listing</span>
           </div>
         </div>
       )}

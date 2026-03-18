@@ -41,7 +41,7 @@ export default async function ApplicantsPage() {
           <Users size={36} className="text-slate-300 mx-auto" />
           <p className="text-slate-500 font-medium">No applications yet</p>
           <p className="text-sm text-slate-400">Applications will appear here once candidates apply to your listings.</p>
-          <Link href="/dashboard/employer/post" className="inline-block text-sm text-emerald-700 font-medium hover:underline mt-2">
+          <Link href="/dashboard/employer/post" className="inline-block text-sm text-blue-700 font-medium hover:underline mt-2">
             Post a job to start receiving applicants →
           </Link>
         </div>
@@ -73,7 +73,7 @@ export default async function ApplicantsPage() {
                   <td className="px-4 py-3.5">
                     <span className={`text-xs font-semibold px-2.5 py-1 rounded-full capitalize ${
                       app.status === 'submitted' ? 'bg-slate-100 text-slate-600' :
-                      app.status === 'shortlisted' ? 'bg-emerald-100 text-emerald-700' :
+                      app.status === 'shortlisted' ? 'bg-blue-100 text-blue-700' :
                       app.status === 'hired' ? 'bg-blue-100 text-blue-700' :
                       app.status === 'rejected' ? 'bg-red-50 text-red-500' :
                       'bg-slate-100 text-slate-600'
@@ -84,7 +84,7 @@ export default async function ApplicantsPage() {
                   <td className="px-5 py-3.5 text-right">
                     <Link
                       href={`/dashboard/employer/applicants/${app.id}`}
-                      className="inline-flex items-center gap-1 text-xs text-emerald-700 hover:underline font-medium"
+                      className="inline-flex items-center gap-1 text-xs text-blue-700 hover:underline font-medium"
                     >
                       <Eye size={13} /> View
                     </Link>

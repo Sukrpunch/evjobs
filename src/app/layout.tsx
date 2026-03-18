@@ -12,38 +12,38 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: 'BESSjobs.com — Battery Energy Storage Jobs',
-    template: '%s | BESSjobs.com',
+    default: 'evjobs.ai — electric vehicle Jobs',
+    template: '%s | evjobs.ai',
   },
   description:
-    'The #1 job board for the Battery Energy Storage Systems (BESS) industry. Find BESS engineers, project managers, commissioning specialists, and more.',
+    'The #1 job board for the electric vehicle Systems (BESS) industry. Find EV engineers, project managers, commissioning specialists, and more.',
   keywords: [
-    'BESS jobs',
-    'battery energy storage jobs',
+    'EV jobs',
+    'electric vehicle jobs',
     'energy storage careers',
-    'BESS engineer',
+    'EV engineer',
     'battery storage project manager',
     'grid storage jobs',
     'renewable energy jobs',
   ],
   openGraph: {
-    title: 'BESSjobs.com — Battery Energy Storage Jobs',
-    description: 'The #1 job board for the BESS industry.',
-    url: 'https://bessjobs.com',
-    siteName: 'BESSjobs.com',
+    title: 'evjobs.ai — electric vehicle Jobs',
+    description: 'The #1 job board for the EV industry.',
+    url: 'https://evjobs.ai',
+    siteName: 'evjobs.ai',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BESSjobs.com — Battery Energy Storage Jobs',
-    description: 'The #1 job board for the BESS industry.',
+    title: 'evjobs.ai — electric vehicle Jobs',
+    description: 'The #1 job board for the EV industry.',
   },
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'https://bessjobs.com'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'https://evjobs.ai'),
   manifest: '/manifest.webmanifest',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'BESSjobs',
+    title: 'EVjobs.ai',
   },
   icons: {
     icon: [
@@ -64,7 +64,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={geist.variable}>
       <head>
-        <meta name="theme-color" content="#059669" />
+        <meta name="theme-color" content="#2563eb" />
         <meta name="mobile-web-app-capable" content="yes" />
       </head>
       <body className="antialiased min-h-screen flex flex-col">

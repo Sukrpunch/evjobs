@@ -16,14 +16,14 @@ export function JobPostedEmail({ jobTitle, companyName, jobUrl, expiresAt }: Pro
   return (
     <Html>
       <Head />
-      <Preview>Your job "{jobTitle}" is now live on BESSjobs.com</Preview>
+      <Preview>Your job "{jobTitle}" is now live on evjobs.ai</Preview>
       <Tailwind>
         <Body className="bg-slate-50 font-sans">
           <Container className="max-w-xl mx-auto py-10 px-4">
 
             {/* Logo */}
             <Text className="text-xl font-bold text-slate-900 mb-6">
-              BESS<span style={{ color: '#059669' }}>jobs</span>.com
+              BESS<span style={{ color: '#2563eb' }}>jobs</span>.com
             </Text>
 
             <Section className="bg-white rounded-2xl border border-slate-200 p-8 space-y-4">
@@ -33,7 +33,7 @@ export function JobPostedEmail({ jobTitle, companyName, jobUrl, expiresAt }: Pro
 
               <Text className="text-slate-600 mt-3">
                 <strong>{jobTitle}</strong> at <strong>{companyName}</strong> is now
-                live on BESSjobs.com and visible to BESS candidates.
+                live on evjobs.ai and visible to EV candidates.
               </Text>
 
               <Text className="text-slate-500 text-sm">
@@ -43,7 +43,7 @@ export function JobPostedEmail({ jobTitle, companyName, jobUrl, expiresAt }: Pro
 
               <Button
                 href={jobUrl}
-                className="bg-emerald-600 text-white font-semibold px-6 py-3 rounded-xl text-sm block text-center mt-4"
+                className="bg-blue-600 text-white font-semibold px-6 py-3 rounded-xl text-sm block text-center mt-4"
               >
                 View Live Listing →
               </Button>
@@ -51,8 +51,8 @@ export function JobPostedEmail({ jobTitle, companyName, jobUrl, expiresAt }: Pro
 
             <Hr className="border-slate-200 my-6" />
             <Text className="text-xs text-slate-400 text-center">
-              BESSjobs.com · The #1 job board for the BESS industry<br />
-              <a href="https://bessjobs.com/dashboard/employer" style={{ color: '#059669' }}>
+              evjobs.ai · The #1 job board for the EV industry<br />
+              <a href="https://evjobs.ai/dashboard/employer" style={{ color: '#2563eb' }}>
                 Manage your listings
               </a>
             </Text>

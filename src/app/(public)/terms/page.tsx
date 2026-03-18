@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
-  description: 'BESSjobs.com Terms of Service.',
+  description: 'evjobs.ai Terms of Service.',
 };
 
 const LAST_UPDATED = 'TBD — update before launch';
@@ -26,13 +26,13 @@ export default function TermsPage() {
         </div>
 
         <p className="text-slate-600 leading-relaxed">
-          By accessing or using BESSjobs.com (the &quot;Service&quot;), you agree to be bound by these Terms of Service.
+          By accessing or using evjobs.ai (the &quot;Service&quot;), you agree to be bound by these Terms of Service.
           If you do not agree, do not use the Service.
         </p>
 
         <Section title="1. The Service">
           <p>
-            BESSjobs.com is a job board and talent platform for the Battery Energy Storage Systems (BESS) industry.
+            evjobs.ai is a job board and talent platform for the electric vehicle Systems (BESS) industry.
             We connect employers with candidates and provide tools for posting jobs, managing applications,
             and accessing a candidate database.
           </p>
@@ -94,7 +94,7 @@ export default function TermsPage() {
 
         <Section title="8. Intellectual Property">
           <p>
-            All content, trademarks, and technology on BESSjobs.com are owned by or licensed to us.
+            All content, trademarks, and technology on evjobs.ai are owned by or licensed to us.
             User-submitted content (job listings, profiles) remains the property of the submitter,
             but you grant us a license to display it on the Service.
           </p>
@@ -110,7 +110,7 @@ export default function TermsPage() {
 
         <Section title="10. Limitation of Liability">
           <p>
-            To the fullest extent permitted by law, BESSjobs.com shall not be liable for any indirect,
+            To the fullest extent permitted by law, evjobs.ai shall not be liable for any indirect,
             incidental, or consequential damages arising from your use of the Service.
           </p>
         </Section>
@@ -125,7 +125,7 @@ export default function TermsPage() {
         <Section title="12. Contact">
           <p>
             Questions about these Terms? Email us at{' '}
-            <a href="mailto:legal@bessjobs.com" className="text-emerald-700 hover:underline">legal@bessjobs.com</a>.
+            <a href="mailto:legal@evjobs.ai" className="text-blue-700 hover:underline">legal@evjobs.ai</a>.
           </p>
         </Section>
       </div>

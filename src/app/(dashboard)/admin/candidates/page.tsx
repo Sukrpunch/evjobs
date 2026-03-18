@@ -29,7 +29,7 @@ export default async function AdminCandidatesPage({
           <p className="text-slate-500 text-sm mt-0.5">{candidates?.length ?? 0} profiles in database</p>
         </div>
         <Link href="/admin/candidates/new"
-          className="flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm transition-colors">
+          className="flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2.5 rounded-xl text-sm transition-colors">
           <PlusCircle size={16} /> Add Profile
         </Link>
       </div>
@@ -39,7 +39,7 @@ export default async function AdminCandidatesPage({
         <div className="relative flex-1">
           <Search size={15} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
           <input type="text" name="q" defaultValue={q}
-            className="w-full pl-9 pr-4 py-2.5 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 bg-white"
+            className="w-full pl-9 pr-4 py-2.5 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
             placeholder="Search by name..." />
         </div>
         <button type="submit" className="bg-slate-900 text-white font-medium px-4 py-2.5 rounded-lg text-sm">Search</button>
@@ -52,7 +52,7 @@ export default async function AdminCandidatesPage({
             <p className="text-slate-500 font-medium">No candidates yet</p>
             <p className="text-sm text-slate-400">Add profiles manually from submitted resumes.</p>
             <Link href="/admin/candidates/new"
-              className="inline-flex items-center gap-2 bg-emerald-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-emerald-700 transition-colors text-sm">
+              className="inline-flex items-center gap-2 bg-blue-600 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-blue-700 transition-colors text-sm">
               <PlusCircle size={15} /> Add First Candidate
             </Link>
           </div>
@@ -80,7 +80,7 @@ export default async function AdminCandidatesPage({
                   </td>
                   <td className="px-4 py-3.5">
                     <span className={`text-xs font-semibold px-2 py-0.5 rounded-full ${
-                      c.profile_visible ? 'bg-emerald-100 text-emerald-700' : 'bg-slate-100 text-slate-500'}`}>
+                      c.profile_visible ? 'bg-blue-100 text-blue-700' : 'bg-slate-100 text-slate-500'}`}>
                       {c.profile_visible ? 'Yes' : 'Hidden'}
                     </span>
                   </td>
@@ -93,7 +93,7 @@ export default async function AdminCandidatesPage({
                         </a>
                       )}
                       <Link href={`/admin/candidates/${c.id}/edit`}
-                        className="text-slate-400 hover:text-emerald-700 transition-colors" title="Edit">
+                        className="text-slate-400 hover:text-blue-700 transition-colors" title="Edit">
                         <Edit size={15} />
                       </Link>
                     </div>

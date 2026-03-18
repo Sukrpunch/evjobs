@@ -19,27 +19,27 @@ export interface RolePage {
 }
 
 const ALL_ROLES: RolePage[] = [
-  // ── BESS Project Manager ──────────────────────────────────────
+  // ── EV Project Manager ──────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-project-manager-jobs',
-    title: 'BESS Project Manager Jobs — Battery Energy Storage PM Careers',
+    title: 'EV Project Manager Jobs — electric vehicle PM Careers',
     metaDescription:
-      'Browse BESS Project Manager jobs. Find battery energy storage project management roles across the US — utility-scale, C&I, and behind-the-meter projects.',
-    heroTitle: 'BESS Project Manager Jobs',
+      'Browse EV Project Manager jobs. Find electric vehicle project management roles across the US — utility-scale, C&I, and behind-the-meter projects.',
+    heroTitle: 'EV Project Manager Jobs',
     heroSubtitle:
-      'Lead utility-scale and commercial battery energy storage projects from development through COD.',
-    category: 'project-development',
+      'Lead utility-scale and commercial electric vehicle projects from development through COD.',
+    category: 'program_project_management',
     about: [
-      'A BESS Project Manager oversees the full lifecycle of battery energy storage projects — from site acquisition and permitting through EPC contracting, construction, commissioning, and commercial operation. They serve as the primary interface between developers, utilities, contractors, equipment vendors, and offtakers, keeping complex, multi-stakeholder projects on schedule and within budget.',
-      'As the BESS market matures across ERCOT, CAISO, PJM, and other ISO markets, experienced project managers are among the most sought-after professionals in the industry. A skilled BESS PM understands not just construction management, but the nuances of interconnection processes, BESS-specific commissioning requirements, NFPA 855 compliance, and the operational characteristics of lithium-ion battery systems.',
-      'BESS Project Managers typically work for independent power producers, utilities, developers, EPC contractors, or O&M service providers. The role demands technical literacy combined with strong commercial acumen and the ability to manage competing priorities across long project timelines.',
+      'A EV Project Manager oversees the full lifecycle of electric vehicle projects — from site acquisition and permitting through EPC contracting, construction, commissioning, and commercial operation. They serve as the primary interface between developers, utilities, contractors, equipment vendors, and offtakers, keeping complex, multi-stakeholder projects on schedule and within budget.',
+      'As the EV market matures across ERCOT, CAISO, PJM, and other ISO markets, experienced project managers are among the most sought-after professionals in the industry. A skilled EV PM understands not just construction management, but the nuances of interconnection processes, BESS-specific commissioning requirements, NFPA 855 compliance, and the operational characteristics of lithium-ion battery systems.',
+      'EV Project Managers typically work for independent power producers, utilities, developers, EPC contractors, or O&M service providers. The role demands technical literacy combined with strong commercial acumen and the ability to manage competing priorities across long project timelines.',
     ],
     responsibilities: [
       'Manage project schedules, budgets, risk registers, and change orders from NTP through COD',
       'Coordinate interconnection studies, utility agreements, and grid code compliance',
       'Lead EPC contractor selection, negotiation, and performance management',
-      'Oversee BESS system procurement — battery packs, PCS, BMS, EMS/SCADA',
+      'Oversee EV system procurement — battery packs, PCS, BMS, EMS/SCADA',
       'Drive commissioning, performance testing, and PTO milestone tracking',
       'Interface with AHJs, fire marshals, and building departments on NFPA 855 compliance',
       'Manage landowner relationships, easements, and site access agreements',
@@ -48,7 +48,7 @@ const ALL_ROLES: RolePage[] = [
       'Support project finance, lender diligence, and independent engineer reviews',
     ],
     skills: [
-      'Utility-scale BESS or solar+storage project management',
+      'Utility-scale EV or solar+storage project management',
       'ISO interconnection processes (ERCOT, CAISO, PJM, MISO)',
       'EPC contract management and claims avoidance',
       'NFPA 855, IFC, and local fire code requirements',
@@ -67,7 +67,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$110,000 – $185,000',
     salaryNote:
-      'BESS Project Managers typically earn $110,000–$185,000 annually depending on project scale, experience, and geography. Senior PMs at major developers or contractors can exceed $200,000 with bonuses and equity.',
+      'EV Project Managers typically earn $110,000–$185,000 annually depending on project scale, experience, and geography. Senior PMs at major developers or contractors can exceed $200,000 with bonuses and equity.',
     careerPath: [
       { level: '1', title: 'Project Coordinator / Associate PM' },
       { level: '2', title: 'Project Manager' },
@@ -76,31 +76,31 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Development / Operations' },
     ],
     relatedRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Commissioning Manager', slug: 'bess-commissioning-manager-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS O&M Manager', slug: 'bess-operations-maintenance-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Commissioning Manager', slug: 'bess-commissioning-manager-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV O&M Manager', slug: 'bess-operations-maintenance-jobs' },
     ],
   },
 
-  // ── BESS Systems Engineer ─────────────────────────────────────
+  // ── EV Systems Engineer ─────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-systems-engineer-jobs',
-    title: 'BESS Systems Engineer Jobs — Battery Energy Storage Engineering Careers',
+    title: 'EV Systems Engineer Jobs — electric vehicle Engineering Careers',
     metaDescription:
-      'Browse BESS Systems Engineer jobs. Find battery energy storage systems engineering roles — integration, design, BMS, PCS, and grid-scale storage projects across the US.',
-    heroTitle: 'BESS Systems Engineer Jobs',
+      'Browse EV Systems Engineer jobs. Find electric vehicle systems engineering roles — integration, design, BMS, PCS, and grid-scale storage projects across the US.',
+    heroTitle: 'EV Systems Engineer Jobs',
     heroSubtitle:
-      'Design, integrate, and optimize battery energy storage systems at grid scale.',
-    category: 'engineering',
+      'Design, integrate, and optimize electric vehicle systems at grid scale.',
+    category: 'battery_engineering',
     about: [
-      'A BESS Systems Engineer is responsible for the technical design, integration, and optimization of battery energy storage systems — from component selection and system architecture through factory acceptance testing, site commissioning, and performance validation. They sit at the intersection of electrical engineering, battery technology, power electronics, and grid operations.',
-      'BESS Systems Engineers work closely with OEMs, EPC contractors, utilities, and project developers to ensure that battery, PCS, BMS, EMS, and balance-of-plant components are specified correctly and integrated seamlessly. They develop system design packages, interface control documents, and commissioning test procedures that define how the system will perform across its entire operational life.',
-      'As battery technology evolves rapidly — with LFP increasingly dominant at utility scale and new chemistries emerging — BESS Systems Engineers must maintain deep technical knowledge while also understanding the commercial and regulatory context in which these systems operate. This is one of the most technically demanding and well-compensated roles in the energy storage industry.',
+      'A EV Systems Engineer is responsible for the technical design, integration, and optimization of electric vehicle systems — from component selection and system architecture through factory acceptance testing, site commissioning, and performance validation. They sit at the intersection of electrical engineering, battery technology, power electronics, and grid operations.',
+      'EV Systems Engineers work closely with OEMs, EPC contractors, utilities, and project developers to ensure that battery, PCS, BMS, EMS, and balance-of-plant components are specified correctly and integrated seamlessly. They develop system design packages, interface control documents, and commissioning test procedures that define how the system will perform across its entire operational life.',
+      'As battery technology evolves rapidly — with LFP increasingly dominant at utility scale and new chemistries emerging — EV Systems Engineers must maintain deep technical knowledge while also understanding the commercial and regulatory context in which these systems operate. This is one of the most technically demanding and well-compensated roles in the energy storage industry.',
     ],
     responsibilities: [
-      'Develop BESS system architecture, single-line diagrams, and design basis documents',
+      'Develop EV system architecture, single-line diagrams, and design basis documents',
       'Specify battery packs, PCS (inverters), BMS, EMS/SCADA, and BOP equipment',
       'Prepare interface control documents (ICDs) between system components',
       'Lead factory acceptance testing (FAT) at battery and PCS vendor facilities',
@@ -113,7 +113,7 @@ const ALL_ROLES: RolePage[] = [
       'Provide technical support during warranty claims and performance guarantee disputes',
     ],
     skills: [
-      'Battery energy storage system architecture and design',
+      'electric vehicle system architecture and design',
       'LFP, NMC, and NaS battery chemistry fundamentals',
       'Power conversion systems (PCS) — grid-forming and grid-following inverters',
       'Battery Management Systems (BMS) and Energy Management Systems (EMS)',
@@ -129,11 +129,11 @@ const ALL_ROLES: RolePage[] = [
       'Hands-on experience with utility-scale battery storage systems (20 MW+ preferred)',
       'Familiarity with IEEE 1547, IEEE 2030.2, and IEC 62933 standards',
       'PE license preferred',
-      'Experience with major BESS OEMs (CATL, BYD, Fluence, Tesla, Wärtsilä, etc.)',
+      'Experience with major EV OEMs (CATL, BYD, Fluence, Tesla, Wärtsilä, etc.)',
     ],
     salaryRange: '$115,000 – $190,000',
     salaryNote:
-      'BESS Systems Engineers command premium compensation given the specialized skillset required. Expect $115,000–$190,000 base salary with bonuses, particularly at OEMs, IPPs, and engineering consultancies. Senior and principal-level engineers regularly exceed $200,000 total compensation.',
+      'EV Systems Engineers command premium compensation given the specialized skillset required. Expect $115,000–$190,000 base salary with bonuses, particularly at OEMs, IPPs, and engineering consultancies. Senior and principal-level engineers regularly exceed $200,000 total compensation.',
     careerPath: [
       { level: '1', title: 'Associate / Junior Systems Engineer' },
       { level: '2', title: 'Systems Engineer' },
@@ -142,28 +142,28 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'Director of Engineering / CTO' },
     ],
     relatedRoles: [
-      { label: 'BESS Controls Engineer', slug: 'bess-controls-engineer-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Controls Engineer', slug: 'bess-controls-engineer-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
     ],
   },
 
-  // ── BESS Commissioning Engineer ───────────────────────────────
+  // ── EV Commissioning Engineer ───────────────────────────────
   {
     type: 'role',
     slug: 'bess-commissioning-engineer-jobs',
-    title: 'BESS Commissioning Engineer Jobs — Battery Storage Commissioning Careers',
+    title: 'EV Commissioning Engineer Jobs — Battery Storage Commissioning Careers',
     metaDescription:
-      'Browse BESS Commissioning Engineer jobs. Find battery energy storage commissioning roles — FAT, SAT, startup, and grid integration across the US.',
-    heroTitle: 'BESS Commissioning Engineer Jobs',
+      'Browse EV Commissioning Engineer jobs. Find electric vehicle commissioning roles — FAT, SAT, startup, and grid integration across the US.',
+    heroTitle: 'EV Commissioning Engineer Jobs',
     heroSubtitle:
-      'Bring utility-scale battery energy storage systems online — from FAT to PTO.',
-    category: 'commissioning',
+      'Bring utility-scale electric vehicle systems online — from FAT to PTO.',
+    category: 'manufacturing_production',
     about: [
-      'A BESS Commissioning Engineer is responsible for verifying that battery energy storage systems are installed, integrated, and operating in full compliance with design specifications, manufacturer requirements, and applicable standards before they are handed over for commercial operation. The role spans factory acceptance testing (FAT) at vendor facilities through site acceptance testing (SAT) and grid integration testing at the project site.',
-      'Commissioning Engineers work at the critical intersection of design intent and physical reality — they are the last line of defense before a project goes live. In the BESS space, this means testing battery strings, verifying BMS/PCS/EMS integration, confirming fire suppression and safety system operation, and demonstrating performance guarantees to the offtaker or utility.',
-      'The BESS commissioning market has grown dramatically as gigawatts of storage come online across the US. Experienced commissioning engineers are in extremely high demand, with many working across multiple simultaneous projects and traveling frequently.',
+      'A EV Commissioning Engineer is responsible for verifying that electric vehicle systems are installed, integrated, and operating in full compliance with design specifications, manufacturer requirements, and applicable standards before they are handed over for commercial operation. The role spans factory acceptance testing (FAT) at vendor facilities through site acceptance testing (SAT) and grid integration testing at the project site.',
+      'Commissioning Engineers work at the critical intersection of design intent and physical reality — they are the last line of defense before a project goes live. In the EV space, this means testing battery strings, verifying BMS/PCS/EMS integration, confirming fire suppression and safety system operation, and demonstrating performance guarantees to the offtaker or utility.',
+      'The EV commissioning market has grown dramatically as gigawatts of storage come online across the US. Experienced commissioning engineers are in extremely high demand, with many working across multiple simultaneous projects and traveling frequently.',
     ],
     responsibilities: [
       'Develop and execute FAT procedures at battery pack and PCS manufacturer facilities',
@@ -178,7 +178,7 @@ const ALL_ROLES: RolePage[] = [
       'Provide technical support during initial operational period and warranty',
     ],
     skills: [
-      'BESS commissioning — FAT, SAT, and integrated system testing',
+      'EV commissioning — FAT, SAT, and integrated system testing',
       'BMS and PCS configuration, parameterization, and testing',
       'DC electrical systems — battery string testing, insulation resistance, arc flash',
       'Protection relay testing (SEL, ABB, GE) and coordination studies',
@@ -191,13 +191,13 @@ const ALL_ROLES: RolePage[] = [
       "Bachelor's degree in Electrical Engineering or related technical field",
       '3+ years of commissioning experience in BESS, solar, or substation environments',
       'OSHA 30 certification required; NFPA 70E preferred',
-      'Experience with major BESS OEMs and PCS vendors',
+      'Experience with major EV OEMs and PCS vendors',
       'Ability to read and interpret single-line diagrams, protection coordination studies, and technical manuals',
       'Willingness to travel up to 75%',
     ],
     salaryRange: '$95,000 – $165,000',
     salaryNote:
-      'BESS Commissioning Engineers typically earn $95,000–$165,000 annually. Per diem, travel allowances, and project bonuses often add significant compensation above base salary. Contract/1099 rates range from $75–$150/hour.',
+      'EV Commissioning Engineers typically earn $95,000–$165,000 annually. Per diem, travel allowances, and project bonuses often add significant compensation above base salary. Contract/1099 rates range from $75–$150/hour.',
     careerPath: [
       { level: '1', title: 'Commissioning Technician' },
       { level: '2', title: 'Commissioning Engineer' },
@@ -206,28 +206,28 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'Director of Commissioning / Technical Services' },
     ],
     relatedRoles: [
-      { label: 'BESS Commissioning Manager', slug: 'bess-commissioning-manager-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Field Technician', slug: 'bess-field-technician-jobs' },
-      { label: 'BESS Controls Engineer', slug: 'bess-controls-engineer-jobs' },
+      { label: 'EV Commissioning Manager', slug: 'bess-commissioning-manager-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Field Technician', slug: 'bess-field-technician-jobs' },
+      { label: 'EV Controls Engineer', slug: 'bess-controls-engineer-jobs' },
     ],
   },
 
-  // ── BESS Commissioning Manager ────────────────────────────────
+  // ── EV Commissioning Manager ────────────────────────────────
   {
     type: 'role',
     slug: 'bess-commissioning-manager-jobs',
-    title: 'BESS Commissioning Manager Jobs — Battery Storage Commissioning Leadership',
+    title: 'EV Commissioning Manager Jobs — Battery Storage Commissioning Leadership',
     metaDescription:
-      'Browse BESS Commissioning Manager jobs. Lead commissioning teams on utility-scale battery energy storage projects across the US.',
-    heroTitle: 'BESS Commissioning Manager Jobs',
+      'Browse EV Commissioning Manager jobs. Lead commissioning teams on utility-scale electric vehicle projects across the US.',
+    heroTitle: 'EV Commissioning Manager Jobs',
     heroSubtitle:
-      'Lead commissioning operations across a portfolio of utility-scale BESS projects.',
-    category: 'commissioning',
+      'Lead commissioning operations across a portfolio of utility-scale EV projects.',
+    category: 'manufacturing_production',
     about: [
-      'A BESS Commissioning Manager leads the end-to-end commissioning function for battery energy storage projects — managing teams of commissioning engineers and technicians, coordinating with EPC contractors and OEMs, and ensuring that projects achieve commercial operation on schedule and in compliance with all technical, regulatory, and contractual requirements.',
+      'A EV Commissioning Manager leads the end-to-end commissioning function for electric vehicle projects — managing teams of commissioning engineers and technicians, coordinating with EPC contractors and OEMs, and ensuring that projects achieve commercial operation on schedule and in compliance with all technical, regulatory, and contractual requirements.',
       'Unlike a Commissioning Engineer who is hands-on with individual systems, the Commissioning Manager operates at a program level — developing commissioning standards, managing multiple simultaneous project commissioning efforts, interfacing with project management and development teams, and serving as the primary technical authority during grid integration and performance testing.',
-      'As BESS project pipelines have expanded dramatically, experienced Commissioning Managers capable of scaling commissioning operations across dozens of projects per year are among the most valuable professionals in the industry.',
+      'As EV project pipelines have expanded dramatically, experienced Commissioning Managers capable of scaling commissioning operations across dozens of projects per year are among the most valuable professionals in the industry.',
     ],
     responsibilities: [
       'Lead and manage a team of commissioning engineers and technicians across multiple projects',
@@ -242,7 +242,7 @@ const ALL_ROLES: RolePage[] = [
       'Support contract negotiations with commissioning subcontractors',
     ],
     skills: [
-      'BESS commissioning program management — multiple simultaneous projects',
+      'EV commissioning program management — multiple simultaneous projects',
       'Team leadership and commissioning subcontractor management',
       'Deep technical knowledge of battery, PCS, BMS, and EMS systems',
       'Grid integration and protection testing coordination with utilities',
@@ -252,14 +252,14 @@ const ALL_ROLES: RolePage[] = [
     ],
     qualifications: [
       "Bachelor's degree in Electrical Engineering or related field",
-      '7+ years of experience in BESS or energy commissioning, including 2+ years in a leadership role',
+      '7+ years of experience in EV or energy commissioning, including 2+ years in a leadership role',
       'Demonstrated experience managing commissioning across multiple simultaneous large-scale projects',
       'Strong knowledge of utility interconnection and protection requirements',
       'OSHA 30 required; PMP preferred',
     ],
     salaryRange: '$130,000 – $210,000',
     salaryNote:
-      'BESS Commissioning Managers typically earn $130,000–$210,000+ with bonuses. Those managing large national portfolios or employed by top-tier developers often see total compensation well above this range.',
+      'EV Commissioning Managers typically earn $130,000–$210,000+ with bonuses. Those managing large national portfolios or employed by top-tier developers often see total compensation well above this range.',
     careerPath: [
       { level: '1', title: 'Commissioning Engineer' },
       { level: '2', title: 'Senior Commissioning Engineer' },
@@ -268,28 +268,28 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Technical Services / Operations' },
     ],
     relatedRoles: [
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS O&M Manager', slug: 'bess-operations-maintenance-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV O&M Manager', slug: 'bess-operations-maintenance-jobs' },
     ],
   },
 
-  // ── BESS Field Technician ─────────────────────────────────────
+  // ── EV Field Technician ─────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-field-technician-jobs',
-    title: 'BESS Field Technician Jobs — Battery Storage Service Technician Careers',
+    title: 'EV Field Technician Jobs — Battery Storage Service Technician Careers',
     metaDescription:
-      'Browse BESS Field Technician and Service Technician jobs. Find battery energy storage O&M technician roles across the US — preventive maintenance, troubleshooting, and corrective work.',
-    heroTitle: 'BESS Field Technician Jobs',
+      'Browse EV Field Technician and Service Technician jobs. Find electric vehicle O&M technician roles across the US — preventive maintenance, troubleshooting, and corrective work.',
+    heroTitle: 'EV Field Technician Jobs',
     heroSubtitle:
-      'Keep utility-scale and C&I battery energy storage systems running at peak performance.',
-    category: 'operations-maintenance',
+      'Keep utility-scale and C&I electric vehicle systems running at peak performance.',
+    category: 'manufacturing_production',
     about: [
-      'BESS Field Technicians are the skilled tradespeople who keep battery energy storage systems operating safely and reliably in the field. They perform preventive maintenance, respond to alarms and faults, execute corrective maintenance, and conduct performance inspections on utility-scale and commercial battery storage systems.',
-      'The role requires a combination of electrical knowledge, comfort working with high-voltage DC systems, familiarity with BMS and SCADA interfaces, and strong safety discipline. BESS Field Technicians often work alone or in small crews at remote sites, requiring self-sufficiency and excellent troubleshooting skills.',
-      'As the installed base of BESS systems across the US grows rapidly, the demand for qualified field technicians has far outpaced supply. Technicians with BESS-specific experience — particularly those familiar with LFP systems and major OEM platforms — command strong wages and have exceptional job security.',
+      'EV Field Technicians are the skilled tradespeople who keep electric vehicle systems operating safely and reliably in the field. They perform preventive maintenance, respond to alarms and faults, execute corrective maintenance, and conduct performance inspections on utility-scale and commercial battery storage systems.',
+      'The role requires a combination of electrical knowledge, comfort working with high-voltage DC systems, familiarity with BMS and SCADA interfaces, and strong safety discipline. EV Field Technicians often work alone or in small crews at remote sites, requiring self-sufficiency and excellent troubleshooting skills.',
+      'As the installed base of EV systems across the US grows rapidly, the demand for qualified field technicians has far outpaced supply. Technicians with BESS-specific experience — particularly those familiar with LFP systems and major OEM platforms — command strong wages and have exceptional job security.',
     ],
     responsibilities: [
       'Perform scheduled preventive maintenance per OEM maintenance plans and O&M agreements',
@@ -323,7 +323,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$55,000 – $95,000',
     salaryNote:
-      'BESS Field Technicians typically earn $55,000–$95,000 annually depending on experience and location. Lead technicians and those with specialized OEM certifications often earn at the top of this range. Many positions include vehicle allowance, per diem, and overtime.',
+      'EV Field Technicians typically earn $55,000–$95,000 annually depending on experience and location. Lead technicians and those with specialized OEM certifications often earn at the top of this range. Many positions include vehicle allowance, per diem, and overtime.',
     careerPath: [
       { level: '1', title: 'Junior / Entry-Level Field Technician' },
       { level: '2', title: 'Field Technician' },
@@ -332,30 +332,30 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'O&M Manager / Regional Manager' },
     ],
     relatedRoles: [
-      { label: 'BESS O&M Manager', slug: 'bess-operations-maintenance-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS Controls Engineer', slug: 'bess-controls-engineer-jobs' },
+      { label: 'EV O&M Manager', slug: 'bess-operations-maintenance-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV Controls Engineer', slug: 'bess-controls-engineer-jobs' },
     ],
   },
 
-  // ── BESS Project Developer ────────────────────────────────────
+  // ── EV Project Developer ────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-project-developer-jobs',
-    title: 'BESS Project Developer Jobs — Battery Energy Storage Development Careers',
+    title: 'EV Project Developer Jobs — electric vehicle Development Careers',
     metaDescription:
-      'Browse BESS Project Developer jobs. Find battery energy storage development roles — site control, interconnection, permitting, and offtake across the US.',
-    heroTitle: 'BESS Project Developer Jobs',
+      'Browse EV Project Developer jobs. Find electric vehicle development roles — site control, interconnection, permitting, and offtake across the US.',
+    heroTitle: 'EV Project Developer Jobs',
     heroSubtitle:
-      'Originate and advance battery energy storage projects from greenfield through NTP.',
-    category: 'project-development',
+      'Originate and advance electric vehicle projects from greenfield through NTP.',
+    category: 'program_project_management',
     about: [
-      'A BESS Project Developer identifies, originates, and advances battery energy storage projects from initial opportunity through notice to proceed (NTP) — securing site control, navigating the interconnection queue, obtaining permits, and structuring offtake agreements or merchant revenue strategies. They are the entrepreneurs of the BESS industry, turning grid needs and market signals into investable projects.',
-      'Development requires a unique combination of skills: market intelligence to identify where storage is needed, real estate acumen to secure sites, regulatory expertise to navigate permitting and interconnection, and financial fluency to structure deals that attract capital. The best developers understand the technical requirements of BESS systems deeply enough to site projects correctly and avoid costly late-stage redesigns.',
-      'As the US storage market has accelerated — driven by IRA incentives, state mandates, and the retirement of thermal generation — BESS developers with proven track records and active project pipelines are extraordinarily valuable. Experienced developers often receive equity participation in the projects they originate.',
+      'A EV Project Developer identifies, originates, and advances electric vehicle projects from initial opportunity through notice to proceed (NTP) — securing site control, navigating the interconnection queue, obtaining permits, and structuring offtake agreements or merchant revenue strategies. They are the entrepreneurs of the EV industry, turning grid needs and market signals into investable projects.',
+      'Development requires a unique combination of skills: market intelligence to identify where storage is needed, real estate acumen to secure sites, regulatory expertise to navigate permitting and interconnection, and financial fluency to structure deals that attract capital. The best developers understand the technical requirements of EV systems deeply enough to site projects correctly and avoid costly late-stage redesigns.',
+      'As the US storage market has accelerated — driven by IRA incentives, state mandates, and the retirement of thermal generation — EV developers with proven track records and active project pipelines are extraordinarily valuable. Experienced developers often receive equity participation in the projects they originate.',
     ],
     responsibilities: [
-      'Identify and screen sites for BESS development based on grid constraints, land availability, and market economics',
+      'Identify and screen sites for EV development based on grid constraints, land availability, and market economics',
       'Negotiate site control agreements — leases, purchase options, and easements',
       'Submit and manage interconnection applications across ERCOT, CAISO, PJM, MISO, and other ISOs',
       'Lead environmental studies, permitting, and AHJ approvals at local, state, and federal levels',
@@ -385,7 +385,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$100,000 – $180,000',
     salaryNote:
-      'BESS Project Developers typically earn $100,000–$180,000 in base salary with significant upside through project bonuses, carried interest, and equity participation. Senior developers at top-tier IPPs can see total compensation well above $250,000.',
+      'EV Project Developers typically earn $100,000–$180,000 in base salary with significant upside through project bonuses, carried interest, and equity participation. Senior developers at top-tier IPPs can see total compensation well above $250,000.',
     careerPath: [
       { level: '1', title: 'Development Analyst / Associate' },
       { level: '2', title: 'Project Developer' },
@@ -394,37 +394,37 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Development / Chief Development Officer' },
     ],
     relatedRoles: [
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
     ],
   },
 
-  // ── BESS Controls Engineer ────────────────────────────────────
+  // ── EV Controls Engineer ────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-controls-engineer-jobs',
-    title: 'BESS Controls Engineer Jobs — Battery Storage SCADA & Controls Careers',
+    title: 'EV Controls Engineer Jobs — Battery Storage SCADA & Controls Careers',
     metaDescription:
-      'Browse BESS Controls Engineer jobs. Find battery energy storage controls, SCADA, EMS, and software engineering roles across the US.',
-    heroTitle: 'BESS Controls Engineer Jobs',
+      'Browse EV Controls Engineer jobs. Find electric vehicle controls, SCADA, EMS, and software engineering roles across the US.',
+    heroTitle: 'EV Controls Engineer Jobs',
     heroSubtitle:
-      'Design and deploy the control systems that optimize and protect battery energy storage assets.',
-    category: 'software-controls',
+      'Design and deploy the control systems that optimize and protect electric vehicle assets.',
+    category: 'ev_software_controls',
     about: [
-      'A BESS Controls Engineer designs, programs, and deploys the control systems — including SCADA, EMS, PLC, and protection relays — that manage how battery energy storage systems charge, discharge, respond to grid signals, and protect themselves and the grid from faults. They are the software and automation backbone of the modern BESS project.',
+      'A EV Controls Engineer designs, programs, and deploys the control systems — including SCADA, EMS, PLC, and protection relays — that manage how electric vehicle systems charge, discharge, respond to grid signals, and protect themselves and the grid from faults. They are the software and automation backbone of the modern EV project.',
       'Controls Engineers work closely with systems engineers, commissioning teams, and operations staff to ensure that automated dispatch strategies, frequency response algorithms, and protection schemes are correctly implemented and validated. They often develop custom HMI interfaces, historian configurations, and remote monitoring dashboards that allow operators to manage assets across a portfolio.',
-      'As BESS systems become increasingly sophisticated — participating in ancillary services markets, providing grid-forming inertia, and integrating with co-located renewables — the role of the Controls Engineer has become central to maximizing the value and reliability of storage assets.',
+      'As EV systems become increasingly sophisticated — participating in ancillary services markets, providing grid-forming inertia, and integrating with co-located renewables — the role of the Controls Engineer has become central to maximizing the value and reliability of storage assets.',
     ],
     responsibilities: [
-      'Design and program EMS/SCADA systems for BESS dispatch and optimization',
+      'Design and program EMS/SCADA systems for EV dispatch and optimization',
       'Configure BMS communications interfaces (CANbus, Modbus, DNP3, IEC 61850)',
       'Develop and test PLC programs for BOP equipment control and sequencing',
       'Configure protection relay settings in coordination with systems and commissioning engineers',
       'Design HMI screens and operator interfaces for local and remote monitoring',
       'Implement grid services algorithms — frequency regulation, voltage support, peak shaving',
-      'Integrate BESS systems with utility SCADA and ISO/RTO market systems',
+      'Integrate EV systems with utility SCADA and ISO/RTO market systems',
       'Develop cybersecurity controls per NERC CIP or equivalent requirements',
       'Support factory and site acceptance testing of control systems',
       'Provide controls support during commissioning and operational troubleshooting',
@@ -442,13 +442,13 @@ const ALL_ROLES: RolePage[] = [
     qualifications: [
       "Bachelor's degree in Electrical Engineering, Computer Engineering, or Controls Engineering",
       '3+ years of experience in BESS, power systems, or industrial controls',
-      'Experience with utility-scale BESS or renewable energy control systems preferred',
+      'Experience with utility-scale EV or renewable energy control systems preferred',
       'Understanding of ISO/RTO market participation and telemetry requirements',
       'Ability to read electrical schematics and protection relay diagrams',
     ],
     salaryRange: '$100,000 – $175,000',
     salaryNote:
-      'BESS Controls Engineers earn $100,000–$175,000 depending on experience and platform expertise. Those with deep ISO/RTO integration or grid-forming inverter experience command the highest compensation.',
+      'EV Controls Engineers earn $100,000–$175,000 depending on experience and platform expertise. Those with deep ISO/RTO integration or grid-forming inverter experience command the highest compensation.',
     careerPath: [
       { level: '1', title: 'Controls / SCADA Technician' },
       { level: '2', title: 'Controls Engineer' },
@@ -457,30 +457,30 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'Director of Controls & Digital' },
     ],
     relatedRoles: [
-      { label: 'BESS Systems Engineer', slug: 'bess-systems-engineer-jobs' },
-      { label: 'BESS Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
-      { label: 'BESS O&M Manager', slug: 'bess-operations-maintenance-jobs' },
+      { label: 'EV Systems Engineer', slug: 'bess-systems-engineer-jobs' },
+      { label: 'EV Commissioning Engineer', slug: 'bess-commissioning-engineer-jobs' },
+      { label: 'EV O&M Manager', slug: 'bess-operations-maintenance-jobs' },
     ],
   },
 
-  // ── BESS O&M Manager ──────────────────────────────────────────
+  // ── EV O&M Manager ──────────────────────────────────────────
   {
     type: 'role',
     slug: 'bess-operations-maintenance-jobs',
-    title: 'BESS O&M Manager Jobs — Battery Storage Operations & Maintenance Careers',
+    title: 'EV O&M Manager Jobs — Battery Storage Operations & Maintenance Careers',
     metaDescription:
-      'Browse BESS O&M Manager jobs. Find battery energy storage operations and maintenance leadership roles across the US.',
-    heroTitle: 'BESS O&M Manager Jobs',
+      'Browse EV O&M Manager jobs. Find electric vehicle operations and maintenance leadership roles across the US.',
+    heroTitle: 'EV O&M Manager Jobs',
     heroSubtitle:
-      'Maximize availability, safety, and performance of operational battery energy storage assets.',
-    category: 'operations-maintenance',
+      'Maximize availability, safety, and performance of operational electric vehicle assets.',
+    category: 'manufacturing_production',
     about: [
-      'A BESS Operations & Maintenance (O&M) Manager oversees the safe, reliable, and efficient operation of battery energy storage systems after they reach commercial operation. They manage O&M teams, service contracts, corrective and preventive maintenance programs, and performance optimization — ensuring that assets meet their availability and performance guarantees.',
-      'BESS O&M is a rapidly professionalizing field. As early-generation systems age and newer projects come online at scale, operators are developing sophisticated asset management practices informed by real operational data. O&M Managers must balance cost management with performance optimization, leveraging remote monitoring, predictive analytics, and OEM service relationships.',
+      'A EV Operations & Maintenance (O&M) Manager oversees the safe, reliable, and efficient operation of electric vehicle systems after they reach commercial operation. They manage O&M teams, service contracts, corrective and preventive maintenance programs, and performance optimization — ensuring that assets meet their availability and performance guarantees.',
+      'EV O&M is a rapidly professionalizing field. As early-generation systems age and newer projects come online at scale, operators are developing sophisticated asset management practices informed by real operational data. O&M Managers must balance cost management with performance optimization, leveraging remote monitoring, predictive analytics, and OEM service relationships.',
       'O&M Managers may work for asset owners, independent power producers, third-party O&M service providers, or utilities. Those managing large portfolios — hundreds of megawatts across multiple sites — play a central role in the financial performance of the assets.',
     ],
     responsibilities: [
-      'Manage day-to-day operations of a BESS portfolio — dispatch oversight, alarm response, and performance tracking',
+      'Manage day-to-day operations of a EV portfolio — dispatch oversight, alarm response, and performance tracking',
       'Develop and implement preventive maintenance programs per OEM requirements and best practices',
       'Manage O&M service contracts and vendor performance',
       'Coordinate corrective maintenance, including battery module replacements and BMS/PCS repairs',
@@ -492,7 +492,7 @@ const ALL_ROLES: RolePage[] = [
       'Lead incident investigations, root cause analysis, and corrective action programs',
     ],
     skills: [
-      'BESS system operations — dispatch, performance monitoring, and alarm management',
+      'EV system operations — dispatch, performance monitoring, and alarm management',
       'Preventive and corrective maintenance program development',
       'OEM contract management and warranty administration',
       'CMMS platforms — Maximo, SAP PM, UpKeep',
@@ -510,7 +510,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$100,000 – $165,000',
     salaryNote:
-      'BESS O&M Managers typically earn $100,000–$165,000 depending on portfolio size and organizational complexity. Directors of O&M managing large national portfolios often exceed $180,000 total compensation.',
+      'EV O&M Managers typically earn $100,000–$165,000 depending on portfolio size and organizational complexity. Directors of O&M managing large national portfolios often exceed $180,000 total compensation.',
     careerPath: [
       { level: '1', title: 'Field Technician / Site Technician' },
       { level: '2', title: 'Site Manager / Lead Technician' },
@@ -519,42 +519,42 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Operations' },
     ],
     relatedRoles: [
-      { label: 'BESS Field Technician', slug: 'bess-field-technician-jobs' },
-      { label: 'BESS Controls Engineer', slug: 'bess-controls-engineer-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Field Technician', slug: 'bess-field-technician-jobs' },
+      { label: 'EV Controls Engineer', slug: 'bess-controls-engineer-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
     ],
   },
 
-  // ── BESS Sales & Business Development ────────────────────────
+  // ── EV Sales & Business Development ────────────────────────
   {
     type: 'role',
     slug: 'bess-sales-jobs',
-    title: 'BESS Sales Jobs — Battery Energy Storage Sales & Business Development Careers',
+    title: 'EV Sales Jobs — electric vehicle Sales & Business Development Careers',
     metaDescription:
-      'Browse BESS Sales and Business Development jobs. Find battery energy storage sales, origination, and BD roles at OEMs, developers, EPCs, and service providers.',
-    heroTitle: 'BESS Sales & Business Development Jobs',
+      'Browse EV Sales and Business Development jobs. Find electric vehicle sales, origination, and BD roles at OEMs, developers, EPCs, and service providers.',
+    heroTitle: 'EV Sales & Business Development Jobs',
     heroSubtitle:
       'Drive growth in one of the fastest-expanding markets in the global energy industry.',
-    category: 'sales-business-development',
+    category: 'sales_business_development',
     about: [
-      'BESS Sales and Business Development professionals drive revenue growth for battery energy storage manufacturers, EPCs, developers, O&M service providers, and technology companies. They identify customer needs, structure commercial proposals, manage complex multi-stakeholder sales cycles, and close deals that range from C&I behind-the-meter systems to utility-scale grid storage projects worth hundreds of millions of dollars.',
-      'The BESS sales landscape is technically sophisticated — buyers are engineers, project developers, and utilities with deep knowledge of what they need. Successful BESS sales professionals combine commercial acumen with genuine technical fluency: they understand battery chemistry, grid services, interconnection economics, and the regulatory environment well enough to have credible conversations with any stakeholder.',
+      'EV Sales and Business Development professionals drive revenue growth for electric vehicle manufacturers, EPCs, developers, O&M service providers, and technology companies. They identify customer needs, structure commercial proposals, manage complex multi-stakeholder sales cycles, and close deals that range from C&I behind-the-meter systems to utility-scale grid storage projects worth hundreds of millions of dollars.',
+      'The EV sales landscape is technically sophisticated — buyers are engineers, project developers, and utilities with deep knowledge of what they need. Successful EV sales professionals combine commercial acumen with genuine technical fluency: they understand battery chemistry, grid services, interconnection economics, and the regulatory environment well enough to have credible conversations with any stakeholder.',
       'Business development roles focus on partnerships, channel relationships, market expansion, and strategic origination. These professionals identify new market opportunities, structure JVs and teaming agreements, and develop the relationships that drive a pipeline of future projects.',
     ],
     responsibilities: [
-      'Develop and manage a pipeline of BESS opportunities across target customer segments',
+      'Develop and manage a pipeline of EV opportunities across target customer segments',
       'Lead customer discovery, needs assessment, and technical solution design',
       'Prepare and present commercial proposals, pricing models, and technical packages',
       'Negotiate term sheets, offtake agreements, supply contracts, and service agreements',
       'Coordinate with engineering, legal, and finance teams through the deal cycle',
       'Develop and maintain relationships with utilities, developers, EPCs, and C&I customers',
-      'Track market developments, competitive landscape, and regulatory changes affecting BESS economics',
+      'Track market developments, competitive landscape, and regulatory changes affecting EV economics',
       'Attend industry conferences and events to build pipeline and brand awareness',
       'Achieve quarterly and annual revenue targets',
       'Support marketing with thought leadership content, case studies, and customer references',
     ],
     skills: [
-      'BESS market knowledge — utility-scale, front-of-the-meter, and C&I applications',
+      'EV market knowledge — utility-scale, front-of-the-meter, and C&I applications',
       'Complex B2B sales — long cycle, multi-stakeholder, technical product sales',
       'Contract negotiation — supply agreements, O&M contracts, and offtake structures',
       'Financial modeling — customer ROI, project economics, and LCOE analysis',
@@ -571,7 +571,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$100,000 – $180,000 base + commission',
     salaryNote:
-      'BESS Sales professionals earn $100,000–$180,000 in base salary with uncapped commission or bonus structures. Total compensation for high performers regularly exceeds $300,000. Business Development Directors and VPs of Sales typically see base salaries of $160,000–$220,000+.',
+      'EV Sales professionals earn $100,000–$180,000 in base salary with uncapped commission or bonus structures. Total compensation for high performers regularly exceeds $300,000. Business Development Directors and VPs of Sales typically see base salaries of $160,000–$220,000+.',
     careerPath: [
       { level: '1', title: 'Sales Associate / Account Manager' },
       { level: '2', title: 'Account Executive / Business Development Manager' },
@@ -580,35 +580,35 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Sales / Chief Revenue Officer' },
     ],
     relatedRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
-      { label: 'BESS Project Manager', slug: 'bess-project-manager-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Project Manager', slug: 'bess-project-manager-jobs' },
     ],
   },
 
-  // ── BESS Finance & Investment ─────────────────────────────────
+  // ── EV Finance & Investment ─────────────────────────────────
   {
     type: 'role',
     slug: 'bess-finance-jobs',
-    title: 'BESS Finance & Investment Jobs — Battery Energy Storage Finance Careers',
+    title: 'EV Finance & Investment Jobs — electric vehicle Finance Careers',
     metaDescription:
-      'Browse BESS Finance and Investment jobs. Find battery energy storage project finance, tax equity, M&A, and investment analysis roles.',
-    heroTitle: 'BESS Finance & Investment Jobs',
+      'Browse EV Finance and Investment jobs. Find electric vehicle project finance, tax equity, M&A, and investment analysis roles.',
+    heroTitle: 'EV Finance & Investment Jobs',
     heroSubtitle:
       'Structure the deals that finance the next generation of grid-scale battery storage.',
-    category: 'finance-investment',
+    category: 'sales_business_development',
     about: [
-      'Finance and investment professionals in the BESS industry structure, underwrite, and execute the transactions that bring battery storage projects to life. From project finance and tax equity to M&A and infrastructure fund management, these roles sit at the nexus of clean energy policy, financial engineering, and operational due diligence.',
-      'The IRA has dramatically expanded the investable BESS universe — standalone storage is now ITC-eligible, and the resulting wave of development has created strong demand for professionals who understand both the financial and technical dimensions of these assets. BESS finance requires understanding how batteries degrade, how they generate revenue across multiple market products, and how risk is allocated between developers, lenders, tax equity investors, and offtakers.',
+      'Finance and investment professionals in the EV industry structure, underwrite, and execute the transactions that bring battery storage projects to life. From project finance and tax equity to M&A and infrastructure fund management, these roles sit at the nexus of clean energy policy, financial engineering, and operational due diligence.',
+      'The IRA has dramatically expanded the investable EV universe — standalone storage is now ITC-eligible, and the resulting wave of development has created strong demand for professionals who understand both the financial and technical dimensions of these assets. EV finance requires understanding how batteries degrade, how they generate revenue across multiple market products, and how risk is allocated between developers, lenders, tax equity investors, and offtakers.',
       'Roles range from analyst-level project finance at developers or banks to senior investment roles at infrastructure funds, asset managers, and private equity firms with energy storage mandates.',
     ],
     responsibilities: [
       'Develop and maintain project financial models — IRR, NPV, debt sizing, and returns analysis',
       'Structure and negotiate project finance transactions — debt, tax equity, and equity',
-      'Support M&A diligence — commercial, technical, financial, and legal review of BESS assets',
+      'Support M&A diligence — commercial, technical, financial, and legal review of EV assets',
       'Prepare investment committee memos and presentations',
       'Manage relationships with lenders, tax equity investors, and independent engineers',
-      'Track IRA, ITC, and state incentive developments affecting BESS economics',
+      'Track IRA, ITC, and state incentive developments affecting EV economics',
       'Evaluate offtake and revenue structures — PPA, capacity contracts, merchant, and ancillary services',
       'Monitor portfolio asset performance and covenant compliance',
       'Support fundraising and LP reporting for energy storage fund strategies',
@@ -616,11 +616,11 @@ const ALL_ROLES: RolePage[] = [
     skills: [
       'Project finance modeling — debt sizing, sculpting, tax equity (flip, partnership flip)',
       'IRA investment tax credit (ITC) and transferability structuring',
-      'BESS revenue modeling — energy arbitrage, capacity, ancillary services, demand charge reduction',
+      'EV revenue modeling — energy arbitrage, capacity, ancillary services, demand charge reduction',
       'M&A — buy-side and sell-side diligence for energy storage assets',
       'Lender and investor relations',
       'Excel / financial modeling proficiency',
-      'Understanding of BESS technology, degradation, and performance guarantees',
+      'Understanding of EV technology, degradation, and performance guarantees',
     ],
     qualifications: [
       "Bachelor's degree in Finance, Economics, Engineering, or related field; MBA or CFA preferred",
@@ -639,26 +639,26 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'Managing Director / Partner' },
     ],
     relatedRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Sales & Business Development', slug: 'bess-sales-jobs' },
-      { label: 'BESS Policy & Regulatory', slug: 'bess-policy-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Sales & Business Development', slug: 'bess-sales-jobs' },
+      { label: 'EV Policy & Regulatory', slug: 'bess-policy-jobs' },
     ],
   },
 
-  // ── BESS Policy & Regulatory ──────────────────────────────────
+  // ── EV Policy & Regulatory ──────────────────────────────────
   {
     type: 'role',
     slug: 'bess-policy-jobs',
-    title: 'BESS Policy & Regulatory Jobs — Battery Energy Storage Policy Careers',
+    title: 'EV Policy & Regulatory Jobs — electric vehicle Policy Careers',
     metaDescription:
-      'Browse BESS Policy and Regulatory Affairs jobs. Find battery energy storage policy, government affairs, and regulatory strategy roles.',
-    heroTitle: 'BESS Policy & Regulatory Jobs',
+      'Browse EV Policy and Regulatory Affairs jobs. Find electric vehicle policy, government affairs, and regulatory strategy roles.',
+    heroTitle: 'EV Policy & Regulatory Jobs',
     heroSubtitle:
       'Shape the regulatory landscape that enables the US battery storage market to scale.',
-    category: 'policy-regulatory',
+    category: 'policy_regulatory',
     about: [
-      'Policy and regulatory affairs professionals in the BESS industry engage with FERC, NERC, state PUCs, ISOs/RTOs, and legislatures to shape the rules that govern how battery storage systems are permitted, interconnected, dispatched, and compensated. They sit at the frontier of energy transition policy, where technical realities meet political and legal constraints.',
-      'The US storage market has been profoundly shaped by regulatory decisions — FERC Order 841, the IRA, state storage mandates, and ISO market rule changes have collectively unlocked hundreds of billions of dollars in investment. Policy professionals who understand both the technical and regulatory dimensions of BESS are essential to companies navigating this landscape.',
+      'Policy and regulatory affairs professionals in the EV industry engage with FERC, NERC, state PUCs, ISOs/RTOs, and legislatures to shape the rules that govern how battery storage systems are permitted, interconnected, dispatched, and compensated. They sit at the frontier of energy transition policy, where technical realities meet political and legal constraints.',
+      'The US storage market has been profoundly shaped by regulatory decisions — FERC Order 841, the IRA, state storage mandates, and ISO market rule changes have collectively unlocked hundreds of billions of dollars in investment. Policy professionals who understand both the technical and regulatory dimensions of EV are essential to companies navigating this landscape.',
       'These roles exist at developers, trade associations (ESA, ACORE, SEIA), law firms, consultancies, utilities, and government agencies. The ability to communicate complex technical concepts to non-technical policymakers — and to translate regulatory changes into business implications — is the core competency.',
     ],
     responsibilities: [
@@ -666,7 +666,7 @@ const ALL_ROLES: RolePage[] = [
       'Develop regulatory strategy and comment letters on behalf of the company or association',
       'Engage with legislators, regulators, and agency staff on energy storage policy priorities',
       'Track state energy storage mandates, incentive programs, and procurement requirements',
-      'Analyze IRA, ITC, and federal energy policy developments affecting BESS economics',
+      'Analyze IRA, ITC, and federal energy policy developments affecting EV economics',
       'Coordinate interconnection policy advocacy — queue reform, studyprocess, and cost allocation',
       'Represent the company at industry working groups, trade associations, and regulatory proceedings',
       'Prepare policy briefs, white papers, and regulatory filings',
@@ -679,7 +679,7 @@ const ALL_ROLES: RolePage[] = [
       'IRA, ITC, and federal energy incentive policy',
       'Regulatory writing — comment letters, white papers, and policy briefs',
       'Stakeholder engagement and coalition building',
-      'Technical fluency in BESS systems and grid operations',
+      'Technical fluency in EV systems and grid operations',
     ],
     qualifications: [
       "JD, Master's in Public Policy, Energy Policy, or Engineering; or equivalent experience",
@@ -690,7 +690,7 @@ const ALL_ROLES: RolePage[] = [
     ],
     salaryRange: '$95,000 – $175,000',
     salaryNote:
-      'BESS Policy and Regulatory professionals earn $95,000–$175,000 depending on experience and organization type. Law firm partners and senior government affairs executives at major companies can earn significantly more.',
+      'EV Policy and Regulatory professionals earn $95,000–$175,000 depending on experience and organization type. Law firm partners and senior government affairs executives at major companies can earn significantly more.',
     careerPath: [
       { level: '1', title: 'Policy Analyst / Regulatory Analyst' },
       { level: '2', title: 'Manager of Regulatory Affairs' },
@@ -699,9 +699,9 @@ const ALL_ROLES: RolePage[] = [
       { level: '5', title: 'VP of Policy / Chief Policy Officer' },
     ],
     relatedRoles: [
-      { label: 'BESS Project Developer', slug: 'bess-project-developer-jobs' },
-      { label: 'BESS Finance & Investment', slug: 'bess-finance-jobs' },
-      { label: 'BESS Sales & Business Development', slug: 'bess-sales-jobs' },
+      { label: 'EV Project Developer', slug: 'bess-project-developer-jobs' },
+      { label: 'EV Finance & Investment', slug: 'bess-finance-jobs' },
+      { label: 'EV Sales & Business Development', slug: 'bess-sales-jobs' },
     ],
   },
 ];
