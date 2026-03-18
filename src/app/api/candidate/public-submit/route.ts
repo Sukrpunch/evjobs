@@ -4,6 +4,7 @@ import { Resend } from 'resend';
 import { extractResumeProfile } from '@/lib/ai/extractResume';
 // @ts-expect-error pdf-parse has no types
 import pdfParse from 'pdf-parse';
+import mammoth from 'mammoth';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 const MAX_SIZE_BYTES = 10 * 1024 * 1024;
@@ -22,13 +23,22 @@ async function extractText(file: File): Promise<string> {
     try {
       const data = await pdfParse(buffer);
       return data.text || '';
-    } catch {
+    } catch (err) {
+      console.error('PDF parse error:', err);
       return '';
     }
   }
 
-  // For .doc/.docx — return empty string (Claude will work with what we have)
-  // Full docx parsing would require mammoth.js — add later if needed
+  if (nameLower.endsWith('.docx') || nameLower.endsWith('.doc')) {
+    try {
+      const result = await mammoth.extractRawText({ buffer });
+      return result.value || '';
+    } catch (err) {
+      console.error('DOCX parse error:', err);
+      return '';
+    }
+  }
+
   return '';
 }
 
