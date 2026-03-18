@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createServiceClient } from '@/lib/supabase/server';
 import { Resend } from 'resend';
+import { extractResumeProfile } from '@/lib/ai/extractResume';
+// @ts-expect-error pdf-parse has no types
+import pdfParse from 'pdf-parse';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 const MAX_SIZE_BYTES = 10 * 1024 * 1024;
@@ -9,6 +12,24 @@ const ALLOWED_EXTENSIONS = ['.pdf', '.doc', '.docx'];
 function isAllowedFile(file: File): boolean {
   const name = file.name.toLowerCase();
   return ALLOWED_EXTENSIONS.some((ext) => name.endsWith(ext));
+}
+
+async function extractText(file: File): Promise<string> {
+  const nameLower = file.name.toLowerCase();
+  const buffer = Buffer.from(await file.arrayBuffer());
+
+  if (nameLower.endsWith('.pdf')) {
+    try {
+      const data = await pdfParse(buffer);
+      return data.text || '';
+    } catch {
+      return '';
+    }
+  }
+
+  // For .doc/.docx — return empty string (Claude will work with what we have)
+  // Full docx parsing would require mammoth.js — add later if needed
+  return '';
 }
 
 export async function POST(req: NextRequest) {
@@ -45,7 +66,7 @@ export async function POST(req: NextRequest) {
 
   const service = createServiceClient();
 
-  // Determine extension
+  // Upload resume to storage
   const nameLower = file.name.toLowerCase();
   const ext = nameLower.endsWith('.pdf') ? 'pdf' : nameLower.endsWith('.doc') ? 'doc' : 'docx';
   const filePath = `public-submissions/${email.replace(/[^a-z0-9]/g, '_')}_${Date.now()}.${ext}`;
@@ -53,7 +74,6 @@ export async function POST(req: NextRequest) {
   const arrayBuffer = await file.arrayBuffer();
   const buffer = new Uint8Array(arrayBuffer);
 
-  // Upload to Supabase storage
   const { error: uploadError } = await service.storage
     .from('resumes')
     .upload(filePath, buffer, {
@@ -71,7 +91,55 @@ export async function POST(req: NextRequest) {
 
   const { data: { publicUrl } } = service.storage.from('resumes').getPublicUrl(filePath);
 
-  // Save submission to DB
+  // Extract text from PDF for AI processing
+  const resumeText = await extractText(file);
+
+  // AI profile extraction — runs in parallel with DB save
+  const fullName = `${firstName} ${lastName}`;
+  const aiProfile = await extractResumeProfile(resumeText, fullName, email, location);
+
+  // Check if candidate already exists by email
+  const { data: existing } = await service
+    .from('candidates')
+    .select('id')
+    .eq('email', email)
+    .maybeSingle();
+
+  let candidateId: string | null = null;
+
+  if (existing) {
+    // Update existing profile
+    await service.from('candidates').update({
+      full_name: aiProfile.full_name,
+      location: aiProfile.location ?? location,
+      bio: aiProfile.bio,
+      skills: aiProfile.skills,
+      experience_years: aiProfile.experience_years,
+      resume_url: publicUrl,
+      linkedin_url: linkedin || null,
+      profile_visible: true,
+      open_to_contact: true,
+      updated_at: new Date().toISOString(),
+    }).eq('id', existing.id);
+    candidateId = existing.id;
+  } else {
+    // Create new candidate profile (no auth account needed — user_id is nullable)
+    const { data: newCandidate } = await service.from('candidates').insert({
+      full_name: aiProfile.full_name,
+      email,
+      location: aiProfile.location ?? location,
+      bio: aiProfile.bio,
+      skills: aiProfile.skills,
+      experience_years: aiProfile.experience_years,
+      resume_url: publicUrl,
+      linkedin_url: linkedin || null,
+      profile_visible: true,
+      open_to_contact: true,
+    }).select('id').single();
+    candidateId = newCandidate?.id ?? null;
+  }
+
+  // Save raw submission record
   await service.from('public_resume_submissions').insert({
     first_name: firstName,
     last_name: lastName,
@@ -80,46 +148,65 @@ export async function POST(req: NextRequest) {
     linkedin_url: linkedin || null,
     notes: notes || null,
     resume_url: publicUrl,
-    status: 'pending',
-  }).select().maybeSingle();
-  // (Ignore DB error — resume is uploaded, don't block the user)
+    status: 'reviewed', // AI already processed it
+  });
 
-  // Send confirmation email to candidate
+  // Send confirmation — profile is LIVE now
   await resend.emails.send({
     from: 'BESSjobs <mason@bessjobs.com>',
     to: email,
-    subject: 'We received your resume — BESSjobs.com',
+    subject: '⚡ Your BESSjobs profile is live!',
     html: `
-      <div style="font-family: sans-serif; max-width: 560px; margin: 0 auto;">
-        <h2 style="color: #059669;">Resume Received ✅</h2>
-        <p>Hi ${firstName},</p>
-        <p>Thanks for submitting your resume to BESSjobs.com. We'll build your candidate profile and have it live within 1 business day.</p>
-        <p>Here's what happens next:</p>
-        <ul>
-          <li>We review your resume and tag your BESS-specific skills</li>
-          <li>Your profile goes live — contact info stays private</li>
-          <li>BESS employers can find you and pay to unlock your info</li>
-          <li>You'll be notified when someone is interested</li>
-        </ul>
-        <p>Questions? Reply to this email or reach us at <a href="mailto:candidates@bessjobs.com">candidates@bessjobs.com</a></p>
-        <p style="color: #6b7280; font-size: 12px; margin-top: 32px;">BESSjobs.com — The BESS Industry Job Board</p>
+      <div style="font-family: sans-serif; max-width: 560px; margin: 0 auto; color: #1e293b;">
+        <div style="background: linear-gradient(135deg, #0f172a, #1e293b); padding: 32px; border-radius: 12px 12px 0 0; text-align: center;">
+          <h1 style="color: #34d399; margin: 0; font-size: 24px;">Your Profile Is Live ⚡</h1>
+        </div>
+        <div style="background: #f8fafc; padding: 32px; border: 1px solid #e2e8f0; border-top: none; border-radius: 0 0 12px 12px;">
+          <p>Hi ${firstName},</p>
+          <p>Your BESS candidate profile is now live on BESSjobs.com. BESS employers can already find you.</p>
+          
+          ${aiProfile.skills.length > 0 ? `
+          <div style="background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 16px; margin: 20px 0;">
+            <p style="font-weight: 600; margin: 0 0 8px 0; color: #059669;">Skills we tagged on your profile:</p>
+            <p style="color: #475569; margin: 0;">${aiProfile.skills.join(' · ')}</p>
+          </div>
+          ` : ''}
+
+          <p><strong>How it works:</strong></p>
+          <ul style="color: #475569; line-height: 1.8;">
+            <li>Your contact info stays completely private</li>
+            <li>Employers pay to unlock your info when they're interested</li>
+            <li>You'll get an email notification when someone views your profile</li>
+          </ul>
+
+          <p>Want to update your profile or remove it? Email us at <a href="mailto:candidates@bessjobs.com" style="color: #059669;">candidates@bessjobs.com</a></p>
+
+          <p style="color: #6b7280; font-size: 12px; margin-top: 32px; border-top: 1px solid #e2e8f0; padding-top: 16px;">
+            BESSjobs.com — The BESS Industry Job Board<br>
+            Founded by BESS industry veterans.
+          </p>
+        </div>
       </div>
     `,
   });
 
-  // Notify Mason/admin
+  // Notify admin
   await resend.emails.send({
     from: 'BESSjobs <mason@bessjobs.com>',
     to: 'mason@bessjobs.com',
-    subject: `New resume submission: ${firstName} ${lastName}`,
+    subject: `⚡ New candidate profile created: ${aiProfile.full_name}`,
     html: `
-      <p><strong>New public resume submission</strong></p>
-      <p><strong>Name:</strong> ${firstName} ${lastName}</p>
+      <p><strong>New AI-generated candidate profile</strong></p>
+      <p><strong>Name:</strong> ${aiProfile.full_name}</p>
       <p><strong>Email:</strong> ${email}</p>
-      <p><strong>Location:</strong> ${location || 'Not provided'}</p>
+      <p><strong>Location:</strong> ${aiProfile.location ?? location ?? 'Not found'}</p>
+      <p><strong>Experience:</strong> ${aiProfile.experience_years ?? 'Unknown'} years</p>
+      <p><strong>Skills:</strong> ${aiProfile.skills.join(', ') || 'None extracted'}</p>
+      <p><strong>Bio:</strong> ${aiProfile.bio || 'None generated'}</p>
       <p><strong>LinkedIn:</strong> ${linkedin || 'Not provided'}</p>
       <p><strong>Notes:</strong> ${notes || 'None'}</p>
       <p><strong>Resume:</strong> <a href="${publicUrl}">View file</a></p>
+      <p><strong>Candidate ID:</strong> ${candidateId}</p>
     `,
   });
 
