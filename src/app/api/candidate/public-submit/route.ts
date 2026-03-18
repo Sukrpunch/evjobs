@@ -2,8 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { createServiceClient } from '@/lib/supabase/server';
 import { Resend } from 'resend';
 import { extractResumeProfile } from '@/lib/ai/extractResume';
-// @ts-expect-error pdf-parse has no types
-import pdfParse from 'pdf-parse';
+
 import mammoth from 'mammoth';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
@@ -21,6 +20,8 @@ async function extractText(file: File): Promise<string> {
 
   if (nameLower.endsWith('.pdf')) {
     try {
+      // eslint-disable-next-line @typescript-eslint/no-require-imports
+      const pdfParse = require('pdf-parse');
       const data = await pdfParse(buffer);
       return data.text || '';
     } catch (err) {

@@ -7,7 +7,7 @@ const PROTECTED_ROUTES = ['/dashboard'];
 // Routes only for unauthenticated users (redirect logged-in users away)
 const AUTH_ROUTES = ['/login', '/register'];
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request });
 
   const supabase = createServerClient(
