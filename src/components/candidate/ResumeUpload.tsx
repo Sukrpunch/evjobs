@@ -13,8 +13,20 @@ const ALLOWED_TYPES = [
   'application/pdf',
   'application/msword',
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+  // Windows sometimes reports these alternate MIME types
+  'application/x-pdf',
+  'application/acrobat',
+  'application/octet-stream', // fallback — we validate by extension too
 ];
+const ALLOWED_EXTENSIONS = ['.pdf', '.doc', '.docx'];
 const ALLOWED_LABELS = 'PDF or Word (.doc, .docx)';
+
+function isAllowedFile(file: File): boolean {
+  // Check MIME type OR extension (Windows can report wrong MIME types)
+  if (ALLOWED_TYPES.includes(file.type)) return true;
+  const name = file.name.toLowerCase();
+  return ALLOWED_EXTENSIONS.some((ext) => name.endsWith(ext));
+}
 
 export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
   const [uploading, setUploading] = useState(false);
@@ -28,7 +40,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
     setError(null);
     setSuccess(false);
 
-    if (!ALLOWED_TYPES.includes(file.type)) {
+    if (!isAllowedFile(file)) {
       setError(`Please upload a ${ALLOWED_LABELS} file.`);
       return;
     }
@@ -54,6 +66,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
 
       if (!res.ok || data.error) {
         setError(data.error ?? 'Upload failed. Please try again.');
+        setUploading(false);
         return;
       }
 
@@ -69,20 +82,48 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) handleFile(file);
-    // Reset input so same file can be re-selected
+    // Reset so same file can be re-selected
     e.target.value = '';
   };
 
-  const handleDrop = (e: React.DragEvent<HTMLElement>) => {
+  const handleDrop = (e: React.DragEvent<HTMLDivElement>) => {
     e.preventDefault();
+    e.stopPropagation();
     setDragOver(false);
     const file = e.dataTransfer.files?.[0];
     if (file) handleFile(file);
   };
 
+  const handleDragOver = (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setDragOver(true);
+  };
+
+  const handleDragLeave = (e: React.DragEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    setDragOver(false);
+  };
+
+  // Direct click handler — avoids all label/input cross-browser issues on Windows
+  const handleClick = () => {
+    inputRef.current?.click();
+  };
+
   return (
     <div className="space-y-3">
-      {/* Current resume */}
+      {/* Hidden file input — triggered directly via ref */}
+      <input
+        ref={inputRef}
+        type="file"
+        accept=".pdf,.doc,.docx"
+        onChange={handleInputChange}
+        className="sr-only"
+        tabIndex={-1}
+        aria-hidden="true"
+      />
+
+      {/* Current resume on file */}
       {currentResumeUrl && !success && (
         <div className="flex items-center gap-2 text-sm text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-3 py-2.5">
           <FileText size={15} className="text-emerald-600 shrink-0" />
@@ -114,29 +155,21 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
       )}
 
       {/*
-        File input is OUTSIDE the label — this is the cross-browser safe pattern:
-        - iOS Safari/Chrome requires a <label htmlFor> to reliably open the picker
-        - Chrome Windows double-triggers if the input is INSIDE the label
-        - Input outside label + htmlFor = single trigger on all platforms
+        Drop zone is a <div> with onClick → inputRef.current.click()
+        This is the most reliable cross-browser pattern (avoids Windows label bugs).
+        data-dropzone tells DragDropGuard to allow drops here.
       */}
-      <input
-        ref={inputRef}
-        id="resume-file-input"
-        type="file"
-        accept=".pdf,.doc,.docx"
-        onChange={handleInputChange}
-        className="sr-only"
-      />
-
-      {/* Drop zone — label with htmlFor triggers input on click/tap */}
-      <label
-        htmlFor="resume-file-input"
+      <div
         data-dropzone
-        onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
-        onDragEnter={(e) => { e.preventDefault(); setDragOver(true); }}
-        onDragLeave={() => setDragOver(false)}
+        role="button"
+        tabIndex={0}
+        onClick={handleClick}
+        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') handleClick(); }}
+        onDragOver={handleDragOver}
+        onDragEnter={handleDragOver}
+        onDragLeave={handleDragLeave}
         onDrop={handleDrop}
-        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none ${
+        className={`block border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors select-none outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 ${
           dragOver
             ? 'border-emerald-400 bg-emerald-50'
             : 'border-slate-300 hover:border-emerald-400 hover:bg-slate-50'
@@ -153,7 +186,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             <div>
               <p className="text-sm font-medium text-slate-700">
                 Drop your resume here or{' '}
-                <span className="text-emerald-600">browse</span>
+                <span className="text-emerald-600 underline">browse files</span>
               </p>
               <p className="text-xs text-slate-400 mt-0.5">
                 {ALLOWED_LABELS} · Max {MAX_SIZE_MB}MB
@@ -161,7 +194,7 @@ export function ResumeUpload({ currentResumeUrl, onUploadComplete }: Props) {
             </div>
           </div>
         )}
-      </label>
+      </div>
 
       {error && (
         <p className="text-red-600 text-xs flex items-center gap-1.5">

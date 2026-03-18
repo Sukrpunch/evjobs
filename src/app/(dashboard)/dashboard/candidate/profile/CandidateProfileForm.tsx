@@ -1,7 +1,7 @@
 'use client';
 
-import { useState } from 'react';
-import { CheckCircle2 } from 'lucide-react';
+import { useState, useRef } from 'react';
+import { CheckCircle2, AlertCircle } from 'lucide-react';
 import { updateCandidateProfile } from './actions';
 import { ResumeUpload } from '@/components/candidate/ResumeUpload';
 import type { Candidate } from '@/types';
@@ -13,9 +13,22 @@ interface Props {
 
 export function CandidateProfileForm({ candidate, saved }: Props) {
   const [resumeUrl, setResumeUrl] = useState<string>(candidate?.resume_url ?? '');
+  const [resumeError, setResumeError] = useState(false);
+  const resumeSectionRef = useRef<HTMLDivElement>(null);
+
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    // Require a resume — either previously uploaded or just uploaded this session
+    if (!resumeUrl) {
+      e.preventDefault();
+      setResumeError(true);
+      resumeSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    setResumeError(false);
+  };
 
   return (
-    <form action={updateCandidateProfile} className="space-y-6">
+    <form action={updateCandidateProfile} onSubmit={handleSubmit} className="space-y-6">
       <input type="hidden" name="resume_url" value={resumeUrl} />
 
       {saved && (
@@ -101,16 +114,27 @@ export function CandidateProfileForm({ candidate, saved }: Props) {
       </div>
 
       {/* Resume upload */}
-      <div className="bg-white border border-slate-200 rounded-xl p-6 space-y-4">
+      <div
+        ref={resumeSectionRef}
+        className={`bg-white border rounded-xl p-6 space-y-4 transition-colors ${
+          resumeError ? 'border-red-400 ring-1 ring-red-400' : 'border-slate-200'
+        }`}
+      >
         <div>
-          <h2 className="font-semibold text-slate-900">Resume</h2>
+          <h2 className="font-semibold text-slate-900">Resume <span className="text-red-500">*</span></h2>
           <p className="text-sm text-slate-500 mt-0.5">
             Upload your resume so employers can review your full background after unlocking your profile.
           </p>
         </div>
+        {resumeError && (
+          <div className="flex items-center gap-2 text-sm text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2.5">
+            <AlertCircle size={15} className="shrink-0" />
+            Please upload your resume before saving your profile.
+          </div>
+        )}
         <ResumeUpload
           currentResumeUrl={candidate?.resume_url}
-          onUploadComplete={(url) => setResumeUrl(url)}
+          onUploadComplete={(url) => { setResumeUrl(url); setResumeError(false); }}
         />
       </div>
 
